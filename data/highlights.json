@@ -1442,5 +1442,29 @@
       }
     ],
     "foundAt": "2026-11-29T06:45:51.519Z"
+  },
+  "nba:401910050": {
+    "videos": [
+      {
+        "id": "vNVDzx2JXSA",
+        "title": "76ERS at ROCKETS | FULL GAME HIGHLIGHTS | November 28, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=vNVDzx2JXSA",
+        "thumbnail": "https://i.ytimg.com/vi/vNVDzx2JXSA/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-11-29T04:00:50+00:00"
+      },
+      {
+        "id": "MIK8gC-Yjwg",
+        "title": "EXTENDED: 76ERS at ROCKETS | FULL GAME HIGHLIGHTS | November 28, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=MIK8gC-Yjwg",
+        "thumbnail": "https://i.ytimg.com/vi/MIK8gC-Yjwg/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-11-29T04:50:04+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-11-29T12:31:06.674Z"
   }
 }
