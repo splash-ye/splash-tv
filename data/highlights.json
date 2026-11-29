@@ -1399,5 +1399,20 @@
     ],
     "source": "rss",
     "foundAt": "2026-11-29T00:31:11.359Z"
+  },
+  "cfb:401858543": {
+    "videos": [
+      {
+        "id": "hucm-QV_hek",
+        "title": "USC at UCLA | Highlights | Big Ten Football | 11/28/2026",
+        "channelId": "UCXnslB_TwYqScBRf4bPf3vA",
+        "url": "https://www.youtube.com/watch?v=hucm-QV_hek",
+        "thumbnail": "https://i.ytimg.com/vi/hucm-QV_hek/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-11-29T00:05:35+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-11-29T02:15:56.436Z"
   }
 }
