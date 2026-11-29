@@ -1,10 +1,124 @@
 {
   "version": 3,
-  "day": "20261128",
-  "generatedAt": "2026-11-28T05:01:24.800Z",
+  "day": "20261129",
+  "generatedAt": "2026-11-29T05:01:20.236Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
+    {
+      "id": "50625242",
+      "type": "Media",
+      "headline": "The 49ers want to keep Mike Evans healthy",
+      "description": "Nicholas Wagoner discusses the 49ers' win over the Vikings last week and why Mike Evans is pivotal to their playoff push.",
+      "published": "2026-11-28T21:42:57Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_Mike_Evans_IA/dm_261128_Mike_Evans_IA.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50625242/the-49ers-want-keep-mike-evans-healthy",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50620796",
+      "type": "HeadlineNews",
+      "headline": "Ebrima Tunkara: Spain U17 World Cup star backed for big future by Barcelona boss",
+      "description": "Barcelona coach Hansi Flick has said Spain under-17 World Cup star Ebrima Tunkara has a \"big future\" ahead of him with the LaLiga champions.",
+      "published": "2026-11-28T13:54:43Z",
+      "byline": "Sam Marsden",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752397_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50620796/hansi-flick-spain-barcelona-ebrima-tunkara",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50620729",
+      "type": "HeadlineNews",
+      "headline": "Barcelona's Lamine Yamal and Rodri fit for LaLiga clash at Deportivo A Coruña",
+      "description": "Lamine Yamal and Rodri have both been cleared fit to return to the Barcelona squad for Sunday's LaLiga game away against Deportivo A Coruña.",
+      "published": "2026-11-28T13:26:16Z",
+      "byline": "Sam Marsden",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752386_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50620729/lamine-yamal-rodri-barcelona-laliga",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50616740",
+      "type": "HeadlineNews",
+      "headline": "Warriors rule Steph Curry out for next 3 games with oblique injury",
+      "description": "Golden State ruled Steph Curry out for the next three games, extending his absence for a torn oblique suffered earlier this month, saying he is making progress.",
+      "published": "2026-11-28T12:49:10Z",
+      "byline": "Anthony Slater",
+      "image": "sportscenter://x-callback-url/showStory?uid=50503111",
+      "link": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50619611",
+      "type": "Preview",
+      "headline": "Golden State plays Los Angeles, seeks 9th straight home win",
+      "description": "Los Angeles Clippers (4-14, 13th in the Western Conference) vs. Golden State Warriors (10-9, 10th in the Western Conference)",
+      "published": "2026-11-28T07:03:38Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nba/preview?gameId=401910059",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50619010",
+      "type": "Recap",
+      "headline": "Trail Blazers beat the Warriors 116-94 to advance to the NBA Cup quarterfinals",
+      "description": "— Deni Avdija had 26 points and eight rebounds, Toumani Camara added 20 points and eight rebounds and the Portland Trail Blazers beat the Golden State Warriors 116-94 on Friday night to advance to the NBA Cup quarterfinals.",
+      "published": "2026-11-28T05:27:32Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909336.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nba/recap?gameId=401909336",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50618945",
+      "type": "Media",
+      "headline": "Golden State Warriors vs. Portland Trail Blazers: Game Highlights",
+      "description": "Golden State Warriors vs. Portland Trail Blazers: Game Highlights",
+      "published": "2026-11-28T05:13:57Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/c23a0f1b-6bcf-46d9-a790-432a177a2414/c23a0f1b-6bcf-46d9-a790-432a177a2414.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50618945/game-highlights",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
     {
       "id": "50617052",
       "type": "Media",
@@ -30,38 +144,6 @@
       "byline": "Nick Wagoner",
       "image": "https://a.espncdn.com/photo/2025/0913/r1545067_600x400_3-2.jpg",
       "link": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50616740",
-      "type": "HeadlineNews",
-      "headline": "Golden State Warriors rule Steph Curry out for next 3 games with oblique injury",
-      "description": "Golden State ruled Steph Curry out for the next three games, extending his absence for a torn oblique suffered earlier this month, saying he is making progress.",
-      "published": "2026-11-28T01:18:22Z",
-      "byline": "Anthony Slater",
-      "image": "sportscenter://x-callback-url/showStory?uid=50503111",
-      "link": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50599333",
-      "type": "Preview",
-      "headline": "The 49ers get another tough test with backup QB Mac Jones set to face Seahawks' stout defense",
-      "description": "— The San Francisco 49ers passed the first of back-to-back tests against two of the NFL's top defenses with flying colors as Brock Prudy ",
-      "published": "2026-11-28T00:11:38Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873091.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/preview?gameId=401873091",
       "premium": false,
       "team": "sf",
       "league": {
@@ -314,23 +396,6 @@
       }
     },
     {
-      "id": "50603870",
-      "type": "HeadlineNews",
-      "headline": "Cesc Fàbregas plays down Barcelona links, pledges immediate future to Como",
-      "description": "Cesc Fabregas has pledged his immediate future to Como amid speculation that he could one day succeed Hansi Flick at Barcelona.",
-      "published": "2026-11-26T13:07:29Z",
-      "byline": "Adriana Garcia",
-      "image": "https://a.espncdn.com/photo/2026/1126/r1751604_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50603870/cesc-fabregas-barcelona-como-hansi-flick",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
       "id": "50511931",
       "type": "Story",
       "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
@@ -363,71 +428,6 @@
       }
     },
     {
-      "id": "50601997",
-      "type": "Media",
-      "headline": "Sacramento Kings vs. Golden State Warriors: Game Highlights",
-      "description": "Sacramento Kings vs. Golden State Warriors: Game Highlights",
-      "published": "2026-11-26T05:42:37Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1126/199974c2-5a34-42dc-a1a2-40ad23a67985/199974c2-5a34-42dc-a1a2-40ad23a67985.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50601997/game-highlights",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50601999",
-      "type": "Recap",
-      "headline": "De'Anthony Melton scores 24 points, matches career high with eight 3s as Warriors beat Kings 129-110",
-      "description": "— De'Anthony Melton scored 24 points and matched his career high with eight 3-pointers and the Golden State Warriors made 20 total 3s on the way to a 129-110 win over the Sacramento Kings in an NBA Cup game on Wednesday night.",
-      "published": "2026-11-26T05:33:42Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909324.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nba/recap?gameId=401909324",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50597280",
-      "type": "HeadlineNews",
-      "headline": "Anthony Gordon enjoys 'very special' Baku again to lead Barcelona rout",
-      "description": "Baku brought the best out of Anthony Gordon once again as the England forward netted twice in Barcelona's 4-1 Champions League victory over Sabah.",
-      "published": "2026-11-25T21:38:56Z",
-      "byline": "Sam Marsden",
-      "image": "https://a.espncdn.com/photo/2026/1125/r1751301_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50597280/anthony-gordon-barcelona-baku-sabah-fk-champions-league",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50572252",
-      "type": "Recap",
-      "headline": "Brandin Podziemski scores 18 points as Warriors hold of Celtics 88-87 to snap five-game losing skid",
-      "description": "— Brandin Podziemski had 18 points and seven rebounds and the Golden State Warriors snapped a five-game losing streak by holding off Boston for an 88-87 win Sunday night, sending the Celtics to their first four-game skid in five years.",
-      "published": "2026-11-24T09:15:35Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910035.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nba/recap?gameId=401910035",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
       "id": "50557043",
       "type": "Recap",
       "headline": "Raymond's lateral helps Rutgers beat Penn State 25-24, ending 38-year losing streak in series",
@@ -436,22 +436,6 @@
       "byline": null,
       "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401858532.png?templateId=espn.applewatch.awayhome.1",
       "link": "http://www.espn.com/ncf/recap?gameId=401858532",
-      "premium": false,
-      "team": "psu",
-      "league": {
-        "id": "cfb",
-        "name": "NCAAF"
-      }
-    },
-    {
-      "id": "50557643",
-      "type": "HeadlineNews",
-      "headline": "Emotional Greg Schiano authors 'special' win, Rutgers' first at PSU since 1988",
-      "description": "Less than two weeks after Rutgers announced embattled Greg Schiano would return as coach for a 19th season, the Scarlet Knights stunned Penn State 25-24 on Saturday, their first win over the Nittany Lions since 1988, and just their third this year.",
-      "published": "2026-11-22T02:56:26Z",
-      "byline": null,
-      "image": "https://a.espncdn.com/photo/2026/1122/r1749403_600x600_1-1.jpg",
-      "link": "https://www.espn.com/college-football/story/_/id/50557643/rutgers-authors-special-win-1st-penn-state-1988",
       "premium": false,
       "team": "psu",
       "league": {
