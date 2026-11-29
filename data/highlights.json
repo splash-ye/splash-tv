@@ -1428,5 +1428,19 @@
       }
     ],
     "foundAt": "2026-11-29T05:15:50.557Z"
+  },
+  "roundup:nba:nightly:20261128": {
+    "videos": [
+      {
+        "id": "Lmj7rL7-Xzk",
+        "title": "NBA's Nightly Recap | November 28, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=Lmj7rL7-Xzk",
+        "thumbnail": "https://i.ytimg.com/vi/Lmj7rL7-Xzk/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-11-29T06:40:51.519Z"
+      }
+    ],
+    "foundAt": "2026-11-29T06:45:51.519Z"
   }
 }
