@@ -1384,5 +1384,20 @@
     ],
     "source": "rss",
     "foundAt": "2026-11-28T10:01:21.079Z"
+  },
+  "cfb:401858539": {
+    "videos": [
+      {
+        "id": "LH1t-3tbcuo",
+        "title": "Penn State at Maryland | Highlights | Big Ten Football | 11/28/2026",
+        "channelId": "UCXnslB_TwYqScBRf4bPf3vA",
+        "url": "https://www.youtube.com/watch?v=LH1t-3tbcuo",
+        "thumbnail": "https://i.ytimg.com/vi/LH1t-3tbcuo/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-11-29T00:09:55+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-11-29T00:31:11.359Z"
   }
 }
