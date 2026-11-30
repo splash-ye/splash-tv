@@ -1496,5 +1496,20 @@
     ],
     "source": "rss",
     "foundAt": "2026-11-30T00:01:22.524Z"
+  },
+  "nfl:401873091": {
+    "videos": [
+      {
+        "id": "aVuLEYcBGtQ",
+        "title": "Seattle Seahawks vs. San Francisco 49ers Game Highlights | NFL 2026 Season Week 12",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=aVuLEYcBGtQ",
+        "thumbnail": "https://i.ytimg.com/vi/aVuLEYcBGtQ/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-11-30T00:59:51+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-11-30T03:16:00.103Z"
   }
 }
