@@ -1554,5 +1554,20 @@
       }
     ],
     "foundAt": "2026-11-30T06:01:25.393Z"
+  },
+  "nba:401910064": {
+    "videos": [
+      {
+        "id": "eTZyU0ErSjI",
+        "title": "LAKERS at ROCKETS | FULL GAME HIGHLIGHTS | November 30, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=eTZyU0ErSjI",
+        "thumbnail": "https://i.ytimg.com/vi/eTZyU0ErSjI/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-01T03:21:19.794Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-01T03:31:19.795Z"
   }
 }
