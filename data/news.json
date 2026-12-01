@@ -1,10 +1,141 @@
 {
   "version": 3,
-  "day": "20261130",
-  "generatedAt": "2026-11-30T05:01:27.896Z",
+  "day": "20261201",
+  "generatedAt": "2026-12-01T05:01:23.882Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
+    {
+      "id": "50648647",
+      "type": "Media",
+      "headline": "Leboeuf: A Man City win would have meant more than just three points",
+      "description": "Frank Leboeuf believes Manchester City's 2-2 draw with Arsenal was a missed opportunity to gain valuable momentum in the Premier League title race.",
+      "published": "2026-12-01T00:02:52Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Leboeuf_Man_City_win_would_have_meant_more_than_just_three_points_2026_11_30/dm_261130_COM_SOC_ANALYSIS_Leboeuf_Man_City_win_would_have_meant_more_than_just_three_points_2026_11_30.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50648647/man-city-win-meant-more-just-three-points",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50648629",
+      "type": "Media",
+      "headline": "Hislop: This gives VAR's doubters more ammunition",
+      "description": "Shaka Hislop believes the VAR controversy in Manchester City's draw with Arsenal could do serious damage to the technology's reputation and fuel those who question its value.",
+      "published": "2026-12-01T00:01:20Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Hislop_This_gives_VARs_doubters_more_ammunition_2026_11_30/dm_261130_COM_SOC_ANALYSIS_Hislop_This_gives_VARs_doubters_more_ammunition_2026_11_30.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50648629/gives-var-doubters-more-ammunition",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50648606",
+      "type": "Media",
+      "headline": "Former EFL referee explains VAR decision not to award Man City a penalty",
+      "description": "Former professional referee Andy Davies explains why VAR official Darren England may have decided against awarding Manchester City a penalty against Arsenal.",
+      "published": "2026-12-01T00:00:25Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Former_EFL_referee_explains_VAR_decision_not_to_award_Man_City_a_penalty_2026_11_/dm_261130_COM_SOC_ANALYSIS_Former_EFL_referee_explains_VAR_decision_not_to_award_Man_City_a_penalty_2026_11_.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50648606/former-efl-referee-explains-var-decision-not-award-man-city-penalty",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50647675",
+      "type": "HeadlineNews",
+      "headline": "49ers optimistic QB Purdy will return to practice this week",
+      "description": "49ers quarterback Brock Purdy could return to practice as early as Wednesday this week, Kyle Shanahan said Monday.",
+      "published": "2026-11-30T22:30:01Z",
+      "byline": "Nick Wagoner",
+      "image": "https://a.espncdn.com/photo/2026/1123/r1750062_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50645499",
+      "type": "Media",
+      "headline": "Behind San Fran's massive sack display vs. Seattle",
+      "description": "Nicholas Wagoner recaps the 49ers' nine sacks on the Seahawks as their record improves to 10-1.",
+      "published": "2026-11-30T17:34:24Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_11-30_49ers_IA/dm_261130_11-30_49ers_IA.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50645499/behind-san-fran-massive-sack-display-vs-seattle",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50642483",
+      "type": "Preview",
+      "headline": "Golden State plays Utah, seeks 10th straight home win",
+      "description": "Utah Jazz (4-17, 14th in the Western Conference) vs. Golden State Warriors (11-9, ninth in the Western Conference)",
+      "published": "2026-11-30T07:03:38Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910075.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nba/preview?gameId=401910075",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50641049",
+      "type": "HeadlineNews",
+      "headline": "Fed up with 'unnecessary talk,' Juszczyk, 49ers confront Seahawks after game",
+      "description": "After San Francisco topped Seattle 20-17 on Sunday, tensions boiled over, and 49ers fullback Kyle Juszczyk confronted some Seahawks in a direct response to what he called some \"unnecessary talk\" from the opposition that he believes \"crossed the line.\"",
+      "published": "2026-11-30T05:48:21Z",
+      "byline": "Nick Wagoner",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753404_600x600_1-1.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50641049/fed-unnecessary-talk-juszczyk-49ers-confront-seahawks",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50640635",
+      "type": "HeadlineNews",
+      "headline": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
+      "description": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.",
+      "published": "2026-11-30T05:10:37Z",
+      "byline": "Anthony Slater",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753386_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
     {
       "id": "50641423",
       "type": "Media",
@@ -14,22 +145,6 @@
       "byline": null,
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/0759be02-c2a6-4b36-948f-e2117c094188/0759be02-c2a6-4b36-948f-e2117c094188.jpg",
       "link": "https://www.espn.com/video/clip/_/id/50641423/game-highlights",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50640635",
-      "type": "HeadlineNews",
-      "headline": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
-      "description": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.",
-      "published": "2026-11-30T04:26:34Z",
-      "byline": "Anthony Slater",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753386_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
       "premium": false,
       "team": "gs",
       "league": {
@@ -70,38 +185,6 @@
       }
     },
     {
-      "id": "50641049",
-      "type": "HeadlineNews",
-      "headline": "Fed up with 'unnecessary talk,' Juszczyk, 49ers confront Seahawks after game",
-      "description": "After San Francisco topped Seattle 20-17 on Sunday, tensions boiled over, and 49ers fullback Kyle Juszczyk confronted some Seahawks in a direct response to what he called some \"unnecessary talk\" from the opposition that he believes \"crossed the line.\"",
-      "published": "2026-11-30T03:59:20Z",
-      "byline": "Nick Wagoner",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753404_600x600_1-1.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50641049/fed-unnecessary-talk-juszczyk-49ers-confront-seahawks",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50639935",
-      "type": "Recap",
-      "headline": "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17",
-      "description": "— The San Francisco 49ers had spent most of this season as front-runners, riding a dynamic offense that consistently built big leads and helped them win nine of their first 10 games.",
-      "published": "2026-11-30T02:28:33Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873091.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/recap?gameId=401873091",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50639938",
       "type": "Media",
       "headline": "49ers erase 14-point deficit for thrilling win over the Seahawks",
@@ -115,57 +198,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "49703019",
-      "type": "Story",
-      "headline": "VAR review: No Man City penalty vs. Arsenal was a big error",
-      "description": "VAR often causes controversy, but how are decisions made? Our resident ref, Andy Davies, explains all.",
-      "published": "2026-11-29T23:16:31Z",
-      "byline": "Andy Davies",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753152_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50637693",
-      "type": "Media",
-      "headline": "Maresca 'waiting for apology' over handball decision in Man City's draw at Arsenal",
-      "description": "Enzo Maresca and Mikel Arteta react to the late handball controversy during Arsenal vs. Manchester City.",
-      "published": "2026-11-29T21:49:00Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/dm_261129_COM_SOC_Presser_Maresca_waiting_for_apology_over_handball_decision_in_Man_Citys_draw_at_Arsenal/dm_261129_COM_SOC_Presser_Maresca_waiting_for_apology_over_handball_decision_in_Man_Citys_draw_at_Arsenal.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50637693/maresca-waiting-apology-handball-decision-man-city-draw-arsenal",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50636131",
-      "type": "HeadlineNews",
-      "headline": "Jurriën Timber denies deliberate hair pull on Jérémy Doku in Arsenal-Man City draw",
-      "description": "Jurriën Timber has denied intentionally pulling Jérémy Doku's hair after the Arsenal defender avoided a red card during the Gunners' controversial 2-2 draw with Manchester City on Sunday.",
-      "published": "2026-11-29T20:21:18Z",
-      "byline": "Jamie Barton",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753159_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50636131/jurrien-timber-jeremy-doku-arsenal-man-city",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
       }
     },
     {
@@ -268,22 +300,6 @@
       }
     },
     {
-      "id": "50625242",
-      "type": "Media",
-      "headline": "The 49ers want to keep Mike Evans healthy",
-      "description": "Nicholas Wagoner discusses the 49ers' win over the Vikings last week and why Mike Evans is pivotal to their playoff push.",
-      "published": "2026-11-28T21:42:57Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_Mike_Evans_IA/dm_261128_Mike_Evans_IA.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50625242/the-49ers-want-keep-mike-evans-healthy",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50619611",
       "type": "Preview",
       "headline": "Golden State plays Los Angeles, seeks 9th straight home win",
@@ -297,38 +313,6 @@
       "league": {
         "id": "nba",
         "name": "NBA"
-      }
-    },
-    {
-      "id": "50619010",
-      "type": "Recap",
-      "headline": "Trail Blazers beat the Warriors 116-94 to advance to the NBA Cup quarterfinals",
-      "description": "— Deni Avdija had 26 points and eight rebounds, Toumani Camara added 20 points and eight rebounds and the Portland Trail Blazers beat the Golden State Warriors 116-94 on Friday night to advance to the NBA Cup quarterfinals.",
-      "published": "2026-11-28T05:27:32Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909336.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nba/recap?gameId=401909336",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50612935",
-      "type": "Media",
-      "headline": "Joe Milton III and the Eagles took a huge win over the Cowboys",
-      "description": "Tim McManus breaks down the Eagles' comeback win over the Cowboys and what it means for the rest of the season.",
-      "published": "2026-11-27T18:25:35Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1127/dm_261127_Eagles_IA/dm_261127_Eagles_IA.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50612935/joe-milton-iii-eagles-took-huge-win-cowboys",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
       }
     },
     {
@@ -420,6 +404,22 @@
       "byline": null,
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/ss_20261126_211651365_3762692/ss_20261126_211651365_3762692.jpg",
       "link": "https://www.espn.com/video/clip/_/id/50608117/stephen-stop-laughing-cowboys-thanksgiving-collapse",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50605786",
+      "type": "Story",
+      "headline": "Joe Milton has huge game as Eagles shock Cowboys",
+      "description": "Dallas blew a 21-point lead as Philly made a spectacular comeback with Milton at the helm.",
+      "published": "2026-11-27T02:43:27Z",
+      "byline": "Todd Archer and Tim McManus",
+      "image": "https://a.espncdn.com/photo/2026/1127/r1751854_608x342_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50605786/cowboys-eagles-thanksgiving-dak-prescott-saquon-barkley",
       "premium": false,
       "team": "phi",
       "league": {
