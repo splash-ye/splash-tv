@@ -1655,5 +1655,34 @@
       }
     ],
     "foundAt": "2026-12-02T07:46:05.171Z"
+  },
+  "nba:401910074": {
+    "videos": [
+      {
+        "id": "ZGDjOJXQ2Zg",
+        "title": "TIMBERWOLVES at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 1, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=ZGDjOJXQ2Zg",
+        "thumbnail": "https://i.ytimg.com/vi/ZGDjOJXQ2Zg/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-02T06:52:55+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-02T08:31:17.019Z"
+  },
+  "roundup:nba:nightly:20261201": {
+    "videos": [
+      {
+        "id": "uGQFpwMRjG0",
+        "title": "NBA's Nightly Recap | December 1, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=uGQFpwMRjG0",
+        "thumbnail": "https://i.ytimg.com/vi/uGQFpwMRjG0/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-02T08:25:17.502Z"
+      }
+    ],
+    "foundAt": "2026-12-02T08:31:17.502Z"
   }
 }
