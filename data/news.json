@@ -1,19 +1,101 @@
 {
   "version": 3,
-  "day": "20261201",
-  "generatedAt": "2026-12-01T05:01:23.882Z",
+  "day": "20261202",
+  "generatedAt": "2026-12-02T05:01:21.422Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
     {
-      "id": "50648647",
+      "id": "50657796",
       "type": "Media",
-      "headline": "Leboeuf: A Man City win would have meant more than just three points",
-      "description": "Frank Leboeuf believes Manchester City's 2-2 draw with Arsenal was a missed opportunity to gain valuable momentum in the Premier League title race.",
-      "published": "2026-12-01T00:02:52Z",
+      "headline": "Why the Eagles' defense has a good fantasy matchup against the Cardinals",
+      "description": "Why the Eagles' defense has a good fantasy matchup against the Cardinals",
+      "published": "2026-12-02T02:03:27Z",
       "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Leboeuf_Man_City_win_would_have_meant_more_than_just_three_points_2026_11_30/dm_261130_COM_SOC_ANALYSIS_Leboeuf_Man_City_win_would_have_meant_more_than_just_three_points_2026_11_30.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50648647/man-city-win-meant-more-just-three-points",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/ss_20261201_183554327_37711141126/ss_20261201_183554327_37711141126.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50657796/why-eagles-defense-good-fantasy-matchup-cardinals",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50656346",
+      "type": "Media",
+      "headline": "Rodri's journey from university to the Ballon d'Or",
+      "description": "Martin Ainstein retraces the footsteps of a young Rodri to find out why the Ballon d'Or winner's career almost ended before it even began.",
+      "published": "2026-12-01T19:48:12Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/dm_261201_Rodris_journey_from_university_to_the_Ballon_dOr/dm_261201_Rodris_journey_from_university_to_the_Ballon_dOr.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50656346/rodri-journey-university-ballon-dor",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50647159",
+      "type": "Story",
+      "headline": "How the 49ers' pass rush found its rhythm for nine sacks against the Seahawks",
+      "description": "The 49ers' pass rush has been \"knocking on the door\" for a big game this season. It finally broke out with nine sacks against the Seahawks in Week 12.",
+      "published": "2026-12-01T15:48:54Z",
+      "byline": "Nick Wagoner",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753792_608x342_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50647159/san-francisco-49ers-defensive-line-improvements-bosa-buckner",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50653966",
+      "type": "Media",
+      "headline": "Which team is the biggest threat to the Bills in the AFC?",
+      "description": "Which team is the biggest threat to the Bills in the AFC?",
+      "published": "2026-12-01T15:03:46Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/ss_20261201_093901918_3770493582/ss_20261201_093901918_3770493582.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50653966/which-team-biggest-threat-bills-afc",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50653722",
+      "type": "HeadlineNews",
+      "headline": "Frenkie de Jong injury a 'bitter pill to swallow' for Barcelona - Hansi Flick",
+      "description": "Barcelona coach Hansi Flick said it's a \"bitter pill to swallow\" after losing Frenkie de Jong for upcoming games against Atlético Madrid and Manchester City.",
+      "published": "2026-12-01T14:09:41Z",
+      "byline": "Sam Marsden",
+      "image": "https://a.espncdn.com/photo/2026/1201/r1753968_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50653076",
+      "type": "Story",
+      "headline": "Erling Haaland, Manchester City stars officially release new 2026-27 fourth kit",
+      "description": "Manchester City raised eyebrows last week when, unannounced, they ran out against Napoli clad in a new, bright orange kit. Now it's officially released.",
+      "published": "2026-12-01T12:31:22Z",
+      "byline": "Chris Wright",
+      "image": "https://a.espncdn.com/photo/2026/1201/r1753927_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50653076/manchester-city-kit-erling-haaland",
       "premium": false,
       "team": "382",
       "league": {
@@ -23,14 +105,14 @@
       }
     },
     {
-      "id": "50648629",
-      "type": "Media",
-      "headline": "Hislop: This gives VAR's doubters more ammunition",
-      "description": "Shaka Hislop believes the VAR controversy in Manchester City's draw with Arsenal could do serious damage to the technology's reputation and fuel those who question its value.",
-      "published": "2026-12-01T00:01:20Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Hislop_This_gives_VARs_doubters_more_ammunition_2026_11_30/dm_261130_COM_SOC_ANALYSIS_Hislop_This_gives_VARs_doubters_more_ammunition_2026_11_30.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50648629/gives-var-doubters-more-ammunition",
+      "id": "50652426",
+      "type": "HeadlineNews",
+      "headline": "Sources: VAR alternative? Manager challenges set for EFL Trophy trial",
+      "description": "The English Football League plans to implement a pilot scheme where managers will have two challenges per game on refereeing calls, sources told ESPN.",
+      "published": "2026-12-01T12:24:53Z",
+      "byline": "Tom Hamilton",
+      "image": "https://a.espncdn.com/photo/2026/1201/r1753908_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50652426/efl-trophy-var-manager-referee",
       "premium": false,
       "team": "382",
       "league": {
@@ -40,16 +122,33 @@
       }
     },
     {
-      "id": "50648606",
+      "id": "50652512",
       "type": "Media",
-      "headline": "Former EFL referee explains VAR decision not to award Man City a penalty",
-      "description": "Former professional referee Andy Davies explains why VAR official Darren England may have decided against awarding Manchester City a penalty against Arsenal.",
-      "published": "2026-12-01T00:00:25Z",
+      "headline": "Maresca: Entire world deserves Arsenal VAR explanation",
+      "description": "Enzo Maresca gives his opinion on the controversial handball decision in Manchester City's draw with Arsenal.",
+      "published": "2026-12-01T11:14:30Z",
       "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Former_EFL_referee_explains_VAR_decision_not_to_award_Man_City_a_penalty_2026_11_/dm_261130_COM_SOC_ANALYSIS_Former_EFL_referee_explains_VAR_decision_not_to_award_Man_City_a_penalty_2026_11_.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50648606/former-efl-referee-explains-var-decision-not-award-man-city-penalty",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/dm_261201_Maresca_Entire_world_deserves_Arsenal_VAR_explanation/dm_261201_Maresca_Entire_world_deserves_Arsenal_VAR_explanation.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50652512/entire-world-deserves-arsenal-var-explanation",
       "premium": false,
       "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50652416",
+      "type": "HeadlineNews",
+      "headline": "Pierre-Emerick Aubameyang won't apologise for celebrating against Barcelona",
+      "description": "Pierre-Emerick Aubameyang has explained why he celebrated his goal against former club Barcelona in Deportivo's 5-1 defeat to the LaLiga leaders on Sunday.",
+      "published": "2026-12-01T10:47:20Z",
+      "byline": "Adriana Garcia",
+      "image": "https://a.espncdn.com/photo/2026/1201/r1753907_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50652416/aubameyang-barcelona-deportivo-goal-celebration-la-liga",
+      "premium": false,
+      "team": "83",
       "league": {
         "id": "soccer",
         "name": "足球",
@@ -153,22 +252,6 @@
       }
     },
     {
-      "id": "50641517",
-      "type": "Media",
-      "headline": "Kyle Juszczyk discusses events that led up to postgame scuffle",
-      "description": "Kyle Juszczyk discusses events that led up to postgame scuffle",
-      "published": "2026-11-30T04:10:03Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/dm_261129_juice_presser/dm_261129_juice_presser.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50641517/kyle-juszczyk-discusses-events-led-postgame-scuffle",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50641429",
       "type": "Recap",
       "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
@@ -185,14 +268,14 @@
       }
     },
     {
-      "id": "50639938",
-      "type": "Media",
-      "headline": "49ers erase 14-point deficit for thrilling win over the Seahawks",
-      "description": "49ers erase 14-point deficit for thrilling win over the Seahawks",
-      "published": "2026-11-30T00:51:05Z",
+      "id": "50639935",
+      "type": "Recap",
+      "headline": "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17",
+      "description": "— The San Francisco 49ers had spent most of this season as front-runners, riding a dynamic offense that consistently built big leads and helped them win nine of their first 10 games.",
+      "published": "2026-11-30T02:28:33Z",
       "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50639938/49ers-erase-14-point-deficit-thrilling-win-seahawks",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873091.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873091",
       "premium": false,
       "team": "sf",
       "league": {
@@ -214,57 +297,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50634597",
-      "type": "HeadlineNews",
-      "headline": "Flick in awe of Raphinha's 'hunger' after third hat trick of season for Barça",
-      "description": "Barcelona coach Hansi Flick is in awe of Raphinha's hunger for goals after the Brazilian netted his third hat-trick of the season in Sunday's 5-1 victory over Deportivo A Coruña in LaLiga.",
-      "published": "2026-11-29T18:34:51Z",
-      "byline": "Sam Marsden",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753090_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50634597/flick-awe-raphinha-third-hat-trick-barcelona",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50634102",
-      "type": "Media",
-      "headline": "Raphinha scores hat trick in Barcelona's win",
-      "description": "Raphinha scores hat trick in Barcelona's win",
-      "published": "2026-11-29T17:41:02Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/14dc5a5ff33242a08363f584dbaaceb7760/14dc5a5ff33242a08363f584dbaaceb7760.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50634102/raphinha-scores-hat-trick-barcelona-win",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50634238",
-      "type": "Media",
-      "headline": "Moreno: Barcelona still make too many mistakes despite 5-1 win",
-      "description": "The ESPN FC crew discuss Barcelona's 5-1 win in LaLiga over Deportivo, which puts them six points ahead in LaLiga.",
-      "published": "2026-11-29T17:40:37Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/dm_261129_COM_SOC_Analysis_MorenoA_Barcelona_still_make_too_many_mistakes_despite_5-1_win_20261129_GLOBAL/dm_261129_COM_SOC_Analysis_MorenoA_Barcelona_still_make_too_many_mistakes_despite_5-1_win_20261129_GLOBAL.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50634238/barcelona-make-too-many-mistakes-5-1-win",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
       }
     },
     {
@@ -380,22 +412,6 @@
       }
     },
     {
-      "id": "50582828",
-      "type": "Story",
-      "headline": "Bills edge Chiefs with last-second FG in low-scoring battle",
-      "description": "The Bills won their seventh straight, snapping the Chiefs' win streak at three in a sloppy, low-scoring thriller.",
-      "published": "2026-11-27T05:59:59Z",
-      "byline": "Nick Suss and Nate Taylor",
-      "image": "https://a.espncdn.com/photo/2026/1127/r1751944_608x342_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50582828/2026-nfl-buffalo-bills-kansas-city-chiefs-thanksgiving",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50608117",
       "type": "Media",
       "headline": "Stephen A. can't stop laughing at Cowboys after Thanksgiving collapse",
@@ -404,22 +420,6 @@
       "byline": null,
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/ss_20261126_211651365_3762692/ss_20261126_211651365_3762692.jpg",
       "link": "https://www.espn.com/video/clip/_/id/50608117/stephen-stop-laughing-cowboys-thanksgiving-collapse",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50605786",
-      "type": "Story",
-      "headline": "Joe Milton has huge game as Eagles shock Cowboys",
-      "description": "Dallas blew a 21-point lead as Philly made a spectacular comeback with Milton at the helm.",
-      "published": "2026-11-27T02:43:27Z",
-      "byline": "Todd Archer and Tim McManus",
-      "image": "https://a.espncdn.com/photo/2026/1127/r1751854_608x342_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50605786/cowboys-eagles-thanksgiving-dak-prescott-saquon-barkley",
       "premium": false,
       "team": "phi",
       "league": {
