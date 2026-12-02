@@ -1626,5 +1626,20 @@
     ],
     "source": "rss",
     "foundAt": "2026-12-02T03:31:08.097Z"
+  },
+  "nba:401910075": {
+    "videos": [
+      {
+        "id": "d1-ZX420MVc",
+        "title": "JAZZ at WARRIORS | FULL GAME HIGHLIGHTS | December 1, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=d1-ZX420MVc",
+        "thumbnail": "https://i.ytimg.com/vi/d1-ZX420MVc/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-02T05:56:43+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-02T07:31:08.729Z"
   }
 }
