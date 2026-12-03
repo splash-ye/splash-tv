@@ -1,19 +1,185 @@
 {
   "version": 3,
-  "day": "20261202",
-  "generatedAt": "2026-12-02T05:01:21.422Z",
+  "day": "20261203",
+  "generatedAt": "2026-12-03T05:01:22.479Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
     {
-      "id": "50657796",
+      "id": "50667513",
+      "type": "Story",
+      "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
+      "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
+      "published": "2026-12-03T02:01:16Z",
+      "byline": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50668934",
       "type": "Media",
-      "headline": "Why the Eagles' defense has a good fantasy matchup against the Cardinals",
-      "description": "Why the Eagles' defense has a good fantasy matchup against the Cardinals",
-      "published": "2026-12-02T02:03:27Z",
+      "headline": "49ers face QB conundrum ahead of Giants matchup",
+      "description": "Nick Wagoner details the injury concerns the 49ers have at quarterback.",
+      "published": "2026-12-03T01:08:49Z",
       "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/ss_20261201_183554327_37711141126/ss_20261201_183554327_37711141126.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50657796/why-eagles-defense-good-fantasy-matchup-cardinals",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Niners_QBs_IA/dm_261202_Niners_QBs_IA.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50668934/49ers-face-qb-conundrum-ahead-giants-matchup",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50668930",
+      "type": "HeadlineNews",
+      "headline": "Simeone wonders 'what would happen' if Yamal could play for Atlético",
+      "description": "Diego Simeone said Lamine Yamal made the difference in Barcelona's 2-1 win at Camp Nou on Wednesday, with the coach arguing his Atlético Madrid team \"can't bring in those [kind of] players.\"",
+      "published": "2026-12-03T00:23:29Z",
+      "byline": "Alex Kirkland",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1754793_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50668930/simeone-wonders-yamal-atletico-madrid",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50668764",
+      "type": "HeadlineNews",
+      "headline": "Maresca asks Haaland for leadership after becoming City's second-highest scorer",
+      "description": "Enzo Maresca hailed Erling Haaland for his leadership as much as his goals on another landmark night for the striker.",
+      "published": "2026-12-03T00:09:22Z",
+      "byline": "PA",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754783_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50668764/erling-haaland-enzo-maresca-man-city",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50668805",
+      "type": "Media",
+      "headline": "Yamal and Raphinha give Barcelona win over Atlético Madrid",
+      "description": "Raphinha and Lamine Yamal score in Barcelona's 2-1 win over Atlético Madrid in LaLiga.",
+      "published": "2026-12-02T23:46:53Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50668805/yamal-raphinha-give-barcelona-win-atletico-madrid",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50668306",
+      "type": "Media",
+      "headline": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
+      "description": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
+      "published": "2026-12-02T23:08:45Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Analysis_Has_Yamal_become_E280981088/dm_261202_COM_SOC_Analysis_Has_Yamal_become_E280981088.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50668306/has-yamal-become-inevitable-barcelona-win-vs-atletico-madrid",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "49703019",
+      "type": "Story",
+      "headline": "VAR review: Why did Liverpool's goal vs. Sunderland stand?",
+      "description": "VAR often causes controversy, but how are decisions made? Our resident ref, Andy Davies, explains all.",
+      "published": "2026-12-02T22:23:03Z",
+      "byline": "Andy Davies",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754661_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50605057",
+      "type": "Recap",
+      "headline": "Haaland helps City beat Leeds for first Premier League win since October",
+      "description": "Erling Haaland became Manchester City's second-highest goalscorer as his side returned to winning ways with a 2-0 victory over Leeds United at the Etihad Stadium.",
+      "published": "2026-12-02T22:06:11Z",
+      "byline": "PA",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754675_1296x729_16-9.jpg",
+      "link": "http://www.espn.com/soccer/report/_/gameId/401879218",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50666777",
+      "type": "Preview",
+      "headline": "Rams host Chiefs on Thursday night for the first time since their epic 54-51 showdown in 2018",
+      "description": "— When the Kansas City Chiefs last visited the Los Angeles Rams eight years ago, two rising NFL contenders put on a spectacular show featuring 1,001 total yards, 14 touchdowns and a whirlwind of drama that ended in ",
+      "published": "2026-12-02T20:26:33Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873096",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50666551",
+      "type": "Media",
+      "headline": "Are the Chiefs as good as their record suggests?",
+      "description": "Are the Chiefs as good as their record suggests?",
+      "published": "2026-12-02T20:24:04Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/ss_20261202_145806250_3772332/ss_20261202_145806250_3772332.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50666551/are-chiefs-good-their-record-suggests",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50665830",
+      "type": "HeadlineNews",
+      "headline": "Sources: Eagles TE Dallas Goedert out vs. Cardinals with shoulder injury",
+      "description": "Eagles tight end Dallas Goedert will miss Sunday's game against the Cardinals because of a right shoulder injury, sources told NFL Network's Ian Rapoport.",
+      "published": "2026-12-02T19:36:03Z",
+      "byline": "Tim McManus",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754573_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50665830/eagles-te-dallas-goedert-shoulder-vs-cardinals",
       "premium": false,
       "team": "phi",
       "league": {
@@ -22,20 +188,51 @@
       }
     },
     {
-      "id": "50656346",
-      "type": "Media",
-      "headline": "Rodri's journey from university to the Ballon d'Or",
-      "description": "Martin Ainstein retraces the footsteps of a young Rodri to find out why the Ballon d'Or winner's career almost ended before it even began.",
-      "published": "2026-12-01T19:48:12Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/dm_261201_Rodris_journey_from_university_to_the_Ballon_dOr/dm_261201_Rodris_journey_from_university_to_the_Ballon_dOr.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50656346/rodri-journey-university-ballon-dor",
+      "id": "50665918",
+      "type": "HeadlineNews",
+      "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
+      "description": "Chiefs running back Kenneth Walker doesn't have an injury status for Thursday night's game against the Rams and is set to return after missing the past 3 games.",
+      "published": "2026-12-02T19:21:28Z",
+      "byline": "Nate Taylor",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754576_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
       "premium": false,
-      "team": "83",
+      "team": "kc",
       "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50660879",
+      "type": "Recap",
+      "headline": "Ace Bailey scores season-best 26 points as Jazz rally from 21 down to beat Warriors 114-110",
+      "description": "— Ace Bailey scored a season-high 26 points, Darryn Peterson's four-point play with 8:43 remaining put Utah ahead by 10 and the Jazz rallied from down 21 early to beat the Golden State Warriors 114-110 on Tuesday night.",
+      "published": "2026-12-02T07:04:36Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910075.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nba/recap?gameId=401910075",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50660836",
+      "type": "Media",
+      "headline": "Jazz erase 21-point deficit and beat the Warriors",
+      "description": "Jazz erase 21-point deficit and beat the Warriors",
+      "published": "2026-12-02T05:55:22Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/5bc3accf-ebbb-44c3-9662-4f737841fdcb/5bc3accf-ebbb-44c3-9662-4f737841fdcb.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50660836/jazz-erase-21-point-deficit-beat-warriors",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
       }
     },
     {
@@ -68,91 +265,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50653722",
-      "type": "HeadlineNews",
-      "headline": "Frenkie de Jong injury a 'bitter pill to swallow' for Barcelona - Hansi Flick",
-      "description": "Barcelona coach Hansi Flick said it's a \"bitter pill to swallow\" after losing Frenkie de Jong for upcoming games against Atlético Madrid and Manchester City.",
-      "published": "2026-12-01T14:09:41Z",
-      "byline": "Sam Marsden",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1753968_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50653076",
-      "type": "Story",
-      "headline": "Erling Haaland, Manchester City stars officially release new 2026-27 fourth kit",
-      "description": "Manchester City raised eyebrows last week when, unannounced, they ran out against Napoli clad in a new, bright orange kit. Now it's officially released.",
-      "published": "2026-12-01T12:31:22Z",
-      "byline": "Chris Wright",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1753927_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50653076/manchester-city-kit-erling-haaland",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50652426",
-      "type": "HeadlineNews",
-      "headline": "Sources: VAR alternative? Manager challenges set for EFL Trophy trial",
-      "description": "The English Football League plans to implement a pilot scheme where managers will have two challenges per game on refereeing calls, sources told ESPN.",
-      "published": "2026-12-01T12:24:53Z",
-      "byline": "Tom Hamilton",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1753908_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50652426/efl-trophy-var-manager-referee",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50652512",
-      "type": "Media",
-      "headline": "Maresca: Entire world deserves Arsenal VAR explanation",
-      "description": "Enzo Maresca gives his opinion on the controversial handball decision in Manchester City's draw with Arsenal.",
-      "published": "2026-12-01T11:14:30Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/dm_261201_Maresca_Entire_world_deserves_Arsenal_VAR_explanation/dm_261201_Maresca_Entire_world_deserves_Arsenal_VAR_explanation.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50652512/entire-world-deserves-arsenal-var-explanation",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50652416",
-      "type": "HeadlineNews",
-      "headline": "Pierre-Emerick Aubameyang won't apologise for celebrating against Barcelona",
-      "description": "Pierre-Emerick Aubameyang has explained why he celebrated his goal against former club Barcelona in Deportivo's 5-1 defeat to the LaLiga leaders on Sunday.",
-      "published": "2026-12-01T10:47:20Z",
-      "byline": "Adriana Garcia",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1753907_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50652416/aubameyang-barcelona-deportivo-goal-celebration-la-liga",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
       }
     },
     {
@@ -220,22 +332,6 @@
       }
     },
     {
-      "id": "50640635",
-      "type": "HeadlineNews",
-      "headline": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
-      "description": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.",
-      "published": "2026-11-30T05:10:37Z",
-      "byline": "Anthony Slater",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753386_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
       "id": "50641423",
       "type": "Media",
       "headline": "LA Clippers vs. Golden State Warriors: Game Highlights",
@@ -268,54 +364,6 @@
       }
     },
     {
-      "id": "50639935",
-      "type": "Recap",
-      "headline": "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17",
-      "description": "— The San Francisco 49ers had spent most of this season as front-runners, riding a dynamic offense that consistently built big leads and helped them win nine of their first 10 games.",
-      "published": "2026-11-30T02:28:33Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873091.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/recap?gameId=401873091",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50634772",
-      "type": "HeadlineNews",
-      "headline": "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker",
-      "description": "Chiefs coach Andy Reid told reporters that the team is changing kickers: Justin Tucker will kick Thursday night against the Rams instead of Harrison Butker.",
-      "published": "2026-11-29T20:16:18Z",
-      "byline": "Nate Taylor",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753083_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50634772/chiefs-benching-struggling-kicker-butker-favor-tucker",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50631132",
-      "type": "HeadlineNews",
-      "headline": "NFL expected to review catch rules again after recent controversial calls",
-      "description": "The NFL is expected to hold more discussions this offseason about what constitutes a catch after recent plays involving Rashee Rice and Parker Washington.",
-      "published": "2026-11-29T13:42:01Z",
-      "byline": "Adam Schefter",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752858_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50631132/nfl-expected-review-catch-rules-controversial-plays",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50627861",
       "type": "Recap",
       "headline": "Penn State rallies from 20-point deficit, wins 27-26 for its 15th straight victory at Maryland",
@@ -329,54 +377,6 @@
       "league": {
         "id": "cfb",
         "name": "NCAAF"
-      }
-    },
-    {
-      "id": "50619611",
-      "type": "Preview",
-      "headline": "Golden State plays Los Angeles, seeks 9th straight home win",
-      "description": "Los Angeles Clippers (4-14, 13th in the Western Conference) vs. Golden State Warriors (10-9, 10th in the Western Conference)",
-      "published": "2026-11-28T07:03:38Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nba/preview?gameId=401910059",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50609968",
-      "type": "HeadlineNews",
-      "headline": "Rashee Rice, Chiefs believe he caught pivotal 3rd-down pass late vs. Bills",
-      "description": "WR Rashee Rice -- along with several members of the Chiefs -- felt he caught the ball on a pivotal third-down pass with less than two minutes left at the Bills.",
-      "published": "2026-11-27T13:50:21Z",
-      "byline": "Nate Taylor",
-      "image": "https://a.espncdn.com/photo/2026/1127/r1751967_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50609968/rashee-rice-chiefs-believe-caught-pivotal-3rd-pass",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50609140",
-      "type": "Recap",
-      "headline": "Tyler Bass hits 57-yard field goal as time expires to lift Bills past Chiefs, 13-10",
-      "description": "— After sharing top billing, Buffalo’s Josh Allen and Kansas City’s Patrick Mahomes proved no match for the elements in the latest showdown of...",
-      "published": "2026-11-27T07:25:32Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873082.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/recap?gameId=401873082",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
       }
     },
     {
