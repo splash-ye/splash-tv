@@ -1698,5 +1698,20 @@
       }
     ],
     "foundAt": "2026-12-03T07:15:50.478Z"
+  },
+  "soccer:401882700": {
+    "videos": [
+      {
+        "id": "BYr94jwHTB0",
+        "title": "Barcelona vs. Atletico Madrid | LALIGA Highlights | ESPN FC",
+        "channelId": "UC6c1z7bA__85CIWZ_jpCK-Q",
+        "url": "https://www.youtube.com/watch?v=BYr94jwHTB0",
+        "thumbnail": "https://i.ytimg.com/vi/BYr94jwHTB0/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-02T22:41:52+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-03T07:45:49.300Z"
   }
 }
