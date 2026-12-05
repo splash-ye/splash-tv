@@ -1,67 +1,329 @@
 {
   "version": 3,
-  "day": "20261204",
-  "generatedAt": "2026-12-04T05:01:23.105Z",
+  "day": "20261205",
+  "generatedAt": "2026-12-05T05:01:19.065Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
     {
+      "id": "50689520",
+      "type": "Media",
+      "headline": "Is Josh Downs the Chiefs' new No. 1 receiver?",
+      "description": "Nate Taylor reports the latest on the Chiefs' depth chart at wide receiver.",
+      "published": "2026-12-05T04:35:21Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Chiefs_Josh_Downs/dm_261204_Chiefs_Josh_Downs.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50689520/is-josh-downs-chiefs-new-no-1-receiver",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50686648",
+      "type": "HeadlineNews",
+      "headline": "49ers QB Brock Purdy (ankle) 'good to go' vs. Giants, says Kyle Shanahan",
+      "description": "49ers head coach Kyle Shanahan says QB Brock Purdy is \"good to go\" against the Giants after missing last week's game with an ankle injury.",
+      "published": "2026-12-05T01:00:54Z",
+      "byline": "Nick Wagoner",
+      "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50677030",
+      "type": "Story",
+      "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
+      "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
+      "published": "2026-12-05T00:22:21Z",
+      "byline": "Nick Wagoner",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50687095",
+      "type": "HeadlineNews",
+      "headline": "Stephen Curry back at Warriors practice as he nears return",
+      "description": "Stephen Curry was back at practice with the Warriors on Friday as he targets next week to make his return from a torn right oblique muscle.",
+      "published": "2026-12-04T23:40:23Z",
+      "byline": null,
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755678_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50678137",
+      "type": "Preview",
+      "headline": "49ers move toward clinching a playoff spot as they visit the NFC East-leading Giants",
+      "description": "— After each staging a comeback to keep their winning ways going, the San Francisco 49ers visit the New York Giants on...",
+      "published": "2026-12-04T22:00:33Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873095.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873095",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50686850",
+      "type": "Media",
+      "headline": "The NFL and NFLPA have started their investigation",
+      "description": "Timothy McManus breaks down the investigation timeline surrounding the medical handling of Jalen Hurts. (edited)",
+      "published": "2026-12-04T21:52:02Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Jalen_Hurts_investigation/dm_261204_Jalen_Hurts_investigation.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50686850/the-nfl-nflpa-started-their-investigation",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50685354",
+      "type": "HeadlineNews",
+      "headline": "NFLPA, NFL launch review of Jalen Hurts' medical diagnosis",
+      "description": "The NFLPA and the NFL have launched a joint review of the events surrounding Jalen Hurts' diagnosis before and after the Eagles' game vs. the Jaguars in London.",
+      "published": "2026-12-04T19:46:08Z",
+      "byline": "Tim McManus",
+      "image": "https://a.espncdn.com/photo/2026/1019/r1732959_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50685354/nflpa-nfl-launch-review-jalen-hurts-medical-diagnosis",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50686173",
+      "type": "Media",
+      "headline": "Rapoport: NFL, NFLPA launching review into Jalen Hurts' medical diagnosis",
+      "description": "Rapoport: NFL, NFLPA launching review into Jalen Hurts' medical diagnosis",
+      "published": "2026-12-04T19:45:28Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_144039569_3775733/ss_20261204_144039569_3775733.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50686173/nfl-nflpa-launching-review-jalen-hurts-medical-diagnosis",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50685272",
+      "type": "Media",
+      "headline": "Chiefs defense shines in win over Rams",
+      "description": "Nate Taylor breaks down Kansas City's 17-10 win over the Rams and how the defense stepped up despite two interceptions from Patrick Mahomes.",
+      "published": "2026-12-04T16:47:18Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Chiefs_IA/dm_261204_Chiefs_IA.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50685272/chiefs-defense-shines-win-rams",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50684733",
+      "type": "Media",
+      "headline": "Chris Canty adamant Chiefs are still the 'team to beat' in the AFC",
+      "description": "Chris Canty adamant Chiefs are still the 'team to beat' in the AFC",
+      "published": "2026-12-04T15:35:34Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_103048264_3775527/ss_20261204_103048264_3775527.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50684733/chris-canty-adamant-chiefs-team-beat-afc",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50684096",
+      "type": "HeadlineNews",
+      "headline": "Lamine Yamal injury absence 'not easy' for Barcelona - Hansi Flick",
+      "description": "Barcelona coach Hansi Flick says it will not be easy to manage December without Lamine Yamal after the forward was sidelined with a hamstring injury.",
+      "published": "2026-12-04T13:55:35Z",
+      "byline": "Sam Marsden",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755461_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50684096/lamine-yamal-injury-barcelona-hansi-flick-la-liga",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50683933",
+      "type": "HeadlineNews",
+      "headline": "Real Madrid to face fourth-tier opponents in Copa del Rey, Barcelona meet Zaragoza",
+      "description": "Barcelona will visit Real Zaragoza and Real Madrid travel to Real Avila in the Copa del Rey, after the third round draw took place in Las Rozas, Madrid on Friday.",
+      "published": "2026-12-04T12:55:28Z",
+      "byline": "Alex Kirkland",
+      "image": "https://a.espncdn.com/photo/2026/1006/r1726712_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50683933/real-madrid-avila-barcelona-zaragoza",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50683392",
+      "type": "HeadlineNews",
+      "headline": "Man City boss Enzo Maresca: Let fans hear audio of VAR decision-making",
+      "description": "Enzo Maresca wants fans to hear the discussion between officials during VAR decisions after the controversial draw between Manchester City and Arsenal.",
+      "published": "2026-12-04T12:14:24Z",
+      "byline": "Rob Dawson",
+      "image": "https://a.espncdn.com/photo/2026/1013/r1730084_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50683392/enzo-maresca-man-city-transfers",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50683728",
+      "type": "Media",
+      "headline": "Maresca hopes audio of VAR's Gyökeres handball decision is released",
+      "description": "Enzo Maresca calls for the the release of the audio of VAR's decision-making process to not award Manchester City a late penalty against Arsenal.",
+      "published": "2026-12-04T12:13:50Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Maresca_hopes_audio_of_VARs_Gyokeres_handball_decision_is_released/dm_261204_Maresca_hopes_audio_of_VARs_Gyokeres_handball_decision_is_released.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50683728/maresca-hopes-audio-var-gyokeres-handball-decision-released",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50666909",
+      "type": "Story",
+      "headline": "Giants' defining stretch: For real or best of the rest?",
+      "description": "The Giants are aware they have a brutal upcoming schedule. Can they prove they're the real deal?",
+      "published": "2026-12-04T11:00:04Z",
+      "byline": "Jordan Raanan",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754598_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50666909/new-york-giants-tipping-point-week-13",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50683385",
+      "type": "Media",
+      "headline": "Hislop: Flick must do more to protect Lamine Yamal",
+      "description": "Shaka Hislop discusses Lamine Yamal's latest hamstring injury and why Hansi Flick must better manage the youngster's workload after his second hamstring injury of the year.",
+      "published": "2026-12-04T10:38:09Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_ANALYSIS_Hislop_Flick_must_do_more_to_protect_Lamine_Yamal_2026_12_4/dm_261204_COM_SOC_ANALYSIS_Hislop_Flick_must_do_more_to_protect_Lamine_Yamal_2026_12_4.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50683385/flick-do-more-protect-lamine-yamal",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50683079",
+      "type": "HeadlineNews",
+      "headline": "Erling Haaland backs Oli McBurnie for award, outscored by Hull striker",
+      "description": "Erling Haaland has pointed to Oli McBurnie to win the Premier League Player of the Month award, after he was outscored by the Hull City striker.",
+      "published": "2026-12-04T09:46:38Z",
+      "byline": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755424_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50683079/erling-haaland-oli-mcburnie-player-month",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50682463",
+      "type": "HeadlineNews",
+      "headline": "Justin Tucker hopes to win over Chiefs fans after hitting 3 FGs in debut vs. Rams",
+      "description": "In his first game in nearly two years, Justin Tucker made three of four field goal attempts in the Chiefs' 17-10 win over the Rams and said he hoped he could \"do right by Chiefs fans.\"",
+      "published": "2026-12-04T08:19:06Z",
+      "byline": "Nate Taylor",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755402_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50682463/justin-tucker-debuts-3-fgs-hopes-win-chiefs-fans",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50678964",
+      "type": "Story",
+      "headline": "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time",
+      "description": "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list.",
+      "published": "2026-12-04T05:10:39Z",
+      "byline": "Ben Golliver",
+      "image": "https://a.espncdn.com/photo/2026/1203/nba_klay_thompson_1296x729.jpg",
+      "link": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
       "id": "50677152",
       "type": "Story",
-      "headline": "Week 13 Thursday Night Football highlights: Mahomes leads Chiefs over Rams",
+      "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
       "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
-      "published": "2026-12-04T04:56:40Z",
+      "published": "2026-12-04T05:04:06Z",
       "byline": "Nate Taylor and Sarah Barshop",
       "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
       "link": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50679770",
-      "type": "Story",
-      "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
-      "description": "Despite throwing two interceptions, Patrick Mahomes and the defense pulled off a fourth-quarter win over the Rams.",
-      "published": "2026-12-04T04:56:13Z",
-      "byline": "Nate Taylor and Sarah Barshop",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755387_608x342_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50681702",
-      "type": "Media",
-      "headline": "Chiefs outlast Rams on the road in back-and-forth battle",
-      "description": "Chiefs outlast Rams on the road in back-and-forth battle",
-      "published": "2026-12-04T04:35:30Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50681585",
-      "type": "Recap",
-      "headline": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
-      "description": "— Kenneth Walker rushed for the go-ahead touchdown with 10:55 to play, Patrick Mahomes passed for 315 yards and the Kansas City Chiefs snapped the Los Angeles Rams' five-game winning streak with a 17-10 victory Thursday night.",
-      "published": "2026-12-04T04:14:33Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/recap?gameId=401873096",
       "premium": false,
       "team": "kc",
       "league": {
@@ -86,22 +348,6 @@
       }
     },
     {
-      "id": "50678964",
-      "type": "Story",
-      "headline": "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time",
-      "description": "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list.",
-      "published": "2026-12-04T02:52:33Z",
-      "byline": "Ben Golliver",
-      "image": "https://a.espncdn.com/photo/2026/1203/nba_klay_thompson_1296x729.jpg",
-      "link": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
       "id": "50679977",
       "type": "Media",
       "headline": "49ers face East Coast challenge with NFC West title in sight",
@@ -115,23 +361,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50679181",
-      "type": "Media",
-      "headline": "Hislop: Pro Ref's VAR statement was 'empty'",
-      "description": "Shaka Hislop questions Pro Ref's response to the Viktor Gyokeres handball decision.",
-      "published": "2026-12-03T23:41:19Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50679181/pro-ref-var-statement-was-empty",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
       }
     },
     {
@@ -151,22 +380,6 @@
       }
     },
     {
-      "id": "50678137",
-      "type": "Preview",
-      "headline": "49ers move toward clinching a playoff spot as they visit the NFC East-leading Giants",
-      "description": "— After each staging a comeback to keep their winning ways going, the San Francisco 49ers visit the New York Giants on...",
-      "published": "2026-12-03T21:08:42Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873095.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/preview?gameId=401873095",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50678002",
       "type": "Media",
       "headline": "Can Joe Milton keep his momentum going?",
@@ -175,171 +388,6 @@
       "byline": null,
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_NFL_InstantAnalysis_Eagles_IA/dm_261203_NFL_InstantAnalysis_Eagles_IA.jpg",
       "link": "https://www.espn.com/video/clip/_/id/50678002/can-joe-milton-keep-momentum-going",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50674582",
-      "type": "Story",
-      "headline": "Grading Premier League summer transfers: Which clubs, players have been hits?",
-      "description": "With the midseason point ahead, Bill Connelly assesses which Premier League team has benefited the most from summer transfers, who has suffered far more than expected, and how the top players have performed.",
-      "published": "2026-12-03T18:47:47Z",
-      "byline": "Bill Connelly",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755094_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50674582/premier-league-transfer-grades-ratings-analysis",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50675017",
-      "type": "HeadlineNews",
-      "headline": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game",
-      "description": "Giants linebacker Kayvon Thibodeaux says Kyle Juszczyk didn't follow the code by going public with what happened at the end of the Seahawks-49ers game.",
-      "published": "2026-12-03T18:07:32Z",
-      "byline": null,
-      "image": "https://a.espncdn.com/photo/2026/1014/r1730769_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50675948",
-      "type": "Media",
-      "headline": "What does Stephen A. think of Kayvon Thibodeaux's comments about Kyle Juszczyk?",
-      "description": "What does Stephen A. think of Kayvon Thibodeaux's comments about Kyle Juszczyk?",
-      "published": "2026-12-03T16:14:39Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_110225348_3774032/ss_20261203_110225348_3774032.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50675948/what-does-stephen-think-kayvon-thibodeaux-comments-kyle-juszczyk",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50443951",
-      "type": "Story",
-      "headline": "Chiefs-Rams betting preview: Give edge to defenses in Walker's return?",
-      "description": "Odds, analysis and recommended plays to help you bet Thursday's Chiefs-Rams game.",
-      "published": "2026-12-03T16:10:23Z",
-      "byline": "Eric Moody",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754900_608x342_16-9.jpg",
-      "link": "https://www.espn.com/espn/betting/story/_/id/50443951/nfl-week-13-odds-chiefs-rams-betting-preview-props",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50674952",
-      "type": "HeadlineNews",
-      "headline": "Yamal (hamstring) out for LaLiga leaders Barcelona until January",
-      "description": "Lamine Yamal will be out until January after injuring his hamstring in Barcelona's 2-1 win over Atlético Madrid on Wednesday.",
-      "published": "2026-12-03T14:35:38Z",
-      "byline": "Sam Marsden",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754727_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50675075",
-      "type": "Media",
-      "headline": "What does J.J. McCarthy need to do to upset the 49ers?",
-      "description": "What does J.J. McCarthy need to do to upset the 49ers?",
-      "published": "2026-12-03T14:21:41Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_091332325_3773981/ss_20261203_091332325_3773981.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50675075/what-does-jj-mccarthy-need-do-upset-49ers",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50674438",
-      "type": "HeadlineNews",
-      "headline": "Marc Guéhi: Arsenal draw a 'turning point' for Man City",
-      "description": "Marc Guéhi believes Manchester City turned a corner in Sunday's pulsating draw at Arsenal.",
-      "published": "2026-12-03T12:46:36Z",
-      "byline": "PA",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754996_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50674438/marc-guehi-manchester-city-arsenal-premier-league",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50672759",
-      "type": "Media",
-      "headline": "Lamine Yamal injury scare follows Barcelona masterclass vs. Atlético Madrid",
-      "description": "Sam Marsden reports on Lamine Yamal's standout performance and injury scare in Barcelona's 2-1 win over Atlético Madrid.",
-      "published": "2026-12-03T06:34:57Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Watchfolder_Sequence_436_16/dm_261203_Watchfolder_Sequence_436_16.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50672759/lamine-yamal-injury-scare-follows-barcelona-masterclass-vs-atletico-madrid",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50668930",
-      "type": "HeadlineNews",
-      "headline": "Simeone wonders 'what would happen' if Yamal could play for Atlético",
-      "description": "Diego Simeone said Lamine Yamal made the difference in Barcelona's 2-1 win at Camp Nou on Wednesday, with the coach arguing his Atlético Madrid team \"can't bring in those [kind of] players.\"",
-      "published": "2026-12-03T00:23:29Z",
-      "byline": "Alex Kirkland",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754793_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50668930/simeone-wonders-yamal-atletico-madrid",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50665830",
-      "type": "HeadlineNews",
-      "headline": "Sources: Eagles TE Dallas Goedert out vs. Cardinals with shoulder injury",
-      "description": "Eagles tight end Dallas Goedert will miss Sunday's game against the Cardinals because of a right shoulder injury, sources told NFL Network's Ian Rapoport.",
-      "published": "2026-12-02T19:36:03Z",
-      "byline": "Tim McManus",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754573_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50665830/eagles-te-dallas-goedert-shoulder-vs-cardinals",
       "premium": false,
       "team": "phi",
       "league": {
@@ -380,22 +428,6 @@
       }
     },
     {
-      "id": "50642483",
-      "type": "Preview",
-      "headline": "Golden State plays Utah, seeks 10th straight home win",
-      "description": "Utah Jazz (4-17, 14th in the Western Conference) vs. Golden State Warriors (11-9, ninth in the Western Conference)",
-      "published": "2026-11-30T07:03:38Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910075.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nba/preview?gameId=401910075",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
       "id": "50627861",
       "type": "Recap",
       "headline": "Penn State rallies from 20-point deficit, wins 27-26 for its 15th straight victory at Maryland",
@@ -409,38 +441,6 @@
       "league": {
         "id": "cfb",
         "name": "NCAAF"
-      }
-    },
-    {
-      "id": "50608884",
-      "type": "HeadlineNews",
-      "headline": "Will Shipley brushes off argument with coach Nick Sirianni: 'Emotions were running high'",
-      "description": "RB Will Shipley likened his sideline argument with coach Nick Sirianni to a Thanksgiving family spat in the wake of the Eagles' dramatic comeback win at Dallas.",
-      "published": "2026-11-27T06:26:41Z",
-      "byline": "Tim McManus",
-      "image": "https://a.espncdn.com/photo/2026/1127/r1751933_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50608884/will-shipley-brushes-argument-coach-nick-sirianni",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50609081",
-      "type": "HeadlineNews",
-      "headline": "Eagles QB Joe Milton wows teammates with breakout game in Dallas",
-      "description": "Eagles QB Joe Milton had a breakout game on the national stage, accounting for four touchdowns in a wild 39-38 come-from-behind win over the Cowboys.",
-      "published": "2026-11-27T06:10:08Z",
-      "byline": "Tim McManus",
-      "image": "https://a.espncdn.com/photo/2026/1127/r1751939_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50609081/eagles-qb-joe-milton-wows-teammates-breakout-game-dallas",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
       }
     }
   ],
