@@ -1904,5 +1904,20 @@
     ],
     "source": "rss",
     "foundAt": "2026-12-06T13:31:07.498Z"
+  },
+  "nfl:401873095": {
+    "videos": [
+      {
+        "id": "q3QIHoo82js",
+        "title": "San Francisco 49ers vs. New York Giants Game Highlights | NFL 2026 Season Week 13",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=q3QIHoo82js",
+        "thumbnail": "https://i.ytimg.com/vi/q3QIHoo82js/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-06T21:39:48.685Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-06T22:15:48.685Z"
   }
 }
