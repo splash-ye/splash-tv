@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "day": "20261205",
-  "generatedAt": "2026-12-05T05:01:18.347Z",
+  "day": "20261206",
+  "generatedAt": "2026-12-06T05:01:20.436Z",
   "cfgKey": "[{\"id\":\"nba\",\"name\":\"NBA\",\"sport\":\"basketball\",\"league\":\"nba\",\"teams\":[\"gs\"],\"marquee\":{\"type\":\"leagueTop\",\"topN\":8},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"nba\",\"marquee\":true,\"channels\":[\"UCWJ2lWNubArHWmf3FIHbfcQ\"],\"roundups\":[\"nightly\",\"topPlays\"]},\"standings\":{\"groupOrder\":[\"Western Conference\",\"Eastern Conference\"]}},{\"id\":\"nfl\",\"name\":\"NFL\",\"sport\":\"football\",\"league\":\"nfl\",\"teams\":[\"sf\",\"kc\",\"phi\"],\"marquee\":{\"type\":\"divisionTop\",\"perDivision\":2,\"winningRecord\":true},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"nfl\",\"marquee\":true,\"channels\":[\"UCDVYQ4Zhbm3S2dlz7P1GBDg\"],\"roundups\":[\"top15\"]},\"standings\":{\"level\":3}},{\"id\":\"cfb\",\"name\":\"NCAAF\",\"sport\":\"football\",\"league\":\"college-football\",\"teams\":[\"psu\"],\"scoreboardParams\":\"groups=80&limit=300\",\"marquee\":{\"type\":\"poll\",\"topN\":15,\"polls\":[\"cfp\",\"ap\"]},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"cfb\",\"marquee\":true,\"channels\":[\"UCXnslB_TwYqScBRf4bPf3vA\",\"UCpwix-O6ceqMgdxhqIynzFA\"]},\"standings\":{\"polls\":[\"cfp\",\"ap\"]}},{\"id\":\"soccer\",\"name\":\"足球\",\"nameEn\":\"Soccer\",\"sport\":\"soccer\",\"teams\":[],\"competitions\":[{\"league\":\"eng.1\",\"name\":\"英超\",\"nameEn\":\"Premier League\",\"channels\":[\"UCqZQlzSHbVJrwrn5XvzrzcA\"]},{\"league\":\"esp.1\",\"name\":\"西甲\",\"nameEn\":\"LaLiga\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\",\"UCTv-XvfzLX3i4IGWAm4sbmA\"]},{\"league\":\"uefa.champions\",\"name\":\"欧冠\",\"nameEn\":\"Champions League\",\"channels\":[\"UCET00YnetHT7tOpu12v8jxg\"]},{\"league\":\"eng.fa\",\"name\":\"足总杯\",\"nameEn\":\"FA Cup\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]},{\"league\":\"esp.copa_del_rey\",\"name\":\"国王杯\",\"nameEn\":\"Copa del Rey\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]}],\"marquee\":{\"type\":\"fixedList\",\"criteria\":\"豪门对决\",\"criteriaEn\":\"Big clubs\",\"clubs\":[\"382\",\"359\",\"364\",\"363\",\"86\",\"83\",\"1068\",\"132\",\"160\"],\"clubNames\":\"曼城 阿森纳 利物浦 切尔西 皇马 巴萨 马竞 拜仁 巴黎圣日耳曼\",\"lookupLeagues\":[\"ger.1\",\"fra.1\"]},\"news\":{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]},\"highlights\":{\"matcher\":\"soccer\",\"marquee\":true,\"aliases\":{\"83\":[\"Barcelona\",\"Barca\",\"FC Barcelona\"],\"86\":[\"Real Madrid\"],\"132\":[\"Bayern Munich\",\"Bayern Munchen\",\"FC Bayern\",\"Bayern\"],\"160\":[\"Paris Saint-Germain\",\"Paris Saint Germain\",\"PSG\",\"Paris\"],\"359\":[\"Arsenal\"],\"363\":[\"Chelsea\"],\"364\":[\"Liverpool\"],\"382\":[\"Man City\",\"Manchester City\"],\"1068\":[\"Atletico Madrid\",\"Atletico de Madrid\",\"Atletico\",\"Atleti\"]}}}]",
   "partial": false,
   "daysAhead": 7,
@@ -556,124 +556,6 @@
   ],
   "games": [
     {
-      "id": "401909450",
-      "date": "2026-12-05T00:00Z",
-      "timeValid": true,
-      "name": "Philadelphia 76ers at Atlanta Hawks",
-      "shortName": "PHI @ ATL",
-      "seasonYear": 2027,
-      "seasonTypeId": 2,
-      "week": null,
-      "note": "NBA Cup - Quarterfinals",
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "1",
-        "abbr": "ATL",
-        "name": "Atlanta Hawks",
-        "short": "Hawks",
-        "location": "Atlanta",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "score": "107",
-        "winner": true,
-        "record": "14-8",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "20",
-        "abbr": "PHI",
-        "name": "Philadelphia 76ers",
-        "short": "76ers",
-        "location": "Philadelphia",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": "98",
-        "winner": false,
-        "record": "18-6",
-        "rank": null
-      },
-      "venue": "State Farm Arena",
-      "broadcasts": [
-        "Prime Video"
-      ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401909450/76ers-hawks",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      },
-      "focusIds": [],
-      "tags": [
-        "marquee"
-      ],
-      "ranks": {
-        "home": "#8",
-        "away": "#3"
-      }
-    },
-    {
-      "id": "401869533",
-      "date": "2026-12-05T01:00Z",
-      "timeValid": true,
-      "name": "Texas Tech Red Raiders at Utah Utes",
-      "shortName": "TTU VS UTAH",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 14,
-      "note": "Edward Jones Big 12 Championship",
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "254",
-        "abbr": "UTAH",
-        "name": "Utah Utes",
-        "short": "Utah",
-        "location": "Utah",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-        "score": "34",
-        "winner": null,
-        "record": "12-0",
-        "rank": 2
-      },
-      "away": {
-        "side": "away",
-        "id": "2641",
-        "abbr": "TTU",
-        "name": "Texas Tech Red Raiders",
-        "short": "Texas Tech",
-        "location": "Texas Tech",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-        "score": "33",
-        "winner": null,
-        "record": "11-1",
-        "rank": 9
-      },
-      "venue": "AT&T Stadium",
-      "broadcasts": [
-        "ABC"
-      ],
-      "link": "https://www.espn.com/college-football/boxscore/_/gameId/401869533",
-      "league": {
-        "id": "cfb",
-        "name": "NCAAF"
-      },
-      "focusIds": [],
-      "tags": [
-        "marquee"
-      ],
-      "ranks": {
-        "home": "#2",
-        "away": "#8"
-      }
-    },
-    {
       "id": "401879213",
       "date": "2026-12-05T12:30Z",
       "timeValid": true,
@@ -684,9 +566,9 @@
       "week": null,
       "note": null,
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Scheduled"
+        "state": "post",
+        "completed": true,
+        "detail": "FT"
       },
       "home": {
         "side": "home",
@@ -696,9 +578,9 @@
         "short": "Chelsea",
         "location": "Chelsea",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-        "score": "0",
-        "winner": false,
-        "record": "6-1-6",
+        "score": "3",
+        "winner": true,
+        "record": "7-1-6",
         "rank": null
       },
       "away": {
@@ -711,7 +593,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
         "score": "0",
         "winner": false,
-        "record": "7-4-2",
+        "record": "7-4-3",
         "rank": null
       },
       "venue": "Stamford Bridge",
@@ -745,9 +627,9 @@
       "week": 14,
       "note": "ACC Championship",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/5 - 12:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -757,9 +639,9 @@
         "short": "Miami",
         "location": "Miami",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-        "score": "0",
-        "winner": null,
-        "record": "11-1",
+        "score": "31",
+        "winner": false,
+        "record": "11-2",
         "rank": 6
       },
       "away": {
@@ -770,9 +652,9 @@
         "short": "Wake Forest",
         "location": "Wake Forest",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-        "score": "0",
-        "winner": null,
-        "record": "11-1",
+        "score": "34",
+        "winner": true,
+        "record": "12-1",
         "rank": 7
       },
       "venue": "Bank of America Stadium",
@@ -804,9 +686,9 @@
       "week": 14,
       "note": "SEC Championship",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/5 - 4:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -816,9 +698,9 @@
         "short": "Georgia",
         "location": "Georgia",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-        "score": "0",
-        "winner": null,
-        "record": "11-1",
+        "score": "34",
+        "winner": true,
+        "record": "12-1",
         "rank": 1
       },
       "away": {
@@ -829,9 +711,9 @@
         "short": "Texas",
         "location": "Texas",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-        "score": "0",
-        "winner": null,
-        "record": "10-2",
+        "score": "17",
+        "winner": false,
+        "record": "10-3",
         "rank": 3
       },
       "venue": "Mercedes-Benz Stadium",
@@ -863,9 +745,9 @@
       "week": 14,
       "note": "Big Ten Championship",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/5 - 8:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -875,9 +757,9 @@
         "short": "Indiana",
         "location": "Indiana",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-        "score": "0",
-        "winner": null,
-        "record": "10-2",
+        "score": "31",
+        "winner": true,
+        "record": "11-2",
         "rank": 11
       },
       "away": {
@@ -888,9 +770,9 @@
         "short": "UCLA",
         "location": "UCLA",
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-        "score": "0",
-        "winner": null,
-        "record": "10-2",
+        "score": "21",
+        "winner": false,
+        "record": "10-3",
         "rank": 14
       },
       "venue": "Lucas Oil Stadium",
@@ -922,9 +804,9 @@
       "week": null,
       "note": "NBA Cup - Quarterfinals",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "12/5 - 10:00 PM EST"
+        "detail": "8:48 - 4th"
       },
       "home": {
         "side": "home",
@@ -934,7 +816,7 @@
         "short": "Trail Blazers",
         "location": "Portland",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "score": "0",
+        "score": "70",
         "winner": null,
         "record": "15-7",
         "rank": null
@@ -947,7 +829,7 @@
         "short": "Grizzlies",
         "location": "Memphis",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "score": "0",
+        "score": "83",
         "winner": null,
         "record": "15-8",
         "rank": null
@@ -956,7 +838,7 @@
       "broadcasts": [
         "Prime Video"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401909453/grizzlies-trail-blazers",
+      "link": "https://www.espn.com/nba/game?gameId=401909453",
       "league": {
         "id": "nba",
         "name": "NBA"
@@ -1444,6 +1326,181 @@
         "follow"
       ],
       "ranks": null
+    },
+    {
+      "id": "401878742",
+      "date": "2026-12-12T17:30Z",
+      "timeValid": true,
+      "name": "Chelsea at Manchester City",
+      "shortName": "CHE @ MNC",
+      "seasonYear": 2026,
+      "seasonTypeId": 14308,
+      "week": null,
+      "note": null,
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "Scheduled"
+      },
+      "home": {
+        "side": "home",
+        "id": "382",
+        "abbr": "MNC",
+        "name": "Manchester City",
+        "short": "Man City",
+        "location": "Manchester City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+        "score": "0",
+        "winner": false,
+        "record": "8-3-3",
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "363",
+        "abbr": "CHE",
+        "name": "Chelsea",
+        "short": "Chelsea",
+        "location": "Chelsea",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+        "score": "0",
+        "winner": false,
+        "record": "7-1-6",
+        "rank": null
+      },
+      "venue": "Etihad Stadium",
+      "broadcasts": [],
+      "link": "https://www.espn.com/soccer/match/_/gameId/401878742/chelsea-manchester-city",
+      "league": {
+        "id": "soccer",
+        "name": "英超",
+        "nameEn": "Premier League",
+        "comp": "eng.1"
+      },
+      "focusIds": [],
+      "tags": [
+        "marquee"
+      ],
+      "ranks": {
+        "home": "",
+        "away": ""
+      }
+    },
+    {
+      "id": "401910093",
+      "date": "2026-12-13T01:00Z",
+      "timeValid": true,
+      "name": "Golden State Warriors at Cleveland Cavaliers",
+      "shortName": "GS @ CLE",
+      "seasonYear": 2027,
+      "seasonTypeId": 2,
+      "week": null,
+      "note": null,
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/12 - 8:00 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "5",
+        "abbr": "CLE",
+        "name": "Cleveland Cavaliers",
+        "short": "Cavaliers",
+        "location": "Cleveland",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "9",
+        "abbr": "GS",
+        "name": "Golden State Warriors",
+        "short": "Warriors",
+        "location": "Golden State",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "venue": "Rocket Arena",
+      "broadcasts": [],
+      "link": "https://www.espn.com/nba/game/_/gameId/401910093/warriors-cavaliers",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      },
+      "focusIds": [
+        "9"
+      ],
+      "tags": [
+        "follow"
+      ],
+      "ranks": null
+    },
+    {
+      "id": "401910097",
+      "date": "2026-12-13T03:00Z",
+      "timeValid": true,
+      "name": "Atlanta Hawks at Portland Trail Blazers",
+      "shortName": "ATL @ POR",
+      "seasonYear": 2027,
+      "seasonTypeId": 2,
+      "week": null,
+      "note": null,
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/12 - 10:00 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "22",
+        "abbr": "POR",
+        "name": "Portland Trail Blazers",
+        "short": "Trail Blazers",
+        "location": "Portland",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "score": "0",
+        "winner": null,
+        "record": "15-7",
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "1",
+        "abbr": "ATL",
+        "name": "Atlanta Hawks",
+        "short": "Hawks",
+        "location": "Atlanta",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+        "score": "0",
+        "winner": null,
+        "record": "14-8",
+        "rank": null
+      },
+      "venue": "Moda Center",
+      "broadcasts": [
+        "KUNP 16",
+        "BlazerVision"
+      ],
+      "link": "https://www.espn.com/nba/game/_/gameId/401910097/hawks-trail-blazers",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      },
+      "focusIds": [],
+      "tags": [
+        "marquee"
+      ],
+      "ranks": {
+        "home": "#7",
+        "away": "#8"
+      }
     }
   ],
   "errors": []

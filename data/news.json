@@ -1,10 +1,176 @@
 {
   "version": 3,
-  "day": "20261205",
-  "generatedAt": "2026-12-05T05:01:19.065Z",
+  "day": "20261206",
+  "generatedAt": "2026-12-06T05:01:21.158Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
+    {
+      "id": "50697464",
+      "type": "HeadlineNews",
+      "headline": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+      "description": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
+      "published": "2026-12-06T01:29:16Z",
+      "byline": "Nick Wagoner",
+      "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50697421",
+      "type": "HeadlineNews",
+      "headline": "Guéhi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
+      "description": "Enzo Maresca absolved Manchester City defender Marc Guéhi of any blame after his part in an \"unlucky moment\" proved costly in a 1-1 draw at Brentford.",
+      "published": "2026-12-06T01:06:19Z",
+      "byline": "ESPN News Services",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756110_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50697421/manchester-city-brentford-marc-guehi-premier-league",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50696828",
+      "type": "HeadlineNews",
+      "headline": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
+      "description": "Barcelona coach Hansi Flick lauded the \"amazing\" Raphinha as the Brazilian brought up 100 goals for the LaLiga side with a brace in Saturday's 4-1 win over Celta Vigo.",
+      "published": "2026-12-06T00:33:40Z",
+      "byline": "Sam Marsden",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756092_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50696708",
+      "type": "Media",
+      "headline": "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?",
+      "description": "ESPN's Craig Burley and Steve Nicol join Dan Thomas to react to Barcelona's 4-1 over Celta Vigo in LaLiga.",
+      "published": "2026-12-05T23:22:17Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50696708/was-barcelona-victory-vs-celta-vigo-perfect-flick",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50696658",
+      "type": "Media",
+      "headline": "Are Man City out of the Premier League title race after draw vs. Brentford?",
+      "description": "ESPN's Craig Burley and Steve Nicol join Dan Thomas to react to Manchester City drawing 1-1 with Brentford in the Premier League.",
+      "published": "2026-12-05T23:17:05Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Are_Man_City_out_of_the_Premier_League_title_race_after_draw_vs_Brentford3F_GLOBA/dm_261205_COM_SOC_Analysis_Are_Man_City_out_of_the_Premier_League_title_race_after_draw_vs_Brentford3F_GLOBA.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50696658/are-man-city-premier-league-title-race-draw-vs-brentford",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50696213",
+      "type": "Media",
+      "headline": "Gordon stunner and Raphinha double as Barcelona hit four vs. Celta Vigo",
+      "description": "Barcelona cruise past Celta Vigo 4-1 without Lamine Yamal to maintain their LaLiga lead, thanks to goals from Gavi, Anthony Gordon and two from Raphinha.",
+      "published": "2026-12-05T22:31:03Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50696213/gordon-stunner-raphinha-double-barcelona-hit-four-vs-celta-vigo",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50693381",
+      "type": "Story",
+      "headline": "Brentford 1-1 Man City: Calamitous defending helps Bees snatch a point - as it happened",
+      "description": "Igor Thiago's late equaliser saw Manchester City miss the chance to put pressure on league leaders Arsenal.",
+      "published": "2026-12-05T22:19:36Z",
+      "byline": "Jamie Barton",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756053_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50693381/brentford-man-city-live-premier-league-updates",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50695591",
+      "type": "HeadlineNews",
+      "headline": "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
+      "description": "The Warriors expect Stephen Curry back from a nine-game absence on Monday night vs. the Pelicans in New Orleans, sources told ESPN's Shams Charania.",
+      "published": "2026-12-05T22:06:51Z",
+      "byline": "Anthony Slater",
+      "image": "https://a.espncdn.com/photo/2026/1116/r1746718_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50687095",
+      "type": "HeadlineNews",
+      "headline": "Stephen Curry back at Warriors practice as he nears return",
+      "description": "Stephen Curry was back at practice with the Warriors on Friday as he targets next week to make his return from a torn right oblique muscle.",
+      "published": "2026-12-05T13:23:35Z",
+      "byline": null,
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755678_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50686648",
+      "type": "HeadlineNews",
+      "headline": "Brock Purdy's ankle better as 49ers list QB as questionable for personal reasons",
+      "description": "49ers coach Kyle Shanahan says Brock Purdy is \"good to go\" following an ankle injury, though the 49ers have listed the quarterback as questionable for personal reasons.",
+      "published": "2026-12-05T12:56:45Z",
+      "byline": "Nick Wagoner",
+      "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
     {
       "id": "50689520",
       "type": "Media",
@@ -22,22 +188,6 @@
       }
     },
     {
-      "id": "50686648",
-      "type": "HeadlineNews",
-      "headline": "49ers QB Brock Purdy (ankle) 'good to go' vs. Giants, says Kyle Shanahan",
-      "description": "49ers head coach Kyle Shanahan says QB Brock Purdy is \"good to go\" against the Giants after missing last week's game with an ankle injury.",
-      "published": "2026-12-05T01:00:54Z",
-      "byline": "Nick Wagoner",
-      "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50677030",
       "type": "Story",
       "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
@@ -46,38 +196,6 @@
       "byline": "Nick Wagoner",
       "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
       "link": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50687095",
-      "type": "HeadlineNews",
-      "headline": "Stephen Curry back at Warriors practice as he nears return",
-      "description": "Stephen Curry was back at practice with the Warriors on Friday as he targets next week to make his return from a torn right oblique muscle.",
-      "published": "2026-12-04T23:40:23Z",
-      "byline": null,
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755678_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50678137",
-      "type": "Preview",
-      "headline": "49ers move toward clinching a playoff spot as they visit the NFC East-leading Giants",
-      "description": "— After each staging a comeback to keep their winning ways going, the San Francisco 49ers visit the New York Giants on...",
-      "published": "2026-12-04T22:00:33Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873095.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/preview?gameId=401873095",
       "premium": false,
       "team": "sf",
       "league": {
@@ -166,74 +284,6 @@
       }
     },
     {
-      "id": "50684096",
-      "type": "HeadlineNews",
-      "headline": "Lamine Yamal injury absence 'not easy' for Barcelona - Hansi Flick",
-      "description": "Barcelona coach Hansi Flick says it will not be easy to manage December without Lamine Yamal after the forward was sidelined with a hamstring injury.",
-      "published": "2026-12-04T13:55:35Z",
-      "byline": "Sam Marsden",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755461_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50684096/lamine-yamal-injury-barcelona-hansi-flick-la-liga",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50683933",
-      "type": "HeadlineNews",
-      "headline": "Real Madrid to face fourth-tier opponents in Copa del Rey, Barcelona meet Zaragoza",
-      "description": "Barcelona will visit Real Zaragoza and Real Madrid travel to Real Avila in the Copa del Rey, after the third round draw took place in Las Rozas, Madrid on Friday.",
-      "published": "2026-12-04T12:55:28Z",
-      "byline": "Alex Kirkland",
-      "image": "https://a.espncdn.com/photo/2026/1006/r1726712_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50683933/real-madrid-avila-barcelona-zaragoza",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50683392",
-      "type": "HeadlineNews",
-      "headline": "Man City boss Enzo Maresca: Let fans hear audio of VAR decision-making",
-      "description": "Enzo Maresca wants fans to hear the discussion between officials during VAR decisions after the controversial draw between Manchester City and Arsenal.",
-      "published": "2026-12-04T12:14:24Z",
-      "byline": "Rob Dawson",
-      "image": "https://a.espncdn.com/photo/2026/1013/r1730084_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50683392/enzo-maresca-man-city-transfers",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50683728",
-      "type": "Media",
-      "headline": "Maresca hopes audio of VAR's Gyökeres handball decision is released",
-      "description": "Enzo Maresca calls for the the release of the audio of VAR's decision-making process to not award Manchester City a late penalty against Arsenal.",
-      "published": "2026-12-04T12:13:50Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Maresca_hopes_audio_of_VARs_Gyokeres_handball_decision_is_released/dm_261204_Maresca_hopes_audio_of_VARs_Gyokeres_handball_decision_is_released.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50683728/maresca-hopes-audio-var-gyokeres-handball-decision-released",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
       "id": "50666909",
       "type": "Story",
       "headline": "Giants' defining stretch: For real or best of the rest?",
@@ -247,40 +297,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50683385",
-      "type": "Media",
-      "headline": "Hislop: Flick must do more to protect Lamine Yamal",
-      "description": "Shaka Hislop discusses Lamine Yamal's latest hamstring injury and why Hansi Flick must better manage the youngster's workload after his second hamstring injury of the year.",
-      "published": "2026-12-04T10:38:09Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_ANALYSIS_Hislop_Flick_must_do_more_to_protect_Lamine_Yamal_2026_12_4/dm_261204_COM_SOC_ANALYSIS_Hislop_Flick_must_do_more_to_protect_Lamine_Yamal_2026_12_4.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50683385/flick-do-more-protect-lamine-yamal",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50683079",
-      "type": "HeadlineNews",
-      "headline": "Erling Haaland backs Oli McBurnie for award, outscored by Hull striker",
-      "description": "Erling Haaland has pointed to Oli McBurnie to win the Premier League Player of the Month award, after he was outscored by the Hull City striker.",
-      "published": "2026-12-04T09:46:38Z",
-      "byline": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755424_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50683079/erling-haaland-oli-mcburnie-player-month",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
       }
     },
     {
@@ -409,38 +425,6 @@
       "league": {
         "id": "nba",
         "name": "NBA"
-      }
-    },
-    {
-      "id": "50660836",
-      "type": "Media",
-      "headline": "Jazz erase 21-point deficit and beat the Warriors",
-      "description": "Jazz erase 21-point deficit and beat the Warriors",
-      "published": "2026-12-02T05:55:22Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/5bc3accf-ebbb-44c3-9662-4f737841fdcb/5bc3accf-ebbb-44c3-9662-4f737841fdcb.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50660836/jazz-erase-21-point-deficit-beat-warriors",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50627861",
-      "type": "Recap",
-      "headline": "Penn State rallies from 20-point deficit, wins 27-26 for its 15th straight victory at Maryland",
-      "description": "— Ryan Barker kicked a 31-yard field goal with 2 seconds remaining, and Penn State rallied from a 20-point halftime deficit to beat Maryland 27-26 on Saturday night.",
-      "published": "2026-11-29T01:28:32Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401858539.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/ncf/recap?gameId=401858539",
-      "premium": false,
-      "team": "psu",
-      "league": {
-        "id": "cfb",
-        "name": "NCAAF"
       }
     }
   ],
