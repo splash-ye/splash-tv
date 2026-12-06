@@ -1856,5 +1856,29 @@
       }
     ],
     "foundAt": "2026-12-06T07:15:54.919Z"
+  },
+  "cfb:401869534": {
+    "videos": [
+      {
+        "id": "zUBxVBX8gjQ",
+        "title": "Top Plays: Wayne Knight Highlights vs. Indiana | UCLA Football | 12/05/26",
+        "channelId": "UCXnslB_TwYqScBRf4bPf3vA",
+        "url": "https://www.youtube.com/watch?v=zUBxVBX8gjQ",
+        "thumbnail": "https://i.ytimg.com/vi/zUBxVBX8gjQ/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-06T05:57:31+00:00"
+      },
+      {
+        "id": "atujpiso2e8",
+        "title": "UCLA vs. Indiana | Extended Highlights | 2026 Big Ten Football Championship | 12/05/2026",
+        "channelId": "UCXnslB_TwYqScBRf4bPf3vA",
+        "url": "https://www.youtube.com/watch?v=atujpiso2e8",
+        "thumbnail": "https://i.ytimg.com/vi/atujpiso2e8/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-12-06T05:03:16+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-06T11:15:51.387Z"
   }
 }
