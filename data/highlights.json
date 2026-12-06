@@ -1880,5 +1880,29 @@
     ],
     "source": "rss",
     "foundAt": "2026-12-06T11:15:51.387Z"
+  },
+  "nba:401909453": {
+    "videos": [
+      {
+        "id": "Ygn13xWQnp0",
+        "title": "GRIZZLIES at TRAIL BLAZERS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 5, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=Ygn13xWQnp0",
+        "thumbnail": "https://i.ytimg.com/vi/Ygn13xWQnp0/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-06T05:37:48+00:00"
+      },
+      {
+        "id": "Y6f5z-7N2zs",
+        "title": "EXTENDED: GRIZZLIES at TRAIL BLAZERS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 5, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=Y6f5z-7N2zs",
+        "thumbnail": "https://i.ytimg.com/vi/Y6f5z-7N2zs/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-12-06T06:17:37+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-06T13:31:07.498Z"
   }
 }
