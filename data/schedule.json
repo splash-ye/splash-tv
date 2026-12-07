@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "day": "20261206",
-  "generatedAt": "2026-12-06T05:01:20.436Z",
+  "day": "20261207",
+  "generatedAt": "2026-12-07T05:01:18.212Z",
   "cfgKey": "[{\"id\":\"nba\",\"name\":\"NBA\",\"sport\":\"basketball\",\"league\":\"nba\",\"teams\":[\"gs\"],\"marquee\":{\"type\":\"leagueTop\",\"topN\":8},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"nba\",\"marquee\":true,\"channels\":[\"UCWJ2lWNubArHWmf3FIHbfcQ\"],\"roundups\":[\"nightly\",\"topPlays\"]},\"standings\":{\"groupOrder\":[\"Western Conference\",\"Eastern Conference\"]}},{\"id\":\"nfl\",\"name\":\"NFL\",\"sport\":\"football\",\"league\":\"nfl\",\"teams\":[\"sf\",\"kc\",\"phi\"],\"marquee\":{\"type\":\"divisionTop\",\"perDivision\":2,\"winningRecord\":true},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"nfl\",\"marquee\":true,\"channels\":[\"UCDVYQ4Zhbm3S2dlz7P1GBDg\"],\"roundups\":[\"top15\"]},\"standings\":{\"level\":3}},{\"id\":\"cfb\",\"name\":\"NCAAF\",\"sport\":\"football\",\"league\":\"college-football\",\"teams\":[\"psu\"],\"scoreboardParams\":\"groups=80&limit=300\",\"marquee\":{\"type\":\"poll\",\"topN\":15,\"polls\":[\"cfp\",\"ap\"]},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"cfb\",\"marquee\":true,\"channels\":[\"UCXnslB_TwYqScBRf4bPf3vA\",\"UCpwix-O6ceqMgdxhqIynzFA\"]},\"standings\":{\"polls\":[\"cfp\",\"ap\"]}},{\"id\":\"soccer\",\"name\":\"足球\",\"nameEn\":\"Soccer\",\"sport\":\"soccer\",\"teams\":[],\"competitions\":[{\"league\":\"eng.1\",\"name\":\"英超\",\"nameEn\":\"Premier League\",\"channels\":[\"UCqZQlzSHbVJrwrn5XvzrzcA\"]},{\"league\":\"esp.1\",\"name\":\"西甲\",\"nameEn\":\"LaLiga\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\",\"UCTv-XvfzLX3i4IGWAm4sbmA\"]},{\"league\":\"uefa.champions\",\"name\":\"欧冠\",\"nameEn\":\"Champions League\",\"channels\":[\"UCET00YnetHT7tOpu12v8jxg\"]},{\"league\":\"eng.fa\",\"name\":\"足总杯\",\"nameEn\":\"FA Cup\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]},{\"league\":\"esp.copa_del_rey\",\"name\":\"国王杯\",\"nameEn\":\"Copa del Rey\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]}],\"marquee\":{\"type\":\"fixedList\",\"criteria\":\"豪门对决\",\"criteriaEn\":\"Big clubs\",\"clubs\":[\"382\",\"359\",\"364\",\"363\",\"86\",\"83\",\"1068\",\"132\",\"160\"],\"clubNames\":\"曼城 阿森纳 利物浦 切尔西 皇马 巴萨 马竞 拜仁 巴黎圣日耳曼\",\"lookupLeagues\":[\"ger.1\",\"fra.1\"]},\"news\":{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]},\"highlights\":{\"matcher\":\"soccer\",\"marquee\":true,\"aliases\":{\"83\":[\"Barcelona\",\"Barca\",\"FC Barcelona\"],\"86\":[\"Real Madrid\"],\"132\":[\"Bayern Munich\",\"Bayern Munchen\",\"FC Bayern\",\"Bayern\"],\"160\":[\"Paris Saint-Germain\",\"Paris Saint Germain\",\"PSG\",\"Paris\"],\"359\":[\"Arsenal\"],\"363\":[\"Chelsea\"],\"364\":[\"Liverpool\"],\"382\":[\"Man City\",\"Manchester City\"],\"1068\":[\"Atletico Madrid\",\"Atletico de Madrid\",\"Atletico\",\"Atleti\"]}}}]",
   "partial": false,
   "daysAhead": 7,
@@ -25,7 +25,7 @@
       "name": "San Francisco 49ers",
       "short": "49ers",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-      "record": "10-1",
+      "record": "11-1",
       "standing": "1st in NFC West",
       "league": {
         "id": "nfl",
@@ -51,7 +51,7 @@
       "name": "Philadelphia Eagles",
       "short": "Eagles",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-      "record": "4-7",
+      "record": "4-8",
       "standing": "4th in NFC East",
       "league": {
         "id": "nfl",
@@ -80,7 +80,7 @@
       },
       "criteria": "联盟战绩前 8",
       "criteriaEn": "League top 8",
-      "weekOf": "20261130",
+      "weekOf": "20261207",
       "fixed": false,
       "teams": [
         {
@@ -89,29 +89,9 @@
           "name": "San Antonio Spurs",
           "short": "Spurs",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-          "record": "17-4",
+          "record": "19-5",
           "label": "#1",
           "labelEn": "#1"
-        },
-        {
-          "id": "13",
-          "abbr": "LAL",
-          "name": "Los Angeles Lakers",
-          "short": "Lakers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-          "record": "16-4",
-          "label": "#2",
-          "labelEn": "#2"
-        },
-        {
-          "id": "20",
-          "abbr": "PHI",
-          "name": "Philadelphia 76ers",
-          "short": "76ers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-          "record": "16-5",
-          "label": "#3",
-          "labelEn": "#3"
         },
         {
           "id": "10",
@@ -119,7 +99,27 @@
           "name": "Houston Rockets",
           "short": "Rockets",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
-          "record": "15-5",
+          "record": "18-5",
+          "label": "#2",
+          "labelEn": "#2"
+        },
+        {
+          "id": "13",
+          "abbr": "LAL",
+          "name": "Los Angeles Lakers",
+          "short": "Lakers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+          "record": "18-5",
+          "label": "#3",
+          "labelEn": "#3"
+        },
+        {
+          "id": "20",
+          "abbr": "PHI",
+          "name": "Philadelphia 76ers",
+          "short": "76ers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+          "record": "18-6",
           "label": "#4",
           "labelEn": "#4"
         },
@@ -129,9 +129,19 @@
           "name": "Minnesota Timberwolves",
           "short": "Timberwolves",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-          "record": "15-6",
+          "record": "18-6",
           "label": "#5",
           "labelEn": "#5"
+        },
+        {
+          "id": "14",
+          "abbr": "MIA",
+          "name": "Miami Heat",
+          "short": "Heat",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+          "record": "14-7",
+          "label": "#6",
+          "labelEn": "#6"
         },
         {
           "id": "29",
@@ -139,27 +149,17 @@
           "name": "Memphis Grizzlies",
           "short": "Grizzlies",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-          "record": "15-6",
-          "label": "#6",
-          "labelEn": "#6"
-        },
-        {
-          "id": "22",
-          "abbr": "POR",
-          "name": "Portland Trail Blazers",
-          "short": "Trail Blazers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-          "record": "14-6",
+          "record": "16-8",
           "label": "#7",
           "labelEn": "#7"
         },
         {
-          "id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Hawks",
-          "short": "Hawks",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-          "record": "13-6",
+          "id": "2",
+          "abbr": "BOS",
+          "name": "Boston Celtics",
+          "short": "Celtics",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+          "record": "15-8",
           "label": "#8",
           "labelEn": "#8"
         }
@@ -172,36 +172,16 @@
       },
       "criteria": "各分区前 2且胜多负少",
       "criteriaEn": "Top 2 of each division with a winning record",
-      "weekOf": "20261130",
+      "weekOf": "20261207",
       "fixed": false,
       "teams": [
-        {
-          "id": "2",
-          "abbr": "BUF",
-          "name": "Buffalo Bills",
-          "short": "Bills",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "record": "10-1",
-          "label": "AFC东区第1",
-          "labelEn": "AFC East #1"
-        },
-        {
-          "id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots",
-          "short": "Patriots",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-          "record": "6-5",
-          "label": "AFC东区第2",
-          "labelEn": "AFC East #2"
-        },
         {
           "id": "25",
           "abbr": "SF",
           "name": "San Francisco 49ers",
           "short": "49ers",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "record": "10-1",
+          "record": "11-1",
           "label": "NFC西区第1",
           "labelEn": "NFC West #1"
         },
@@ -211,9 +191,29 @@
           "name": "Los Angeles Rams",
           "short": "Rams",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-          "record": "7-4",
+          "record": "7-5",
           "label": "NFC西区第2",
           "labelEn": "NFC West #2"
+        },
+        {
+          "id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Bills",
+          "short": "Bills",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+          "record": "10-2",
+          "label": "AFC东区第1",
+          "labelEn": "AFC East #1"
+        },
+        {
+          "id": "17",
+          "abbr": "NE",
+          "name": "New England Patriots",
+          "short": "Patriots",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+          "record": "7-5",
+          "label": "AFC东区第2",
+          "labelEn": "AFC East #2"
         },
         {
           "id": "3",
@@ -221,7 +221,7 @@
           "name": "Chicago Bears",
           "short": "Bears",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-          "record": "9-2",
+          "record": "10-2",
           "label": "NFC北区第1",
           "labelEn": "NFC North #1"
         },
@@ -231,39 +231,9 @@
           "name": "Detroit Lions",
           "short": "Lions",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "record": "8-3",
+          "record": "9-3",
           "label": "NFC北区第2",
           "labelEn": "NFC North #2"
-        },
-        {
-          "id": "30",
-          "abbr": "JAX",
-          "name": "Jacksonville Jaguars",
-          "short": "Jaguars",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "record": "8-3",
-          "label": "AFC南区第1",
-          "labelEn": "AFC South #1"
-        },
-        {
-          "id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals",
-          "short": "Bengals",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-          "record": "8-3",
-          "label": "AFC北区第1",
-          "labelEn": "AFC North #1"
-        },
-        {
-          "id": "23",
-          "abbr": "PIT",
-          "name": "Pittsburgh Steelers",
-          "short": "Steelers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "record": "7-4",
-          "label": "AFC北区第2",
-          "labelEn": "AFC North #2"
         },
         {
           "id": "7",
@@ -271,7 +241,7 @@
           "name": "Denver Broncos",
           "short": "Broncos",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-          "record": "8-3",
+          "record": "9-3",
           "label": "AFC西区第1",
           "labelEn": "AFC West #1"
         },
@@ -281,9 +251,39 @@
           "name": "Kansas City Chiefs",
           "short": "Chiefs",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-          "record": "8-3",
+          "record": "9-3",
           "label": "AFC西区第2",
           "labelEn": "AFC West #2"
+        },
+        {
+          "id": "30",
+          "abbr": "JAX",
+          "name": "Jacksonville Jaguars",
+          "short": "Jaguars",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+          "record": "8-4",
+          "label": "AFC南区第1",
+          "labelEn": "AFC South #1"
+        },
+        {
+          "id": "23",
+          "abbr": "PIT",
+          "name": "Pittsburgh Steelers",
+          "short": "Steelers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+          "record": "8-4",
+          "label": "AFC北区第1",
+          "labelEn": "AFC North #1"
+        },
+        {
+          "id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals",
+          "short": "Bengals",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+          "record": "8-4",
+          "label": "AFC北区第2",
+          "labelEn": "AFC North #2"
         },
         {
           "id": "19",
@@ -291,7 +291,7 @@
           "name": "New York Giants",
           "short": "Giants",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-          "record": "7-3-1",
+          "record": "7-4-1",
           "label": "NFC东区第1",
           "labelEn": "NFC East #1"
         }
@@ -302,9 +302,9 @@
         "id": "cfb",
         "name": "NCAAF"
       },
-      "criteria": "AP Top 25 前 15",
-      "criteriaEn": "Top 15 in AP Top 25",
-      "weekOf": "20261130",
+      "criteria": "Playoff Committee Rankings 前 15",
+      "criteriaEn": "Top 15 in Playoff Committee Rankings",
+      "weekOf": "20261207",
       "fixed": false,
       "teams": [
         {
@@ -313,7 +313,7 @@
           "name": "Georgia Bulldogs",
           "short": "Georgia",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-          "record": "11-1",
+          "record": "12-1",
           "label": "#1",
           "labelEn": "#1"
         },
@@ -323,7 +323,7 @@
           "name": "Utah Utes",
           "short": "Utah",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-          "record": "12-0",
+          "record": "13-0",
           "label": "#2",
           "labelEn": "#2"
         },
@@ -338,12 +338,12 @@
           "labelEn": "#3"
         },
         {
-          "id": "2390",
-          "abbr": "MIA",
-          "name": "Miami Hurricanes",
-          "short": "Miami",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-          "record": "11-1",
+          "id": "154",
+          "abbr": "WAKE",
+          "name": "Wake Forest Demon Deacons",
+          "short": "Wake Forest",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+          "record": "12-1",
           "label": "#4",
           "labelEn": "#4"
         },
@@ -353,7 +353,7 @@
           "name": "Texas Longhorns",
           "short": "Texas",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-          "record": "10-2",
+          "record": "10-3",
           "label": "#5",
           "labelEn": "#5"
         },
@@ -368,24 +368,14 @@
           "labelEn": "#6"
         },
         {
-          "id": "154",
-          "abbr": "WAKE",
-          "name": "Wake Forest Demon Deacons",
-          "short": "Wake Forest",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-          "record": "11-1",
+          "id": "2390",
+          "abbr": "MIA",
+          "name": "Miami Hurricanes",
+          "short": "Miami",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+          "record": "11-2",
           "label": "#7",
           "labelEn": "#7"
-        },
-        {
-          "id": "2641",
-          "abbr": "TTU",
-          "name": "Texas Tech Red Raiders",
-          "short": "Texas Tech",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-          "record": "11-1",
-          "label": "#8",
-          "labelEn": "#8"
         },
         {
           "id": "252",
@@ -394,8 +384,8 @@
           "short": "BYU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
           "record": "10-2",
-          "label": "#9",
-          "labelEn": "#9"
+          "label": "#8",
+          "labelEn": "#8"
         },
         {
           "id": "84",
@@ -403,7 +393,17 @@
           "name": "Indiana Hoosiers",
           "short": "Indiana",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-          "record": "10-2",
+          "record": "11-2",
+          "label": "#9",
+          "labelEn": "#9"
+        },
+        {
+          "id": "2641",
+          "abbr": "TTU",
+          "name": "Texas Tech Red Raiders",
+          "short": "Texas Tech",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+          "record": "11-2",
           "label": "#10",
           "labelEn": "#10"
         },
@@ -438,12 +438,12 @@
           "labelEn": "#13"
         },
         {
-          "id": "12",
-          "abbr": "ARIZ",
-          "name": "Arizona Wildcats",
-          "short": "Arizona",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-          "record": "9-3",
+          "id": "201",
+          "abbr": "OU",
+          "name": "Oklahoma Sooners",
+          "short": "Oklahoma",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
+          "record": "8-4",
           "label": "#14",
           "labelEn": "#14"
         },
@@ -453,7 +453,7 @@
           "name": "UCLA Bruins",
           "short": "UCLA",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-          "record": "10-2",
+          "record": "10-3",
           "label": "#15",
           "labelEn": "#15"
         }
@@ -467,7 +467,7 @@
       },
       "criteria": "豪门对决",
       "criteriaEn": "Big clubs",
-      "weekOf": "20261130",
+      "weekOf": "20261207",
       "fixed": true,
       "teams": [
         {
@@ -556,303 +556,6 @@
   ],
   "games": [
     {
-      "id": "401879213",
-      "date": "2026-12-05T12:30Z",
-      "timeValid": true,
-      "name": "Liverpool at Chelsea",
-      "shortName": "LIV @ CHE",
-      "seasonYear": 2026,
-      "seasonTypeId": 14308,
-      "week": null,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "FT"
-      },
-      "home": {
-        "side": "home",
-        "id": "363",
-        "abbr": "CHE",
-        "name": "Chelsea",
-        "short": "Chelsea",
-        "location": "Chelsea",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-        "score": "3",
-        "winner": true,
-        "record": "7-1-6",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "364",
-        "abbr": "LIV",
-        "name": "Liverpool",
-        "short": "Liverpool",
-        "location": "Liverpool",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "score": "0",
-        "winner": false,
-        "record": "7-4-3",
-        "rank": null
-      },
-      "venue": "Stamford Bridge",
-      "broadcasts": [
-        "Peacock"
-      ],
-      "link": "https://www.espn.com/soccer/match/_/gameId/401879213/liverpool-chelsea",
-      "league": {
-        "id": "soccer",
-        "name": "英超",
-        "nameEn": "Premier League",
-        "comp": "eng.1"
-      },
-      "focusIds": [],
-      "tags": [
-        "marquee"
-      ],
-      "ranks": {
-        "home": "",
-        "away": ""
-      }
-    },
-    {
-      "id": "401858318",
-      "date": "2026-12-05T17:00Z",
-      "timeValid": true,
-      "name": "Wake Forest Demon Deacons at Miami Hurricanes",
-      "shortName": "WAKE VS MIA",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 14,
-      "note": "ACC Championship",
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "2390",
-        "abbr": "MIA",
-        "name": "Miami Hurricanes",
-        "short": "Miami",
-        "location": "Miami",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-        "score": "31",
-        "winner": false,
-        "record": "11-2",
-        "rank": 6
-      },
-      "away": {
-        "side": "away",
-        "id": "154",
-        "abbr": "WAKE",
-        "name": "Wake Forest Demon Deacons",
-        "short": "Wake Forest",
-        "location": "Wake Forest",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-        "score": "34",
-        "winner": true,
-        "record": "12-1",
-        "rank": 7
-      },
-      "venue": "Bank of America Stadium",
-      "broadcasts": [
-        "ABC"
-      ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
-      "league": {
-        "id": "cfb",
-        "name": "NCAAF"
-      },
-      "focusIds": [],
-      "tags": [
-        "marquee"
-      ],
-      "ranks": {
-        "home": "#4",
-        "away": "#7"
-      }
-    },
-    {
-      "id": "401869545",
-      "date": "2026-12-05T21:00Z",
-      "timeValid": true,
-      "name": "Texas Longhorns at Georgia Bulldogs",
-      "shortName": "TEX VS UGA",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 14,
-      "note": "SEC Championship",
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "61",
-        "abbr": "UGA",
-        "name": "Georgia Bulldogs",
-        "short": "Georgia",
-        "location": "Georgia",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-        "score": "34",
-        "winner": true,
-        "record": "12-1",
-        "rank": 1
-      },
-      "away": {
-        "side": "away",
-        "id": "251",
-        "abbr": "TEX",
-        "name": "Texas Longhorns",
-        "short": "Texas",
-        "location": "Texas",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-        "score": "17",
-        "winner": false,
-        "record": "10-3",
-        "rank": 3
-      },
-      "venue": "Mercedes-Benz Stadium",
-      "broadcasts": [
-        "ABC"
-      ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
-      "league": {
-        "id": "cfb",
-        "name": "NCAAF"
-      },
-      "focusIds": [],
-      "tags": [
-        "marquee"
-      ],
-      "ranks": {
-        "home": "#1",
-        "away": "#5"
-      }
-    },
-    {
-      "id": "401869534",
-      "date": "2026-12-06T01:00Z",
-      "timeValid": true,
-      "name": "UCLA Bruins at Indiana Hoosiers",
-      "shortName": "UCLA VS IU",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 14,
-      "note": "Big Ten Championship",
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "84",
-        "abbr": "IU",
-        "name": "Indiana Hoosiers",
-        "short": "Indiana",
-        "location": "Indiana",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-        "score": "31",
-        "winner": true,
-        "record": "11-2",
-        "rank": 11
-      },
-      "away": {
-        "side": "away",
-        "id": "26",
-        "abbr": "UCLA",
-        "name": "UCLA Bruins",
-        "short": "UCLA",
-        "location": "UCLA",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-        "score": "21",
-        "winner": false,
-        "record": "10-3",
-        "rank": 14
-      },
-      "venue": "Lucas Oil Stadium",
-      "broadcasts": [
-        "Fox"
-      ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401869534/ucla-indiana",
-      "league": {
-        "id": "cfb",
-        "name": "NCAAF"
-      },
-      "focusIds": [],
-      "tags": [
-        "marquee"
-      ],
-      "ranks": {
-        "home": "#10",
-        "away": "#15"
-      }
-    },
-    {
-      "id": "401909453",
-      "date": "2026-12-06T03:00Z",
-      "timeValid": true,
-      "name": "Memphis Grizzlies at Portland Trail Blazers",
-      "shortName": "MEM @ POR",
-      "seasonYear": 2027,
-      "seasonTypeId": 2,
-      "week": null,
-      "note": "NBA Cup - Quarterfinals",
-      "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "8:48 - 4th"
-      },
-      "home": {
-        "side": "home",
-        "id": "22",
-        "abbr": "POR",
-        "name": "Portland Trail Blazers",
-        "short": "Trail Blazers",
-        "location": "Portland",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "score": "70",
-        "winner": null,
-        "record": "15-7",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "29",
-        "abbr": "MEM",
-        "name": "Memphis Grizzlies",
-        "short": "Grizzlies",
-        "location": "Memphis",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "score": "83",
-        "winner": null,
-        "record": "15-8",
-        "rank": null
-      },
-      "venue": "Moda Center",
-      "broadcasts": [
-        "Prime Video"
-      ],
-      "link": "https://www.espn.com/nba/game?gameId=401909453",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      },
-      "focusIds": [],
-      "tags": [
-        "marquee"
-      ],
-      "ranks": {
-        "home": "#7",
-        "away": "#6"
-      }
-    },
-    {
       "id": "401873095",
       "date": "2026-12-06T18:00Z",
       "timeValid": true,
@@ -863,9 +566,9 @@
       "week": 13,
       "note": null,
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/6 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -875,9 +578,9 @@
         "short": "Giants",
         "location": "New York",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-        "score": null,
-        "winner": null,
-        "record": null,
+        "score": "23",
+        "winner": false,
+        "record": "7-4-1",
         "rank": null
       },
       "away": {
@@ -888,9 +591,9 @@
         "short": "49ers",
         "location": "San Francisco",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-        "score": null,
-        "winner": null,
-        "record": null,
+        "score": "33",
+        "winner": true,
+        "record": "11-1",
         "rank": null
       },
       "venue": "MetLife Stadium",
@@ -925,9 +628,9 @@
       "week": 13,
       "note": null,
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/6 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -937,9 +640,9 @@
         "short": "Bears",
         "location": "Chicago",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-        "score": "0",
-        "winner": null,
-        "record": "9-2",
+        "score": "27",
+        "winner": true,
+        "record": "10-2",
         "rank": null
       },
       "away": {
@@ -950,9 +653,9 @@
         "short": "Jaguars",
         "location": "Jacksonville",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-        "score": "0",
-        "winner": null,
-        "record": "8-3",
+        "score": "9",
+        "winner": false,
+        "record": "8-4",
         "rank": null
       },
       "venue": "Soldier Field",
@@ -984,9 +687,9 @@
       "week": 13,
       "note": null,
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/6 - 4:05 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -996,9 +699,9 @@
         "short": "Cardinals",
         "location": "Arizona",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-        "score": null,
-        "winner": null,
-        "record": null,
+        "score": "39",
+        "winner": true,
+        "record": "4-9",
         "rank": null
       },
       "away": {
@@ -1009,9 +712,9 @@
         "short": "Eagles",
         "location": "Philadelphia",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-        "score": null,
-        "winner": null,
-        "record": null,
+        "score": "38",
+        "winner": false,
+        "record": "4-8",
         "rank": null
       },
       "venue": "State Farm Stadium",
@@ -1042,9 +745,9 @@
       "week": 13,
       "note": null,
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/6 - 4:25 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -1054,9 +757,9 @@
         "short": "Patriots",
         "location": "New England",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-        "score": "0",
-        "winner": null,
-        "record": "6-5",
+        "score": "26",
+        "winner": true,
+        "record": "7-5",
         "rank": null
       },
       "away": {
@@ -1067,9 +770,9 @@
         "short": "Bills",
         "location": "Buffalo",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-        "score": "0",
-        "winner": null,
-        "record": "10-1",
+        "score": "24",
+        "winner": false,
+        "record": "10-2",
         "rank": null
       },
       "venue": "Gillette Stadium",
@@ -1208,6 +911,65 @@
       "ranks": {
         "home": "",
         "away": ""
+      }
+    },
+    {
+      "id": "401937080",
+      "date": "2026-12-09T02:30Z",
+      "timeValid": true,
+      "name": "San Antonio Spurs at Memphis Grizzlies",
+      "shortName": "SA @ MEM",
+      "seasonYear": 2027,
+      "seasonTypeId": 2,
+      "week": null,
+      "note": "NBA Cup - Semifinals",
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/8 - 9:30 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "29",
+        "abbr": "MEM",
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "location": "Memphis",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "score": "0",
+        "winner": null,
+        "record": "16-8",
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "24",
+        "abbr": "SA",
+        "name": "San Antonio Spurs",
+        "short": "Spurs",
+        "location": "San Antonio",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "score": "0",
+        "winner": null,
+        "record": "19-5",
+        "rank": null
+      },
+      "venue": "FedExForum",
+      "broadcasts": [
+        "Prime Video"
+      ],
+      "link": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      },
+      "focusIds": [],
+      "tags": [
+        "marquee"
+      ],
+      "ranks": {
+        "home": "#7",
+        "away": "#1"
       }
     },
     {
@@ -1443,63 +1205,185 @@
       "ranks": null
     },
     {
-      "id": "401910097",
-      "date": "2026-12-13T03:00Z",
+      "id": "401873119",
+      "date": "2026-12-13T18:00Z",
       "timeValid": true,
-      "name": "Atlanta Hawks at Portland Trail Blazers",
-      "shortName": "ATL @ POR",
-      "seasonYear": 2027,
+      "name": "Kansas City Chiefs at Cincinnati Bengals",
+      "shortName": "KC @ CIN",
+      "seasonYear": 2026,
       "seasonTypeId": 2,
-      "week": null,
+      "week": 14,
       "note": null,
       "status": {
         "state": "pre",
         "completed": false,
-        "detail": "12/12 - 10:00 PM EST"
+        "detail": "12/13 - 1:00 PM EST"
       },
       "home": {
         "side": "home",
-        "id": "22",
-        "abbr": "POR",
-        "name": "Portland Trail Blazers",
-        "short": "Trail Blazers",
-        "location": "Portland",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "score": "0",
+        "id": "4",
+        "abbr": "CIN",
+        "name": "Cincinnati Bengals",
+        "short": "Bengals",
+        "location": "Cincinnati",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+        "score": null,
         "winner": null,
-        "record": "15-7",
+        "record": null,
         "rank": null
       },
       "away": {
         "side": "away",
-        "id": "1",
-        "abbr": "ATL",
-        "name": "Atlanta Hawks",
-        "short": "Hawks",
-        "location": "Atlanta",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "score": "0",
+        "id": "12",
+        "abbr": "KC",
+        "name": "Kansas City Chiefs",
+        "short": "Chiefs",
+        "location": "Kansas City",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+        "score": null,
         "winner": null,
-        "record": "14-8",
+        "record": null,
         "rank": null
       },
-      "venue": "Moda Center",
+      "venue": "Paycor Stadium",
       "broadcasts": [
-        "KUNP 16",
-        "BlazerVision"
+        "Fox"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910097/hawks-trail-blazers",
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals",
       "league": {
-        "id": "nba",
-        "name": "NBA"
+        "id": "nfl",
+        "name": "NFL"
       },
-      "focusIds": [],
+      "focusIds": [
+        "12"
+      ],
       "tags": [
+        "follow",
         "marquee"
       ],
       "ranks": {
-        "home": "#7",
-        "away": "#8"
+        "home": "AFC北区第2",
+        "away": "AFC西区第2"
+      }
+    },
+    {
+      "id": "401873114",
+      "date": "2026-12-13T18:00Z",
+      "timeValid": true,
+      "name": "Indianapolis Colts at Philadelphia Eagles",
+      "shortName": "IND @ PHI",
+      "seasonYear": 2026,
+      "seasonTypeId": 2,
+      "week": 14,
+      "note": null,
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/13 - 1:00 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "21",
+        "abbr": "PHI",
+        "name": "Philadelphia Eagles",
+        "short": "Eagles",
+        "location": "Philadelphia",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "11",
+        "abbr": "IND",
+        "name": "Indianapolis Colts",
+        "short": "Colts",
+        "location": "Indianapolis",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "venue": "Lincoln Financial Field",
+      "broadcasts": [
+        "Fox"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      },
+      "focusIds": [
+        "21"
+      ],
+      "tags": [
+        "follow"
+      ],
+      "ranks": null
+    },
+    {
+      "id": "401873120",
+      "date": "2026-12-13T21:25Z",
+      "timeValid": true,
+      "name": "Los Angeles Rams at San Francisco 49ers",
+      "shortName": "LAR @ SF",
+      "seasonYear": 2026,
+      "seasonTypeId": 2,
+      "week": 14,
+      "note": null,
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/13 - 4:25 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "25",
+        "abbr": "SF",
+        "name": "San Francisco 49ers",
+        "short": "49ers",
+        "location": "San Francisco",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "14",
+        "abbr": "LAR",
+        "name": "Los Angeles Rams",
+        "short": "Rams",
+        "location": "Los Angeles",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "venue": "Levi's Stadium",
+      "broadcasts": [
+        "Fox"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      },
+      "focusIds": [
+        "25"
+      ],
+      "tags": [
+        "follow",
+        "marquee"
+      ],
+      "ranks": {
+        "home": "NFC西区第1",
+        "away": "NFC西区第2"
       }
     }
   ],

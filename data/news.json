@@ -1,19 +1,35 @@
 {
   "version": 3,
-  "day": "20261206",
-  "generatedAt": "2026-12-06T05:01:21.158Z",
+  "day": "20261207",
+  "generatedAt": "2026-12-07T05:01:18.767Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
     {
-      "id": "50697464",
-      "type": "HeadlineNews",
-      "headline": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
-      "description": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
-      "published": "2026-12-06T01:29:16Z",
-      "byline": "Nick Wagoner",
-      "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
+      "id": "50710779",
+      "type": "Media",
+      "headline": "Is Nick Sirianni on the hot seat?",
+      "description": "Tim McManus discusses Nick Sirianni's job status after the latest loss for the Eagles this season.",
+      "published": "2026-12-07T03:20:05Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Eagles_lose_to_Cardinals_IA/dm_261206_Eagles_lose_to_Cardinals_IA.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50710779/is-nick-sirianni-hot-seat",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50710196",
+      "type": "Media",
+      "headline": "Why every win matters for the 49ers this season",
+      "description": "Nick Wagoner details the 49ers' chase for the top seed in the NFC after win over the Giants.",
+      "published": "2026-12-07T02:05:23Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Giants_beat_niners_IA/dm_261206_Giants_beat_niners_IA.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50710196/why-every-win-matters-49ers-season",
       "premium": false,
       "team": "sf",
       "league": {
@@ -22,20 +38,183 @@
       }
     },
     {
-      "id": "50697421",
+      "id": "50709236",
+      "type": "Recap",
+      "headline": "Wilson picks off 2 passes in 4th quarter, Cardinals stun Eagles 39-38",
+      "description": "— First-year coach Mike LaFleur is like many of his NFL counterparts in that he implores his players to quickly forget about wins or losses, asking them to live in the future instead of the past.",
+      "published": "2026-12-07T01:42:33Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873104.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873104",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50708996",
       "type": "HeadlineNews",
-      "headline": "Guéhi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
-      "description": "Enzo Maresca absolved Manchester City defender Marc Guéhi of any blame after his part in an \"unlucky moment\" proved costly in a 1-1 draw at Brentford.",
-      "published": "2026-12-06T01:06:19Z",
-      "byline": "ESPN News Services",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756110_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50697421/manchester-city-brentford-marc-guehi-premier-league",
+      "headline": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
+      "description": "Brock Purdy made it from the Bay Area to the East Coast after the birth of his daughter Friday night to lead the Niners to a win over the Giants.",
+      "published": "2026-12-07T01:21:13Z",
+      "byline": "Nick Wagoner",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756574_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50709229",
+      "type": "Media",
+      "headline": "Cardinals win 39-38 thriller over the Eagles",
+      "description": "Cardinals win 39-38 thriller over the Eagles",
+      "published": "2026-12-07T01:01:41Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/20b2212f19f046b0868b6f67667f49301201/20b2212f19f046b0868b6f67667f49301201.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50709229/cardinals-win-39-38-thriller-eagles",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50708134",
+      "type": "HeadlineNews",
+      "headline": "Malik Mustapha, C.J. West exit Niners' win with injuries",
+      "description": "Malik Mustapha (forearm) and defensive tackle C.J. West (knee) left Sunday's win against the New York Giants because of injuries and did not return.",
+      "published": "2026-12-07T00:12:08Z",
+      "byline": "Nick Wagoner",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756575_600x600_1-1.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50708134/malik-mustapha-cj-west-exit-niners-win-injuries",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50708428",
+      "type": "HeadlineNews",
+      "headline": "A-League, Melbourne City executive Simon Pearce at the centre of Premier League rort",
+      "description": "Australian soccer official and Manchester City board member Simon Pearce was found to have \"lied consistently\" to the independent commission which ruled the Premier League giants were guilty of a disguised funding scheme.",
+      "published": "2026-12-06T23:41:37Z",
+      "byline": "AAP",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756616_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50708428/aleague-melbourne-executive-pearce-premier-league-rort",
       "premium": false,
       "team": "382",
       "league": {
         "id": "soccer",
         "name": "足球",
         "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50706752",
+      "type": "Recap",
+      "headline": "Now a father of 2 girls, Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23",
+      "description": "— Uncertainty hovered over the San Francisco 49ers this past week, when they realized they'd get Brock Purdy back from a sprained left ankle but then left for the East Coast ",
+      "published": "2026-12-06T23:26:32Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873095.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873095",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50706778",
+      "type": "Media",
+      "headline": "San Francisco Giants vs. New York Giants: Game Highlights",
+      "description": "San Francisco Giants vs. New York Giants: Game Highlights",
+      "published": "2026-12-06T21:23:37Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/063af8f3-82e0-4bd0-a6ea-1f457f761804/063af8f3-82e0-4bd0-a6ea-1f457f761804.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50706778/game-highlights",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50703724",
+      "type": "HeadlineNews",
+      "headline": "Mancini secretly stayed in Man City CEO's spare room, full decision on guilty verdicts reveals",
+      "description": "Roberto Mancini stayed in the spare room of former Manchester City chief executive Garry Cook as the club sought to maintain secrecy around his appointment in 2009.",
+      "published": "2026-12-06T17:47:31Z",
+      "byline": "PA",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756383_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50703724/roberto-mancini-manchester-city-charges",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50703570",
+      "type": "Media",
+      "headline": "Ogden: Man City face 'mountain to climb' after commission report",
+      "description": "Mark Ogden reacts to the independent Commission's findings into Manchester City's financial breaches.",
+      "published": "2026-12-06T17:29:40Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Ogden_Man_City_face_mountain_to_climb_after_commission_report/dm_261206_Ogden_Man_City_face_mountain_to_climb_after_commission_report.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50703570/man-city-face-mountain-climb-commission-report",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50702888",
+      "type": "HeadlineNews",
+      "headline": "Barcelona's Pedri out of Man City Champions League clash with groin injury",
+      "description": "Pedri will miss Barcelona's Champions League game against Manchester City on Tuesday after injuring his groin in Saturday's win over Celta Vigo.",
+      "published": "2026-12-06T16:30:43Z",
+      "byline": "Sam Marsden",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756338_594x334_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50702888/pedri-miss-barcelona-man-city-champions-league-game",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50700612",
+      "type": "Preview",
+      "headline": "Golden State faces New Orleans on 6-game road skid",
+      "description": "Golden State Warriors (11-10, ninth in the Western Conference) vs. New Orleans Pelicans (7-16, 12th in the Western Conference)",
+      "published": "2026-12-06T07:04:33Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937106.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nba/preview?gameId=401937106",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
       }
     },
     {
@@ -66,57 +245,6 @@
       "link": "https://www.espn.com/video/clip/_/id/50696708/was-barcelona-victory-vs-celta-vigo-perfect-flick",
       "premium": false,
       "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50696658",
-      "type": "Media",
-      "headline": "Are Man City out of the Premier League title race after draw vs. Brentford?",
-      "description": "ESPN's Craig Burley and Steve Nicol join Dan Thomas to react to Manchester City drawing 1-1 with Brentford in the Premier League.",
-      "published": "2026-12-05T23:17:05Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Are_Man_City_out_of_the_Premier_League_title_race_after_draw_vs_Brentford3F_GLOBA/dm_261205_COM_SOC_Analysis_Are_Man_City_out_of_the_Premier_League_title_race_after_draw_vs_Brentford3F_GLOBA.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50696658/are-man-city-premier-league-title-race-draw-vs-brentford",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50696213",
-      "type": "Media",
-      "headline": "Gordon stunner and Raphinha double as Barcelona hit four vs. Celta Vigo",
-      "description": "Barcelona cruise past Celta Vigo 4-1 without Lamine Yamal to maintain their LaLiga lead, thanks to goals from Gavi, Anthony Gordon and two from Raphinha.",
-      "published": "2026-12-05T22:31:03Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50696213/gordon-stunner-raphinha-double-barcelona-hit-four-vs-celta-vigo",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50693381",
-      "type": "Story",
-      "headline": "Brentford 1-1 Man City: Calamitous defending helps Bees snatch a point - as it happened",
-      "description": "Igor Thiago's late equaliser saw Manchester City miss the chance to put pressure on league leaders Arsenal.",
-      "published": "2026-12-05T22:19:36Z",
-      "byline": "Jamie Barton",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1756053_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50693381/brentford-man-city-live-premier-league-updates",
-      "premium": false,
-      "team": "382",
       "league": {
         "id": "soccer",
         "name": "足球",
@@ -156,22 +284,6 @@
       }
     },
     {
-      "id": "50686648",
-      "type": "HeadlineNews",
-      "headline": "Brock Purdy's ankle better as 49ers list QB as questionable for personal reasons",
-      "description": "49ers coach Kyle Shanahan says Brock Purdy is \"good to go\" following an ankle injury, though the 49ers have listed the quarterback as questionable for personal reasons.",
-      "published": "2026-12-05T12:56:45Z",
-      "byline": "Nick Wagoner",
-      "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50689520",
       "type": "Media",
       "headline": "Is Josh Downs the Chiefs' new No. 1 receiver?",
@@ -188,22 +300,6 @@
       }
     },
     {
-      "id": "50677030",
-      "type": "Story",
-      "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-      "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-      "published": "2026-12-05T00:22:21Z",
-      "byline": "Nick Wagoner",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50686850",
       "type": "Media",
       "headline": "The NFL and NFLPA have started their investigation",
@@ -212,22 +308,6 @@
       "byline": null,
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Jalen_Hurts_investigation/dm_261204_Jalen_Hurts_investigation.jpg",
       "link": "https://www.espn.com/video/clip/_/id/50686850/the-nfl-nflpa-started-their-investigation",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50685354",
-      "type": "HeadlineNews",
-      "headline": "NFLPA, NFL launch review of Jalen Hurts' medical diagnosis",
-      "description": "The NFLPA and the NFL have launched a joint review of the events surrounding Jalen Hurts' diagnosis before and after the Eagles' game vs. the Jaguars in London.",
-      "published": "2026-12-04T19:46:08Z",
-      "byline": "Tim McManus",
-      "image": "https://a.espncdn.com/photo/2026/1019/r1732959_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50685354/nflpa-nfl-launch-review-jalen-hurts-medical-diagnosis",
       "premium": false,
       "team": "phi",
       "league": {
@@ -278,22 +358,6 @@
       "link": "https://www.espn.com/video/clip/_/id/50684733/chris-canty-adamant-chiefs-team-beat-afc",
       "premium": false,
       "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50666909",
-      "type": "Story",
-      "headline": "Giants' defining stretch: For real or best of the rest?",
-      "description": "The Giants are aware they have a brutal upcoming schedule. Can they prove they're the real deal?",
-      "published": "2026-12-04T11:00:04Z",
-      "byline": "Jordan Raanan",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754598_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50666909/new-york-giants-tipping-point-week-13",
-      "premium": false,
-      "team": "sf",
       "league": {
         "id": "nfl",
         "name": "NFL"
@@ -356,70 +420,6 @@
       "byline": null,
       "image": "https://a.espncdn.com/photo/2026/1204/r1755379_600x400_3-2.jpg",
       "link": "https://www.espn.com/nba/story/_/id/50680914/klay-thompson-passes-ray-allen-3rd-career-3-pointers",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50679977",
-      "type": "Media",
-      "headline": "49ers face East Coast challenge with NFC West title in sight",
-      "description": "Nick Wagoner explains how the 49ers are preparing for an early kickoff against the Giants following their win over the Seahawks.",
-      "published": "2026-12-04T01:58:13Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Watchfolder_49ersDF/dm_261203_Watchfolder_49ersDF.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50679977/49ers-face-east-coast-challenge-nfc-west-title-sight",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50678183",
-      "type": "Preview",
-      "headline": "Breakout QB Joe Milton and the Eagles go for third win in a row when they face the Cardinals",
-      "description": "— The Philadelphia Eagles have had a quarterback crisis this season and found a way to push through that uncertainty now that Joe Milton is playing the best football of his NFL career.",
-      "published": "2026-12-03T21:16:33Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873104.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/preview?gameId=401873104",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50678002",
-      "type": "Media",
-      "headline": "Can Joe Milton keep his momentum going?",
-      "description": "Tim McManus discusses whether Eagles QB Joe Milton can keep his momentum after the team's win over the Cowboys on Thanksgiving.",
-      "published": "2026-12-03T20:44:24Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_NFL_InstantAnalysis_Eagles_IA/dm_261203_NFL_InstantAnalysis_Eagles_IA.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50678002/can-joe-milton-keep-momentum-going",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50660879",
-      "type": "Recap",
-      "headline": "Ace Bailey scores season-best 26 points as Jazz rally from 21 down to beat Warriors 114-110",
-      "description": "— Ace Bailey scored a season-high 26 points, Darryn Peterson's four-point play with 8:43 remaining put Utah ahead by 10 and the Jazz rallied from down 21 early to beat the Golden State Warriors 114-110 on Tuesday night.",
-      "published": "2026-12-02T07:04:36Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910075.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nba/recap?gameId=401910075",
       "premium": false,
       "team": "gs",
       "league": {
