@@ -1934,5 +1934,20 @@
     ],
     "source": "channel-search",
     "foundAt": "2026-12-07T00:45:56.778Z"
+  },
+  "nfl:401873104": {
+    "videos": [
+      {
+        "id": "ZI_ud5eIe1c",
+        "title": "Philadelphia Eagles vs Arizona Cardinals Game Highlights | 2026 NFL Season Week 13",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=ZI_ud5eIe1c",
+        "thumbnail": "https://i.ytimg.com/vi/ZI_ud5eIe1c/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-07T00:20:56+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-07T03:01:30.802Z"
   }
 }
