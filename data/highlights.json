@@ -1919,5 +1919,20 @@
     ],
     "source": "channel-search",
     "foundAt": "2026-12-06T22:15:48.685Z"
+  },
+  "nfl:401873100": {
+    "videos": [
+      {
+        "id": "JeCHKnM9n0k",
+        "title": "Jacksonville Jaguars vs Chicago Bears Game Highlights | 2026 NFL Season Week 13",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=JeCHKnM9n0k",
+        "thumbnail": "https://i.ytimg.com/vi/JeCHKnM9n0k/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-06T21:45:56.778Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-07T00:45:56.778Z"
   }
 }
