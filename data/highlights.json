@@ -2058,5 +2058,21 @@
     ],
     "source": "rss",
     "foundAt": "2026-12-08T10:15:58.348Z"
+  },
+  "soccer:401915285": {
+    "videos": [
+      {
+        "id": "twWZ1ed44TM",
+        "title": "Barcelona vs. Manchester City: Extended Highlights | UCL League Phase MD 6 | CBS Sports Golazo",
+        "channelId": "UCET00YnetHT7tOpu12v8jxg",
+        "url": "https://www.youtube.com/watch?v=twWZ1ed44TM",
+        "thumbnail": "https://i.ytimg.com/vi/twWZ1ed44TM/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-12-08T22:05:44+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-08T23:16:03.072Z",
+    "regularRetryAt": 1796772963072
   }
 }
