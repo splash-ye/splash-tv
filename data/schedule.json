@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "day": "20261207",
-  "generatedAt": "2026-12-07T05:01:18.212Z",
+  "day": "20261208",
+  "generatedAt": "2026-12-08T05:01:18.467Z",
   "cfgKey": "[{\"id\":\"nba\",\"name\":\"NBA\",\"sport\":\"basketball\",\"league\":\"nba\",\"teams\":[\"gs\"],\"marquee\":{\"type\":\"leagueTop\",\"topN\":8},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"nba\",\"marquee\":true,\"channels\":[\"UCWJ2lWNubArHWmf3FIHbfcQ\"],\"roundups\":[\"nightly\",\"topPlays\"]},\"standings\":{\"groupOrder\":[\"Western Conference\",\"Eastern Conference\"]}},{\"id\":\"nfl\",\"name\":\"NFL\",\"sport\":\"football\",\"league\":\"nfl\",\"teams\":[\"sf\",\"kc\",\"phi\"],\"marquee\":{\"type\":\"divisionTop\",\"perDivision\":2,\"winningRecord\":true},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"nfl\",\"marquee\":true,\"channels\":[\"UCDVYQ4Zhbm3S2dlz7P1GBDg\"],\"roundups\":[\"top15\"]},\"standings\":{\"level\":3}},{\"id\":\"cfb\",\"name\":\"NCAAF\",\"sport\":\"football\",\"league\":\"college-football\",\"teams\":[\"psu\"],\"scoreboardParams\":\"groups=80&limit=300\",\"marquee\":{\"type\":\"poll\",\"topN\":15,\"polls\":[\"cfp\",\"ap\"]},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"cfb\",\"marquee\":true,\"channels\":[\"UCXnslB_TwYqScBRf4bPf3vA\",\"UCpwix-O6ceqMgdxhqIynzFA\"]},\"standings\":{\"polls\":[\"cfp\",\"ap\"]}},{\"id\":\"soccer\",\"name\":\"足球\",\"nameEn\":\"Soccer\",\"sport\":\"soccer\",\"teams\":[],\"competitions\":[{\"league\":\"eng.1\",\"name\":\"英超\",\"nameEn\":\"Premier League\",\"channels\":[\"UCqZQlzSHbVJrwrn5XvzrzcA\"]},{\"league\":\"esp.1\",\"name\":\"西甲\",\"nameEn\":\"LaLiga\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\",\"UCTv-XvfzLX3i4IGWAm4sbmA\"]},{\"league\":\"uefa.champions\",\"name\":\"欧冠\",\"nameEn\":\"Champions League\",\"channels\":[\"UCET00YnetHT7tOpu12v8jxg\"]},{\"league\":\"eng.fa\",\"name\":\"足总杯\",\"nameEn\":\"FA Cup\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]},{\"league\":\"esp.copa_del_rey\",\"name\":\"国王杯\",\"nameEn\":\"Copa del Rey\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]}],\"marquee\":{\"type\":\"fixedList\",\"criteria\":\"豪门对决\",\"criteriaEn\":\"Big clubs\",\"clubs\":[\"382\",\"359\",\"364\",\"363\",\"86\",\"83\",\"1068\",\"132\",\"160\"],\"clubNames\":\"曼城 阿森纳 利物浦 切尔西 皇马 巴萨 马竞 拜仁 巴黎圣日耳曼\",\"lookupLeagues\":[\"ger.1\",\"fra.1\"]},\"news\":{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]},\"highlights\":{\"matcher\":\"soccer\",\"marquee\":true,\"aliases\":{\"83\":[\"Barcelona\",\"Barca\",\"FC Barcelona\"],\"86\":[\"Real Madrid\"],\"132\":[\"Bayern Munich\",\"Bayern Munchen\",\"FC Bayern\",\"Bayern\"],\"160\":[\"Paris Saint-Germain\",\"Paris Saint Germain\",\"PSG\",\"Paris\"],\"359\":[\"Arsenal\"],\"363\":[\"Chelsea\"],\"364\":[\"Liverpool\"],\"382\":[\"Man City\",\"Manchester City\"],\"1068\":[\"Atletico Madrid\",\"Atletico de Madrid\",\"Atletico\",\"Atleti\"]}}}]",
   "partial": false,
   "daysAhead": 7,
@@ -12,7 +12,7 @@
       "name": "Golden State Warriors",
       "short": "Warriors",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-      "record": "11-10",
+      "record": "12-10",
       "standing": "2nd in Pacific Division",
       "league": {
         "id": "nba",
@@ -556,244 +556,6 @@
   ],
   "games": [
     {
-      "id": "401873095",
-      "date": "2026-12-06T18:00Z",
-      "timeValid": true,
-      "name": "San Francisco 49ers at New York Giants",
-      "shortName": "SF @ NYG",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 13,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "19",
-        "abbr": "NYG",
-        "name": "New York Giants",
-        "short": "Giants",
-        "location": "New York",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-        "score": "23",
-        "winner": false,
-        "record": "7-4-1",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "25",
-        "abbr": "SF",
-        "name": "San Francisco 49ers",
-        "short": "49ers",
-        "location": "San Francisco",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-        "score": "33",
-        "winner": true,
-        "record": "11-1",
-        "rank": null
-      },
-      "venue": "MetLife Stadium",
-      "broadcasts": [
-        "Fox"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      },
-      "focusIds": [
-        "25"
-      ],
-      "tags": [
-        "follow",
-        "marquee"
-      ],
-      "ranks": {
-        "home": "NFC东区第1",
-        "away": "NFC西区第1"
-      }
-    },
-    {
-      "id": "401873100",
-      "date": "2026-12-06T18:00Z",
-      "timeValid": true,
-      "name": "Jacksonville Jaguars at Chicago Bears",
-      "shortName": "JAX @ CHI",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 13,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "3",
-        "abbr": "CHI",
-        "name": "Chicago Bears",
-        "short": "Bears",
-        "location": "Chicago",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-        "score": "27",
-        "winner": true,
-        "record": "10-2",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "30",
-        "abbr": "JAX",
-        "name": "Jacksonville Jaguars",
-        "short": "Jaguars",
-        "location": "Jacksonville",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-        "score": "9",
-        "winner": false,
-        "record": "8-4",
-        "rank": null
-      },
-      "venue": "Soldier Field",
-      "broadcasts": [
-        "Fox"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      },
-      "focusIds": [],
-      "tags": [
-        "marquee"
-      ],
-      "ranks": {
-        "home": "NFC北区第1",
-        "away": "AFC南区第1"
-      }
-    },
-    {
-      "id": "401873104",
-      "date": "2026-12-06T21:05Z",
-      "timeValid": true,
-      "name": "Philadelphia Eagles at Arizona Cardinals",
-      "shortName": "PHI @ ARI",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 13,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "22",
-        "abbr": "ARI",
-        "name": "Arizona Cardinals",
-        "short": "Cardinals",
-        "location": "Arizona",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-        "score": "39",
-        "winner": true,
-        "record": "4-9",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "21",
-        "abbr": "PHI",
-        "name": "Philadelphia Eagles",
-        "short": "Eagles",
-        "location": "Philadelphia",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-        "score": "38",
-        "winner": false,
-        "record": "4-8",
-        "rank": null
-      },
-      "venue": "State Farm Stadium",
-      "broadcasts": [
-        "Fox"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873104/eagles-cardinals",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      },
-      "focusIds": [
-        "21"
-      ],
-      "tags": [
-        "follow"
-      ],
-      "ranks": null
-    },
-    {
-      "id": "401873105",
-      "date": "2026-12-06T21:25Z",
-      "timeValid": true,
-      "name": "Buffalo Bills at New England Patriots",
-      "shortName": "BUF @ NE",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 13,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "17",
-        "abbr": "NE",
-        "name": "New England Patriots",
-        "short": "Patriots",
-        "location": "New England",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-        "score": "26",
-        "winner": true,
-        "record": "7-5",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "2",
-        "abbr": "BUF",
-        "name": "Buffalo Bills",
-        "short": "Bills",
-        "location": "Buffalo",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-        "score": "24",
-        "winner": false,
-        "record": "10-2",
-        "rank": null
-      },
-      "venue": "Gillette Stadium",
-      "broadcasts": [
-        "CBS"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873105/bills-patriots",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      },
-      "focusIds": [],
-      "tags": [
-        "marquee"
-      ],
-      "ranks": {
-        "home": "AFC东区第2",
-        "away": "AFC东区第1"
-      }
-    },
-    {
       "id": "401937106",
       "date": "2026-12-08T01:00Z",
       "timeValid": true,
@@ -804,9 +566,9 @@
       "week": null,
       "note": null,
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/7 - 8:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -816,9 +578,9 @@
         "short": "Pelicans",
         "location": "New Orleans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-        "score": null,
-        "winner": null,
-        "record": null,
+        "score": "119",
+        "winner": false,
+        "record": "7-17",
         "rank": null
       },
       "away": {
@@ -829,9 +591,9 @@
         "short": "Warriors",
         "location": "Golden State",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-        "score": null,
-        "winner": null,
-        "record": null,
+        "score": "120",
+        "winner": true,
+        "record": "12-10",
         "rank": null
       },
       "venue": "Smoothie King Center",
@@ -1384,6 +1146,123 @@
       "ranks": {
         "home": "NFC西区第1",
         "away": "NFC西区第2"
+      }
+    },
+    {
+      "id": "401910110",
+      "date": "2026-12-15T01:00Z",
+      "timeValid": true,
+      "name": "Golden State Warriors at Memphis Grizzlies",
+      "shortName": "GS @ MEM",
+      "seasonYear": 2027,
+      "seasonTypeId": 2,
+      "week": null,
+      "note": null,
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/14 - 8:00 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "29",
+        "abbr": "MEM",
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "location": "Memphis",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "9",
+        "abbr": "GS",
+        "name": "Golden State Warriors",
+        "short": "Warriors",
+        "location": "Golden State",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "venue": "FedExForum",
+      "broadcasts": [
+        "DAZN MEM"
+      ],
+      "link": "https://www.espn.com/nba/game/_/gameId/401910110/warriors-grizzlies",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      },
+      "focusIds": [
+        "9"
+      ],
+      "tags": [
+        "follow"
+      ],
+      "ranks": null
+    },
+    {
+      "id": "401873123",
+      "date": "2026-12-15T01:15Z",
+      "timeValid": true,
+      "name": "Pittsburgh Steelers at Jacksonville Jaguars",
+      "shortName": "PIT @ JAX",
+      "seasonYear": 2026,
+      "seasonTypeId": 2,
+      "week": 14,
+      "note": null,
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/14 - 8:15 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "30",
+        "abbr": "JAX",
+        "name": "Jacksonville Jaguars",
+        "short": "Jaguars",
+        "location": "Jacksonville",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+        "score": "0",
+        "winner": null,
+        "record": "8-4",
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "23",
+        "abbr": "PIT",
+        "name": "Pittsburgh Steelers",
+        "short": "Steelers",
+        "location": "Pittsburgh",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+        "score": "0",
+        "winner": null,
+        "record": "8-4",
+        "rank": null
+      },
+      "venue": "EverBank Stadium",
+      "broadcasts": [
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      },
+      "focusIds": [],
+      "tags": [
+        "marquee"
+      ],
+      "ranks": {
+        "home": "AFC南区第1",
+        "away": "AFC北区第1"
       }
     }
   ],
