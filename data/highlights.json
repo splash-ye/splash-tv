@@ -2020,5 +2020,19 @@
       }
     ],
     "foundAt": "2026-12-08T05:31:10.425Z"
+  },
+  "roundup:nba:nightly:20261207": {
+    "videos": [
+      {
+        "id": "NOLc_kjtspY",
+        "title": "NBA's Nightly Recap | December 7, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=NOLc_kjtspY",
+        "thumbnail": "https://i.ytimg.com/vi/NOLc_kjtspY/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-08T08:00:23.320Z"
+      }
+    ],
+    "foundAt": "2026-12-08T08:01:23.320Z"
   }
 }
