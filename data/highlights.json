@@ -2034,5 +2034,29 @@
       }
     ],
     "foundAt": "2026-12-08T08:01:23.320Z"
+  },
+  "nba:401937106": {
+    "videos": [
+      {
+        "id": "oLHYtRWG6XM",
+        "title": "WARRIORS at PELICANS | FULL GAME HIGHLIGHTS | December 7, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=oLHYtRWG6XM",
+        "thumbnail": "https://i.ytimg.com/vi/oLHYtRWG6XM/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-08T04:05:52+00:00"
+      },
+      {
+        "id": "xmf61JaGyfk",
+        "title": "EXTENDED: WARRIORS at PELICANS | FULL GAME HIGHLIGHTS | December 7, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=xmf61JaGyfk",
+        "thumbnail": "https://i.ytimg.com/vi/xmf61JaGyfk/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-12-08T06:16:54+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-08T10:15:58.348Z"
   }
 }
