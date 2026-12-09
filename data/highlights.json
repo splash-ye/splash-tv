@@ -2102,5 +2102,29 @@
       }
     ],
     "foundAt": "2026-12-09T07:15:57.815Z"
+  },
+  "nba:401937080": {
+    "videos": [
+      {
+        "id": "HBWn3zu58jo",
+        "title": "SPURS at GRIZZLIES | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 8, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=HBWn3zu58jo",
+        "thumbnail": "https://i.ytimg.com/vi/HBWn3zu58jo/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-09T05:40:10+00:00"
+      },
+      {
+        "id": "8H17RsAP5qU",
+        "title": "EXTENDED: SPURS at GRIZZLIES | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 8, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=8H17RsAP5qU",
+        "thumbnail": "https://i.ytimg.com/vi/8H17RsAP5qU/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-12-09T07:01:47+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-09T09:45:57.288Z"
   }
 }
