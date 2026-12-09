@@ -1,17 +1,116 @@
 {
   "version": 3,
-  "day": "20261208",
-  "generatedAt": "2026-12-08T05:01:19.448Z",
+  "day": "20261209",
+  "generatedAt": "2026-12-09T05:01:23.745Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
     {
+      "id": "50724810",
+      "type": "Story",
+      "headline": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
+      "description": "Man City's three big-money midfield signings weren't enough to replace Rodri, who ran the show for Barcelona in a hard-fought Champions League win.",
+      "published": "2026-12-08T23:51:02Z",
+      "byline": "Sam Marsden and Mark Ogden",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757489_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50726043",
+      "type": "HeadlineNews",
+      "headline": "Rodri calls Barça win over former team Man City 'special' and 'emotional'",
+      "description": "",
+      "published": "2026-12-08T23:41:50Z",
+      "byline": "Sam Marsden",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757504_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50726039",
+      "type": "HeadlineNews",
+      "headline": "Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red card fears",
+      "description": "Enzo Maresca said he substituted Elliot Anderson after 49 minutes of Manchester City's 2-1 defeat against Barcelona to save him from a red card in Camp Nou.",
+      "published": "2026-12-08T23:30:27Z",
+      "byline": "Mark Ogden",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757498_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50726039/enzo-maresca-elliot-anderson-man-city-barcelona",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50723133",
+      "type": "Media",
+      "headline": "Stephen A.: Draymond is relieved by Jordan Poole's gesture",
+      "description": "Stephen A.: Draymond is relieved by Jordan Poole's gesture",
+      "published": "2026-12-08T17:45:28Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_121949179_3782232765/ss_20261208_121949179_3782232765.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50723133/draymond-relieved-jordan-poole-gesture",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50720165",
+      "type": "HeadlineNews",
+      "headline": "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
+      "description": "Former Warriors teammates Draymond Green and Jordan Poole shared a postgame hug Monday night, with Green later acknowledging the \"hurt\" he still feels about the disintegration of their relationship after he punched Poole during a 2022 practice.",
+      "published": "2026-12-08T07:53:04Z",
+      "byline": "Anthony Slater",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757161_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50720273",
+      "type": "Media",
+      "headline": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
+      "description": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
+      "published": "2026-12-08T06:54:54Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_015017127_3782080/ss_20261208_015017127_3782080.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50720273/draymond-green-praises-jordan-poole-maturity-reflects-2022-punch",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
       "id": "50719655",
       "type": "HeadlineNews",
-      "headline": "Stephen Curry returns from 9-game absence, nets 47 as Warriors outlast Pelicans",
+      "headline": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
       "description": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 at Smoothie King Center.",
-      "published": "2026-12-08T04:50:53Z",
-      "byline": null,
+      "published": "2026-12-08T06:34:45Z",
+      "byline": "Anthony Slater",
       "image": "https://a.espncdn.com/photo/2026/1208/r1757141_600x600_1-1.jpg",
       "link": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
       "premium": false,
@@ -30,22 +129,6 @@
       "byline": null,
       "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937106.png?templateId=espn.applewatch.awayhome.1",
       "link": "http://www.espn.com/nba/recap?gameId=401937106",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50719271",
-      "type": "Media",
-      "headline": "Golden State Warriors vs. New Orleans Pelicans: Game Highlights",
-      "description": "Golden State Warriors vs. New Orleans Pelicans: Game Highlights",
-      "published": "2026-12-08T04:04:53Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1208/488ffd10-61e6-41d9-86b3-3d4cf0242cec/488ffd10-61e6-41d9-86b3-3d4cf0242cec.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50719271/game-highlights",
       "premium": false,
       "team": "gs",
       "league": {
@@ -86,22 +169,6 @@
       }
     },
     {
-      "id": "50717757",
-      "type": "Media",
-      "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-      "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-      "published": "2026-12-08T00:22:58Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50717487",
       "type": "HeadlineNews",
       "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
@@ -115,23 +182,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50717355",
-      "type": "Media",
-      "headline": "Onuoha: Someone will end up looking silly over Man City case",
-      "description": "Nedum Onuoha reacts to the ongoing discussions surrounding Manchester City's case against the Premier League and believes someone will ultimately be left looking foolish.",
-      "published": "2026-12-07T23:22:11Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50717355/end-looking-silly-man-city-case",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
       }
     },
     {
@@ -180,40 +230,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50714460",
-      "type": "HeadlineNews",
-      "headline": "Enzo Maresca reiterates 'trust' in Man City hierarchy",
-      "description": "Manchester City coach Enzo Maresca said he trusts the Premier League side's hierarchy despite the revelation they could be expelled from the game.",
-      "published": "2026-12-07T15:35:59Z",
-      "byline": "Sam Marsden",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756861_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50714460/enzo-maresca-reiterates-trust-man-city-hierarchy",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50713685",
-      "type": "HeadlineNews",
-      "headline": "Erling Haaland 'unbelievable' but Raphinha the world's best No.9 - Barcelona boss",
-      "description": "Hansi Flick would love to coach Manchester City's Erling Haaland one day, but he says there is no better striker in the world than Raphinha right now.",
-      "published": "2026-12-07T13:55:21Z",
-      "byline": "Sam Marsden",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756829_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50713685/raphinha-erling-haaland-hansi-flick-barcelona-manchester-city",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
       }
     },
     {
@@ -281,52 +297,19 @@
       }
     },
     {
-      "id": "50702888",
-      "type": "HeadlineNews",
-      "headline": "Barcelona's Pedri out of Man City Champions League clash with groin injury",
-      "description": "Pedri will miss Barcelona's Champions League game against Manchester City on Tuesday after injuring his groin in Saturday's win over Celta Vigo.",
-      "published": "2026-12-06T16:30:43Z",
-      "byline": "Sam Marsden",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756338_594x334_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50702888/pedri-miss-barcelona-man-city-champions-league-game",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50700612",
-      "type": "Preview",
-      "headline": "Golden State faces New Orleans on 6-game road skid",
-      "description": "Golden State Warriors (11-10, ninth in the Western Conference) vs. New Orleans Pelicans (7-16, 12th in the Western Conference)",
-      "published": "2026-12-06T07:04:33Z",
+      "id": "50686173",
+      "type": "Media",
+      "headline": "Rapoport: NFL, NFLPA launching review into Jalen Hurts' medical diagnosis",
+      "description": "Rapoport: NFL, NFLPA launching review into Jalen Hurts' medical diagnosis",
+      "published": "2026-12-04T19:45:28Z",
       "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937106.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nba/preview?gameId=401937106",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_144039569_3775733/ss_20261204_144039569_3775733.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50686173/nfl-nflpa-launching-review-jalen-hurts-medical-diagnosis",
       "premium": false,
-      "team": "gs",
+      "team": "phi",
       "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50695591",
-      "type": "HeadlineNews",
-      "headline": "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
-      "description": "The Warriors expect Stephen Curry back from a nine-game absence on Monday night vs. the Pelicans in New Orleans, sources told ESPN's Shams Charania.",
-      "published": "2026-12-05T22:06:51Z",
-      "byline": "Anthony Slater",
-      "image": "https://a.espncdn.com/photo/2026/1116/r1746718_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
+        "id": "nfl",
+        "name": "NFL"
       }
     },
     {

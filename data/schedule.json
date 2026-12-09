@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "day": "20261208",
-  "generatedAt": "2026-12-08T05:01:18.467Z",
+  "day": "20261209",
+  "generatedAt": "2026-12-09T05:01:23.148Z",
   "cfgKey": "[{\"id\":\"nba\",\"name\":\"NBA\",\"sport\":\"basketball\",\"league\":\"nba\",\"teams\":[\"gs\"],\"marquee\":{\"type\":\"leagueTop\",\"topN\":8},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"nba\",\"marquee\":true,\"channels\":[\"UCWJ2lWNubArHWmf3FIHbfcQ\"],\"roundups\":[\"nightly\",\"topPlays\"]},\"standings\":{\"groupOrder\":[\"Western Conference\",\"Eastern Conference\"]}},{\"id\":\"nfl\",\"name\":\"NFL\",\"sport\":\"football\",\"league\":\"nfl\",\"teams\":[\"sf\",\"kc\",\"phi\"],\"marquee\":{\"type\":\"divisionTop\",\"perDivision\":2,\"winningRecord\":true},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"nfl\",\"marquee\":true,\"channels\":[\"UCDVYQ4Zhbm3S2dlz7P1GBDg\"],\"roundups\":[\"top15\"]},\"standings\":{\"level\":3}},{\"id\":\"cfb\",\"name\":\"NCAAF\",\"sport\":\"football\",\"league\":\"college-football\",\"teams\":[\"psu\"],\"scoreboardParams\":\"groups=80&limit=300\",\"marquee\":{\"type\":\"poll\",\"topN\":15,\"polls\":[\"cfp\",\"ap\"]},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"cfb\",\"marquee\":true,\"channels\":[\"UCXnslB_TwYqScBRf4bPf3vA\",\"UCpwix-O6ceqMgdxhqIynzFA\"]},\"standings\":{\"polls\":[\"cfp\",\"ap\"]}},{\"id\":\"soccer\",\"name\":\"足球\",\"nameEn\":\"Soccer\",\"sport\":\"soccer\",\"teams\":[],\"competitions\":[{\"league\":\"eng.1\",\"name\":\"英超\",\"nameEn\":\"Premier League\",\"channels\":[\"UCqZQlzSHbVJrwrn5XvzrzcA\"]},{\"league\":\"esp.1\",\"name\":\"西甲\",\"nameEn\":\"LaLiga\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\",\"UCTv-XvfzLX3i4IGWAm4sbmA\"]},{\"league\":\"uefa.champions\",\"name\":\"欧冠\",\"nameEn\":\"Champions League\",\"channels\":[\"UCET00YnetHT7tOpu12v8jxg\"]},{\"league\":\"eng.fa\",\"name\":\"足总杯\",\"nameEn\":\"FA Cup\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]},{\"league\":\"esp.copa_del_rey\",\"name\":\"国王杯\",\"nameEn\":\"Copa del Rey\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]}],\"marquee\":{\"type\":\"fixedList\",\"criteria\":\"豪门对决\",\"criteriaEn\":\"Big clubs\",\"clubs\":[\"382\",\"359\",\"364\",\"363\",\"86\",\"83\",\"1068\",\"132\",\"160\"],\"clubNames\":\"曼城 阿森纳 利物浦 切尔西 皇马 巴萨 马竞 拜仁 巴黎圣日耳曼\",\"lookupLeagues\":[\"ger.1\",\"fra.1\"]},\"news\":{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]},\"highlights\":{\"matcher\":\"soccer\",\"marquee\":true,\"aliases\":{\"83\":[\"Barcelona\",\"Barca\",\"FC Barcelona\"],\"86\":[\"Real Madrid\"],\"132\":[\"Bayern Munich\",\"Bayern Munchen\",\"FC Bayern\",\"Bayern\"],\"160\":[\"Paris Saint-Germain\",\"Paris Saint Germain\",\"PSG\",\"Paris\"],\"359\":[\"Arsenal\"],\"363\":[\"Chelsea\"],\"364\":[\"Liverpool\"],\"382\":[\"Man City\",\"Manchester City\"],\"1068\":[\"Atletico Madrid\",\"Atletico de Madrid\",\"Atletico\",\"Atleti\"]}}}]",
   "partial": false,
   "daysAhead": 7,
@@ -556,65 +556,6 @@
   ],
   "games": [
     {
-      "id": "401937106",
-      "date": "2026-12-08T01:00Z",
-      "timeValid": true,
-      "name": "Golden State Warriors at New Orleans Pelicans",
-      "shortName": "GS @ NO",
-      "seasonYear": 2027,
-      "seasonTypeId": 2,
-      "week": null,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "3",
-        "abbr": "NO",
-        "name": "New Orleans Pelicans",
-        "short": "Pelicans",
-        "location": "New Orleans",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-        "score": "119",
-        "winner": false,
-        "record": "7-17",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "9",
-        "abbr": "GS",
-        "name": "Golden State Warriors",
-        "short": "Warriors",
-        "location": "Golden State",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-        "score": "120",
-        "winner": true,
-        "record": "12-10",
-        "rank": null
-      },
-      "venue": "Smoothie King Center",
-      "broadcasts": [
-        "GCSEN",
-        "Pelicans.com"
-      ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401937106/warriors-pelicans",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      },
-      "focusIds": [
-        "9"
-      ],
-      "tags": [
-        "follow"
-      ],
-      "ranks": null
-    },
-    {
       "id": "401915285",
       "date": "2026-12-08T20:00Z",
       "timeValid": true,
@@ -625,9 +566,9 @@
       "week": null,
       "note": null,
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Scheduled"
+        "state": "post",
+        "completed": true,
+        "detail": "FT"
       },
       "home": {
         "side": "home",
@@ -637,9 +578,9 @@
         "short": "Barcelona",
         "location": "Barcelona",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-        "score": "0",
-        "winner": false,
-        "record": "4-0-1",
+        "score": "2",
+        "winner": true,
+        "record": "5-0-1",
         "rank": null
       },
       "away": {
@@ -650,9 +591,9 @@
         "short": "Man City",
         "location": "Manchester City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "score": "0",
+        "score": "1",
         "winner": false,
-        "record": "3-1-1",
+        "record": "3-1-2",
         "rank": null
       },
       "venue": "Spotify Camp Nou",
@@ -686,9 +627,9 @@
       "week": null,
       "note": "NBA Cup - Semifinals",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "12/8 - 9:30 PM EST"
+        "detail": "6:57 - 4th"
       },
       "home": {
         "side": "home",
@@ -698,7 +639,7 @@
         "short": "Grizzlies",
         "location": "Memphis",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "score": "0",
+        "score": "82",
         "winner": null,
         "record": "16-8",
         "rank": null
@@ -711,7 +652,7 @@
         "short": "Spurs",
         "location": "San Antonio",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": "0",
+        "score": "95",
         "winner": null,
         "record": "19-5",
         "rank": null
@@ -720,7 +661,7 @@
       "broadcasts": [
         "Prime Video"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies",
+      "link": "https://www.espn.com/nba/game?gameId=401937080",
       "league": {
         "id": "nba",
         "name": "NBA"
