@@ -2074,5 +2074,19 @@
     "source": "rss",
     "foundAt": "2026-12-08T23:16:03.072Z",
     "regularRetryAt": 1796795474372
+  },
+  "roundup:nba:topPlays:20261208": {
+    "videos": [
+      {
+        "id": "gEFGGwBHOVE",
+        "title": "NBA's Top 5 Plays of the Night | December 8, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=gEFGGwBHOVE",
+        "thumbnail": "https://i.ytimg.com/vi/gEFGGwBHOVE/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-09T06:04:09+00:00"
+      }
+    ],
+    "foundAt": "2026-12-09T06:15:55.044Z"
   }
 }
