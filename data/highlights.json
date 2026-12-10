@@ -2126,5 +2126,21 @@
     ],
     "source": "rss",
     "foundAt": "2026-12-09T09:45:57.288Z"
+  },
+  "soccer:401915367": {
+    "videos": [
+      {
+        "id": "Gf1AXEbhacc",
+        "title": "Arsenal vs. Real Madrid: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
+        "channelId": "UCET00YnetHT7tOpu12v8jxg",
+        "url": "https://www.youtube.com/watch?v=Gf1AXEbhacc",
+        "thumbnail": "https://i.ytimg.com/vi/Gf1AXEbhacc/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-12-09T23:15:48.439Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-10T01:15:49.746Z",
+    "regularRetryAt": 1796866549746
   }
 }
