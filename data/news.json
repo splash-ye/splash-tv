@@ -1,10 +1,140 @@
 {
   "version": 3,
-  "day": "20261210",
-  "generatedAt": "2026-12-10T05:01:19.460Z",
+  "day": "20261211",
+  "generatedAt": "2026-12-11T05:01:24.961Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
+    {
+      "id": "50747544",
+      "type": "HeadlineNews",
+      "headline": "Warriors' Jimmy Butler, Moses Moody reaching later stages of rehab",
+      "description": "Both of the Warriors' injured wings, Jimmy Butler and Moses Moody, are advancing to the later stages of their rehab process.",
+      "published": "2026-12-11T02:38:01Z",
+      "byline": "Anthony Slater",
+      "image": "https://a.espncdn.com/photo/2026/0904/r1711560_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nba/story/_/id/50747544/warriors-jimmy-butler-moses-moody-later-stages-rehab",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50746677",
+      "type": "Preview",
+      "headline": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
+      "description": "— Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup of 8-4 teams might come down to the defenses and the run games.",
+      "published": "2026-12-11T00:57:34Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873119.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873119",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50745414",
+      "type": "Preview",
+      "headline": "Former Eagles coordinator Shane Steichen returns to Philly with Colts ready to take down Sirianni",
+      "description": "— Indianapolis and Philadelphia's seasons are lost.",
+      "published": "2026-12-10T22:12:33Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873114.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873114",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50744877",
+      "type": "Preview",
+      "headline": "The 49ers look to clinch the division, while the Rams are fighting to stay in playoff contention",
+      "description": "— Plenty has changed in the NFC West hierarchy since the San Francisco 49ers opened the season in Australia with a lopsided win over the Los Angeles...",
+      "published": "2026-12-10T21:09:33Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873120.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873120",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50744032",
+      "type": "Story",
+      "headline": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack",
+      "description": "Mahomes has been pressured on 35% of his dropbacks this season, yet has been sacked a league-low 14 times.",
+      "published": "2026-12-10T20:34:51Z",
+      "byline": "Nate Taylor",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758324_608x342_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50743423",
+      "type": "HeadlineNews",
+      "headline": "British PM Burnham under pressure to disclose dealings with Man City owners",
+      "description": "British Prime Minister Andy Burnham is under pressure to disclose his dealings with Manchester City's owners amid a cheating scandal surrounding the club.",
+      "published": "2026-12-10T19:02:13Z",
+      "byline": "Associated Press",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758264_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50743423/uk-prime-minister-andy-burnham-man-city-owners-premier-league",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50743161",
+      "type": "Story",
+      "headline": "Wetzel: Why the NFL's patience with Tyreek Hill may finally be up",
+      "description": "For 10 years, Hill's ability meant more to NFL teams than his inability to stay out of trouble. That may have changed.",
+      "published": "2026-12-10T18:50:20Z",
+      "byline": "Dan Wetzel",
+      "image": "https://a.espncdn.com/photo/2026/0220/r1617738_800x533_3-2.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50743161/tyreek-hill-chiefs-dolphins-nfl-suspension",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50739975",
+      "type": "HeadlineNews",
+      "headline": "Haaland looks past Mbappé wonder-goal, praises Bellingham and Ødegaard",
+      "description": "Manchester City forward Erling Haaland has taken to social media to react to Real Madrid's astonishing 4-2 win over Arsenal in the Champions League.",
+      "published": "2026-12-10T10:15:27Z",
+      "byline": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758055_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50739975/haaland-real-madrid-arsenal-champions-league",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
     {
       "id": "50736927",
       "type": "Media",
@@ -169,23 +299,6 @@
       }
     },
     {
-      "id": "50728747",
-      "type": "HeadlineNews",
-      "headline": "Melbourne City refuse to be distracted by Manchester City saga: 'Business as usual'",
-      "description": "Melbourne City coach Aurelio Vidmar has said the Premier League's findings against sister-club Manchester City won't affect his side, calling it \"business as usual\" for the A-League Men outfit.",
-      "published": "2026-12-09T05:06:42Z",
-      "byline": "Joey Lynch",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757595_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50728747/melbourne-city-distracted-manchester-city-simon-pearce",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
       "id": "50724810",
       "type": "Story",
       "headline": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
@@ -251,22 +364,6 @@
       }
     },
     {
-      "id": "50719655",
-      "type": "HeadlineNews",
-      "headline": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
-      "description": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 at Smoothie King Center.",
-      "published": "2026-12-08T06:34:45Z",
-      "byline": "Anthony Slater",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757141_600x600_1-1.jpg",
-      "link": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
       "id": "50676285",
       "type": "Story",
       "headline": "Eagles QB Jalen Hurts FAQ: Recovery, contract, NFLPA review and more",
@@ -315,22 +412,6 @@
       }
     },
     {
-      "id": "50715994",
-      "type": "HeadlineNews",
-      "headline": "Justin Tucker likely to remain Chiefs' kicker, Andy Reid says",
-      "description": "Chiefs coach Andy Reid said Monday \"there's a good chance\" kicker Justin Tucker will continue to handle the kicking duties for Sunday's game against the Bengals.",
-      "published": "2026-12-07T19:43:13Z",
-      "byline": "Nate Taylor",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755402_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50715994/justin-tucker-likely-remain-chiefs-kicker-andy-reid-says",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50715337",
       "type": "HeadlineNews",
       "headline": "Rams' McVay expects Garrett to play against 49ers despite hamstring injury",
@@ -341,70 +422,6 @@
       "link": "https://www.espn.com/nfl/story/_/id/50715337/rams-sean-mcvay-expects-myles-garrett-play-vs-49ers",
       "premium": false,
       "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50713982",
-      "type": "Media",
-      "headline": "What separates Brock Purdy from the other NFL MVP candidates?",
-      "description": "What separates Brock Purdy from the other NFL MVP candidates?",
-      "published": "2026-12-07T15:43:30Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_093043267_3780949/ss_20261207_093043267_3780949.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50713982/what-separates-brock-purdy-other-nfl-mvp-candidates",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50709236",
-      "type": "Recap",
-      "headline": "Wilson picks off 2 passes in 4th quarter, Cardinals stun Eagles 39-38",
-      "description": "— First-year coach Mike LaFleur is like many of his NFL counterparts in that he implores his players to quickly forget about wins or losses, asking them to live in the future instead of the past.",
-      "published": "2026-12-07T01:42:33Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873104.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/recap?gameId=401873104",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50684733",
-      "type": "Media",
-      "headline": "Chris Canty adamant Chiefs are still the 'team to beat' in the AFC",
-      "description": "Chris Canty adamant Chiefs are still the 'team to beat' in the AFC",
-      "published": "2026-12-04T15:35:34Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_103048264_3775527/ss_20261204_103048264_3775527.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50684733/chris-canty-adamant-chiefs-team-beat-afc",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50682463",
-      "type": "HeadlineNews",
-      "headline": "Justin Tucker hopes to win over Chiefs fans after hitting 3 FGs in debut vs. Rams",
-      "description": "In his first game in nearly two years, Justin Tucker made three of four field goal attempts in the Chiefs' 17-10 win over the Rams and said he hoped he could \"do right by Chiefs fans.\"",
-      "published": "2026-12-04T08:19:06Z",
-      "byline": "Nate Taylor",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755402_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50682463/justin-tucker-debuts-3-fgs-hopes-win-chiefs-fans",
-      "premium": false,
-      "team": "kc",
       "league": {
         "id": "nfl",
         "name": "NFL"
