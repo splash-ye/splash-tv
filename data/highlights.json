@@ -2142,5 +2142,34 @@
     "source": "channel-search",
     "foundAt": "2026-12-10T01:15:49.746Z",
     "regularRetryAt": 1796952087705
+  },
+  "nba:401937114": {
+    "videos": [
+      {
+        "id": "x2OmIEz5u3E",
+        "title": "NUGGETS at WARRIORS | FULL GAME HIGHLIGHTS | December 10, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=x2OmIEz5u3E",
+        "thumbnail": "https://i.ytimg.com/vi/x2OmIEz5u3E/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-11T05:39:54+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-11T07:15:47.349Z"
+  },
+  "roundup:nba:topPlays:20261210": {
+    "videos": [
+      {
+        "id": "UnpshVFq9UE",
+        "title": "NBA's Top 10 Plays of the Night | December 10, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=UnpshVFq9UE",
+        "thumbnail": "https://i.ytimg.com/vi/UnpshVFq9UE/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-11T07:13:49.579Z"
+      }
+    ],
+    "foundAt": "2026-12-11T07:15:49.579Z"
   }
 }
