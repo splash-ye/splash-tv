@@ -1,16 +1,229 @@
 {
   "version": 3,
-  "day": "20261211",
-  "generatedAt": "2026-12-11T05:01:24.961Z",
+  "day": "20261212",
+  "generatedAt": "2026-12-12T05:01:16.719Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
+    {
+      "id": "50756258",
+      "type": "Media",
+      "headline": "49ers setting standards high on way to winning division",
+      "description": "Nick Wagoner explains what the 49ers have their sights set on as the NFL approaches the postseason.",
+      "published": "2026-12-12T01:33:45Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_49ers_playoff_IA/dm_261211_49ers_playoff_IA.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50756258/49ers-setting-standards-high-way-winning-division",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50755622",
+      "type": "HeadlineNews",
+      "headline": "Enzo Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
+      "description": "Enzo Fernández said the opportunity to work again with Enzo Maresca was key to his record-breaking move from Chelsea to Manchester City.",
+      "published": "2026-12-11T23:41:35Z",
+      "byline": "PA",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758852_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50755622/enzo-fernandez-enzo-maresca-man-city",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50751970",
+      "type": "Media",
+      "headline": "Chiefs' young corners face major test against Bengals' star receivers",
+      "description": "Nate Taylor breaks down how Kansas City's young cornerbacks will match up against the Bengals' receiving core.",
+      "published": "2026-12-11T21:50:55Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_Watchfolder_Chiefs_16/dm_261211_Watchfolder_Chiefs_16.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50751970/chiefs-young-corners-face-major-test-bengals-star-receivers",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50754657",
+      "type": "HeadlineNews",
+      "headline": "U.S. teen Sullivan 'blown away' by Man City star Cherki's endorsement",
+      "description": "U.S. men's national team attacker Cavan Sullivan said getting his goal celebration noticed by Manchester City's Rayan Cherki \"sort of blew my mind.\"",
+      "published": "2026-12-11T21:36:05Z",
+      "byline": "Jeff Carlisle",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758807_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50754657/cavan-sullivan-usa-soccer-man-city-rayan-cherki",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50754789",
+      "type": "Media",
+      "headline": "Who's starting in Philly's secondary?",
+      "description": "Tim McManus previews what to expect from a banged-up Eagles secondary.",
+      "published": "2026-12-11T21:34:05Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_Eagles_IA_9x16/dm_261211_Eagles_IA_9x16.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50754789/starting-philly-secondary",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50754040",
+      "type": "HeadlineNews",
+      "headline": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
+      "description": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+      "published": "2026-12-11T21:00:18Z",
+      "byline": "Michael Rothstein",
+      "image": "https://a.espncdn.com/photo/2026/1004/r1726051_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50753950",
+      "type": "HeadlineNews",
+      "headline": "Andy Burnham publishes Man City records detailing 54 events during time as mayor",
+      "description": "Details of Andy Burnham's dealings with Manchester City while he served as mayor of Greater Manchester have been published in a long-awaited release.",
+      "published": "2026-12-11T20:38:39Z",
+      "byline": "ESPN News Services",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758760_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50753950/andy-burnham-man-city-54-events",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50676285",
+      "type": "Story",
+      "headline": "Eagles QB Jalen Hurts FAQ: Recovery, contract, NFLPA review and more",
+      "description": "What's next for Jalen Hurts, his blood clot recovery and the Eagles' timeline?",
+      "published": "2026-12-11T19:29:59Z",
+      "byline": "Tim McManus and Xuan Thai",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1757048_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50751724",
+      "type": "HeadlineNews",
+      "headline": "Hansi Flick suggests Barcelona leaning towards no January signings",
+      "description": "Hansi Flick says Barcelona are leaning away from making January signings despite calls for them to strengthen in defence.",
+      "published": "2026-12-11T14:54:54Z",
+      "byline": "Sam Marsden",
+      "image": "https://a.espncdn.com/photo/2026/0803/r1697067_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50751724/flick-barcelona-january-signings",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50732975",
+      "type": "Story",
+      "headline": "As 49ers pursue NFC's No. 1 seed, what could cause them issues down the stretch?",
+      "description": "The 49ers have lost just one game, but there are concerns on defense, on special teams and at right tackle that could hurt them over the next month.",
+      "published": "2026-12-11T14:15:48Z",
+      "byline": "Nick Wagoner",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757849_608x342_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50732975/san-francisco-49ers-issues-injuries-third-special-teams",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50751018",
+      "type": "HeadlineNews",
+      "headline": "Eric Cantona backs 'exceptional' Lamine Yamal to be 'best player in history'",
+      "description": "Manchester United legend Eric Cantona \"firmly believes\" Lamine Yamal can become \"the best player in history\".",
+      "published": "2026-12-11T13:02:17Z",
+      "byline": "Adriana Garcia",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752386_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50751018/eric-cantona-lamine-yamal-best-player-history",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50749772",
+      "type": "Preview",
+      "headline": "Cleveland hosts Golden State on home losing streak",
+      "description": "Golden State Warriors (13-10, eighth in the Western Conference) vs. Cleveland Cavaliers (10-14, ninth in the Eastern Conference)",
+      "published": "2026-12-11T07:04:37Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910093.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nba/preview?gameId=401910093",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50749231",
+      "type": "Recap",
+      "headline": "Lendeborg scores 25, Curry has 23 as Warriors beat Nuggets 142-117 in highest scoring game of season",
+      "description": "— Yaxel Lendeborg had 25 points, nine rebounds and eight assists, Stephen Curry added 23 points and six assists, and the Golden State Warriors beat the Denver Nuggets 142-117 on Thursday night.",
+      "published": "2026-12-11T06:17:32Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937114.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nba/recap?gameId=401937114",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
     {
       "id": "50747544",
       "type": "HeadlineNews",
       "headline": "Warriors' Jimmy Butler, Moses Moody reaching later stages of rehab",
       "description": "Both of the Warriors' injured wings, Jimmy Butler and Moses Moody, are advancing to the later stages of their rehab process.",
-      "published": "2026-12-11T02:38:01Z",
+      "published": "2026-12-11T06:14:07Z",
       "byline": "Anthony Slater",
       "image": "https://a.espncdn.com/photo/2026/0904/r1711560_600x400_3-2.jpg",
       "link": "https://www.espn.com/nba/story/_/id/50747544/warriors-jimmy-butler-moses-moody-later-stages-rehab",
@@ -22,11 +235,43 @@
       }
     },
     {
+      "id": "50749230",
+      "type": "Media",
+      "headline": "Updates on the injuries of Deebo Samuel and Mike Evans",
+      "description": "Nick Wagoner provides updates on star wide receivers Deebo Samuel and Mike Evans.",
+      "published": "2026-12-11T05:43:46Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_WAGONER_WR/dm_261211_WAGONER_WR.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50749230/updates-injuries-deebo-samuel-mike-evans",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50749212",
+      "type": "Media",
+      "headline": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+      "description": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+      "published": "2026-12-11T05:39:06Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/6b62d523-467f-448e-a112-dca9253edd4e/6b62d523-467f-448e-a112-dca9253edd4e.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50749212/game-highlights",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
       "id": "50746677",
       "type": "Preview",
       "headline": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
-      "description": "— Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup of 8-4 teams might come down to the defenses and the run games.",
-      "published": "2026-12-11T00:57:34Z",
+      "description": "— Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup might come down to the defenses and the run games.",
+      "published": "2026-12-11T05:25:33Z",
       "byline": null,
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873119.png?templateId=espn.applewatch.awayhome.1",
       "link": "http://www.espn.com/nfl/preview?gameId=401873119",
@@ -86,23 +331,6 @@
       }
     },
     {
-      "id": "50743423",
-      "type": "HeadlineNews",
-      "headline": "British PM Burnham under pressure to disclose dealings with Man City owners",
-      "description": "British Prime Minister Andy Burnham is under pressure to disclose his dealings with Manchester City's owners amid a cheating scandal surrounding the club.",
-      "published": "2026-12-10T19:02:13Z",
-      "byline": "Associated Press",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758264_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50743423/uk-prime-minister-andy-burnham-man-city-owners-premier-league",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
       "id": "50743161",
       "type": "Story",
       "headline": "Wetzel: Why the NFL's patience with Tyreek Hill may finally be up",
@@ -116,23 +344,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50739975",
-      "type": "HeadlineNews",
-      "headline": "Haaland looks past Mbappé wonder-goal, praises Bellingham and Ødegaard",
-      "description": "Manchester City forward Erling Haaland has taken to social media to react to Real Madrid's astonishing 4-2 win over Arsenal in the Champions League.",
-      "published": "2026-12-10T10:15:27Z",
-      "byline": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758055_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50739975/haaland-real-madrid-arsenal-champions-league",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
       }
     },
     {
@@ -168,22 +379,6 @@
       }
     },
     {
-      "id": "50734998",
-      "type": "Media",
-      "headline": "Tyreek Hill suspended for remainder of 2026 season",
-      "description": "Ian Rapaport explains why Tyreek Hill is suspended for the rest of the 2026 season.",
-      "published": "2026-12-09T21:47:10Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Tyreek_Hill_suspended_SC_for_you/dm_261209_Tyreek_Hill_suspended_SC_for_you.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50734998/tyreek-hill-suspended-remainder-2026-season",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50733737",
       "type": "Story",
       "headline": "NFL Week 14 playoff picture: Clinching scenarios, standings",
@@ -200,39 +395,6 @@
       }
     },
     {
-      "id": "50733092",
-      "type": "Media",
-      "headline": "Kittle to McAfee: 49ers have a lot of real guys who just love to play football",
-      "description": "Kittle to McAfee: 49ers have a lot of real guys who just love to play football",
-      "published": "2026-12-09T18:01:45Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_124826882_3783494776/ss_20261209_124826882_3783494776.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50733092/49ers-lot-real-guys-just-love-play-football",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50730607",
-      "type": "HeadlineNews",
-      "headline": "Man City wronged by Arsenal goal and Viktor Gyökeres handball appeal - KMI panel",
-      "description": "Arsenal benefited from two incorrect decisions by the match officials in their 2-2 draw against Manchester City last month, the Key Match Incident panel said.",
-      "published": "2026-12-09T17:49:48Z",
-      "byline": "Mark Ogden",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753107_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50730607/man-city-arsenal-gyokeres-var",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
       "id": "50731453",
       "type": "HeadlineNews",
       "headline": "Dani Alves acquittal upheld by Supreme Court after sexual assault conviction",
@@ -241,39 +403,6 @@
       "byline": "Adriana Garcia",
       "image": "https://a.espncdn.com/photo/2024/0325/r1309852_1296x729_16-9.jpg",
       "link": "https://www.espn.com/soccer/story/_/id/50731453/dani-alves-acquittal-upheld-barcelona",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50731944",
-      "type": "Media",
-      "headline": "Kyle Brandt: The Chiefs are the last team you want to see",
-      "description": "Kyle Brandt: The Chiefs are the last team you want to see",
-      "published": "2026-12-09T15:38:13Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_101532101_3783340622/ss_20261209_101532101_3783340622.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50731944/chiefs-last-team-want-see",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50730510",
-      "type": "HeadlineNews",
-      "headline": "Raphinha praises Erling Haaland, hopes to play alongside 'global icon'",
-      "description": "Barcelona winger Raphinha thanked 'global icon' and 'role model' Erling Haaland for showering him with praise and revealed that he hopes to play alongside him.",
-      "published": "2026-12-09T10:23:36Z",
-      "byline": "Adriana Garcia",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757622_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50730510/raphinha-erling-haaland-barcelona-manchester-city",
       "premium": false,
       "team": "83",
       "league": {
@@ -296,135 +425,6 @@
       "league": {
         "id": "nba",
         "name": "NBA"
-      }
-    },
-    {
-      "id": "50724810",
-      "type": "Story",
-      "headline": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
-      "description": "Man City's three big-money midfield signings weren't enough to replace Rodri, who ran the show for Barcelona in a hard-fought Champions League win.",
-      "published": "2026-12-08T23:51:02Z",
-      "byline": "Sam Marsden and Mark Ogden",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757489_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50723133",
-      "type": "Media",
-      "headline": "Stephen A.: Draymond is relieved by Jordan Poole's gesture",
-      "description": "Stephen A.: Draymond is relieved by Jordan Poole's gesture",
-      "published": "2026-12-08T17:45:28Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_121949179_3782232765/ss_20261208_121949179_3782232765.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50723133/draymond-relieved-jordan-poole-gesture",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50720165",
-      "type": "HeadlineNews",
-      "headline": "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
-      "description": "Former Warriors teammates Draymond Green and Jordan Poole shared a postgame hug Monday night, with Green later acknowledging the \"hurt\" he still feels about the disintegration of their relationship after he punched Poole during a 2022 practice.",
-      "published": "2026-12-08T07:53:04Z",
-      "byline": "Anthony Slater",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757161_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50720273",
-      "type": "Media",
-      "headline": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
-      "description": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
-      "published": "2026-12-08T06:54:54Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_015017127_3782080/ss_20261208_015017127_3782080.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50720273/draymond-green-praises-jordan-poole-maturity-reflects-2022-punch",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50676285",
-      "type": "Story",
-      "headline": "Eagles QB Jalen Hurts FAQ: Recovery, contract, NFLPA review and more",
-      "description": "What's next for Jalen Hurts, his blood clot recovery and the Eagles' timeline?",
-      "published": "2026-12-08T03:25:08Z",
-      "byline": "Tim McManus",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1757048_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50716959",
-      "type": "HeadlineNews",
-      "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
-      "description": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
-      "published": "2026-12-08T03:12:26Z",
-      "byline": "Tim McManus",
-      "image": "https://a.espncdn.com/photo/2026/1020/r1733590_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50717487",
-      "type": "HeadlineNews",
-      "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-      "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-      "published": "2026-12-08T00:21:47Z",
-      "byline": "Nick Wagoner",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50715337",
-      "type": "HeadlineNews",
-      "headline": "Rams' McVay expects Garrett to play against 49ers despite hamstring injury",
-      "description": "Rams outside linebacker Myles Garrett (hamstring) is expected to play on Sunday against the San Francisco 49ers, coach Sean McVay said.",
-      "published": "2026-12-07T18:15:55Z",
-      "byline": "Sarah Barshop",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755670_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50715337/rams-sean-mcvay-expects-myles-garrett-play-vs-49ers",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
       }
     }
   ],
