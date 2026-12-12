@@ -2228,5 +2228,20 @@
       }
     ],
     "foundAt": "2026-12-12T06:15:53.580Z"
+  },
+  "soccer:401878742": {
+    "videos": [
+      {
+        "id": "XD68umVcSxU",
+        "title": "Manchester City v. Chelsea | PREMIER LEAGUE HIGHLIGHTS | 12/12/2026",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "url": "https://www.youtube.com/watch?v=XD68umVcSxU",
+        "thumbnail": "https://i.ytimg.com/vi/XD68umVcSxU/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-12T20:20:06+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-12T20:45:49.022Z"
   }
 }
