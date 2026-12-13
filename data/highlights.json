@@ -2243,5 +2243,20 @@
     ],
     "source": "rss",
     "foundAt": "2026-12-12T20:45:49.022Z"
+  },
+  "nba:401910093": {
+    "videos": [
+      {
+        "id": "LVqHyaGPKBs",
+        "title": "WARRIORS at CAVALIERS | FULL GAME HIGHLIGHTS | December 12, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=LVqHyaGPKBs",
+        "thumbnail": "https://i.ytimg.com/vi/LVqHyaGPKBs/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-13T03:41:54+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-13T05:15:50.535Z"
   }
 }
