@@ -1,10 +1,175 @@
 {
   "version": 3,
-  "day": "20261212",
-  "generatedAt": "2026-12-12T05:01:16.719Z",
+  "day": "20261213",
+  "generatedAt": "2026-12-13T05:01:24.660Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
+    {
+      "id": "50766724",
+      "type": "Recap",
+      "headline": "Yaxel Lendeborg scores 27, Stephen Curry 24 as Warriors roll to 116-106 win over slumping Cavaliers",
+      "description": "— Rookie Yaxel Lendeborg scored 27, Stephen Curry added 24 in his third game back from injury and the Golden State Warriors began a five-game road trip with a 116-106 win over the slumping Cleveland Cavaliers on Saturday night.",
+      "published": "2026-12-13T03:48:32Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910093.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nba/recap?gameId=401910093",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50766651",
+      "type": "Media",
+      "headline": "Golden State Warriors vs. Cleveland Cavaliers: Game Highlights",
+      "description": "Golden State Warriors vs. Cleveland Cavaliers: Game Highlights",
+      "published": "2026-12-13T03:43:24Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/733f1ca6-d053-4618-9c60-1fc35b4e8887/733f1ca6-d053-4618-9c60-1fc35b4e8887.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50766651/game-highlights",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50764264",
+      "type": "Media",
+      "headline": "Man City snatch late point in contentious draw with Chelsea",
+      "description": "Headlined by VAR controversy and a bizarre Levi Colwill own goal, Manchester City salvage a point in a chaotic 3-3 draw with Chelsea.",
+      "published": "2026-12-12T22:42:08Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/dm_261212_EPL_Highlight_Man_City_snatch_late_point_in_contentious_draw_with_Chelsea_20261213_AUS_ONLY/dm_261212_EPL_Highlight_Man_City_snatch_late_point_in_contentious_draw_with_Chelsea_20261213_AUS_ONLY.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50764264/man-city-snatch-late-point-contentious-draw-chelsea",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50763495",
+      "type": "HeadlineNews",
+      "headline": "Barcelona's Hansi Flick: It was love at first sight with Raphinha",
+      "description": "Barcelona coach Hansi Flick said it was love at first sight with Raphinha after the Brazilian netted his 27th goal of the season in Saturday's 6-0 win against Málaga in LaLiga.",
+      "published": "2026-12-12T21:41:46Z",
+      "byline": "Sam Marsden",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759167_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50763495/hansi-flick-raphinha-barcelona",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50763442",
+      "type": "HeadlineNews",
+      "headline": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
+      "description": "Elliot Anderson has said he will not \"sit here and cry\" about VAR decisions, while Xabi Alonso also played down any controversy after Manchester City's 3-3 draw with Chelsea.",
+      "published": "2026-12-12T21:37:51Z",
+      "byline": "James Olley",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759168_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50763629",
+      "type": "Media",
+      "headline": "Brock Purdy primed for Rams matchup",
+      "description": "Nicholas Wagoner on Brock Purdy's mindset headed into Sunday's game against the Rams.",
+      "published": "2026-12-12T21:36:55Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/dm_261212_16X9_49ERS_IA_1/dm_261212_16X9_49ERS_IA_1.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50763629/brock-purdy-primed-rams-matchup",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50758796",
+      "type": "Story",
+      "headline": "Transfer rumors, news: Erling Haaland wants Barcelona if Man City exit happens",
+      "description": "Erling Haaland would be interested in a move to Barcelona if he was to leave Manchester City. Transfer Talk has the latest.",
+      "published": "2026-12-12T21:09:08Z",
+      "byline": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756321_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50762210",
+      "type": "HeadlineNews",
+      "headline": "Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody",
+      "description": "Draymond Green will miss a second consecutive game when the Warriors open a five-game road trip against the Cavaliers. Golden State says the forward has a right shoulder impingement.",
+      "published": "2026-12-12T20:10:53Z",
+      "byline": "Anthony Slater",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753402_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50745734",
+      "type": "Recap",
+      "headline": "Gabriel Jesus scores brace as Barcelona rout Málaga for 10th straight win",
+      "description": "Fermín López and Gabriel Jesus both scored twice as Barcelona cruised to a 6-0 victory over rock-bottom side Málaga at Estadio La Rosaleda.",
+      "published": "2026-12-12T19:58:55Z",
+      "byline": "PA",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759126_1296x729_16-9.jpg",
+      "link": "http://www.espn.com/soccer/report/_/gameId/401882770",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50745197",
+      "type": "Story",
+      "headline": "How Chiefs defense has overtaken Vikings Seahawks as NFL's best",
+      "description": "Kansas City entered Week 14 with the league's best defense in several categories.",
+      "published": "2026-12-12T11:41:59Z",
+      "byline": "Nate Taylor",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758433_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50745197/chiefs-defense-nfl-best-vikings-seahawks",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
     {
       "id": "50756258",
       "type": "Media",
@@ -22,23 +187,6 @@
       }
     },
     {
-      "id": "50755622",
-      "type": "HeadlineNews",
-      "headline": "Enzo Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
-      "description": "Enzo Fernández said the opportunity to work again with Enzo Maresca was key to his record-breaking move from Chelsea to Manchester City.",
-      "published": "2026-12-11T23:41:35Z",
-      "byline": "PA",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758852_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50755622/enzo-fernandez-enzo-maresca-man-city",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
       "id": "50751970",
       "type": "Media",
       "headline": "Chiefs' young corners face major test against Bengals' star receivers",
@@ -52,23 +200,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50754657",
-      "type": "HeadlineNews",
-      "headline": "U.S. teen Sullivan 'blown away' by Man City star Cherki's endorsement",
-      "description": "U.S. men's national team attacker Cavan Sullivan said getting his goal celebration noticed by Manchester City's Rayan Cherki \"sort of blew my mind.\"",
-      "published": "2026-12-11T21:36:05Z",
-      "byline": "Jeff Carlisle",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758807_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50754657/cavan-sullivan-usa-soccer-man-city-rayan-cherki",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
       }
     },
     {
@@ -104,23 +235,6 @@
       }
     },
     {
-      "id": "50753950",
-      "type": "HeadlineNews",
-      "headline": "Andy Burnham publishes Man City records detailing 54 events during time as mayor",
-      "description": "Details of Andy Burnham's dealings with Manchester City while he served as mayor of Greater Manchester have been published in a long-awaited release.",
-      "published": "2026-12-11T20:38:39Z",
-      "byline": "ESPN News Services",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758760_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50753950/andy-burnham-man-city-54-events",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
       "id": "50676285",
       "type": "Story",
       "headline": "Eagles QB Jalen Hurts FAQ: Recovery, contract, NFLPA review and more",
@@ -137,23 +251,6 @@
       }
     },
     {
-      "id": "50751724",
-      "type": "HeadlineNews",
-      "headline": "Hansi Flick suggests Barcelona leaning towards no January signings",
-      "description": "Hansi Flick says Barcelona are leaning away from making January signings despite calls for them to strengthen in defence.",
-      "published": "2026-12-11T14:54:54Z",
-      "byline": "Sam Marsden",
-      "image": "https://a.espncdn.com/photo/2026/0803/r1697067_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50751724/flick-barcelona-january-signings",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
       "id": "50732975",
       "type": "Story",
       "headline": "As 49ers pursue NFC's No. 1 seed, what could cause them issues down the stretch?",
@@ -167,23 +264,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50751018",
-      "type": "HeadlineNews",
-      "headline": "Eric Cantona backs 'exceptional' Lamine Yamal to be 'best player in history'",
-      "description": "Manchester United legend Eric Cantona \"firmly believes\" Lamine Yamal can become \"the best player in history\".",
-      "published": "2026-12-11T13:02:17Z",
-      "byline": "Adriana Garcia",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752386_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50751018/eric-cantona-lamine-yamal-best-player-history",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
       }
     },
     {
@@ -219,22 +299,6 @@
       }
     },
     {
-      "id": "50747544",
-      "type": "HeadlineNews",
-      "headline": "Warriors' Jimmy Butler, Moses Moody reaching later stages of rehab",
-      "description": "Both of the Warriors' injured wings, Jimmy Butler and Moses Moody, are advancing to the later stages of their rehab process.",
-      "published": "2026-12-11T06:14:07Z",
-      "byline": "Anthony Slater",
-      "image": "https://a.espncdn.com/photo/2026/0904/r1711560_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nba/story/_/id/50747544/warriors-jimmy-butler-moses-moody-later-stages-rehab",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
       "id": "50749230",
       "type": "Media",
       "headline": "Updates on the injuries of Deebo Samuel and Mike Evans",
@@ -248,22 +312,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50749212",
-      "type": "Media",
-      "headline": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
-      "description": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
-      "published": "2026-12-11T05:39:06Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/6b62d523-467f-448e-a112-dca9253edd4e/6b62d523-467f-448e-a112-dca9253edd4e.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50749212/game-highlights",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
       }
     },
     {
@@ -331,38 +379,6 @@
       }
     },
     {
-      "id": "50743161",
-      "type": "Story",
-      "headline": "Wetzel: Why the NFL's patience with Tyreek Hill may finally be up",
-      "description": "For 10 years, Hill's ability meant more to NFL teams than his inability to stay out of trouble. That may have changed.",
-      "published": "2026-12-10T18:50:20Z",
-      "byline": "Dan Wetzel",
-      "image": "https://a.espncdn.com/photo/2026/0220/r1617738_800x533_3-2.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50743161/tyreek-hill-chiefs-dolphins-nfl-suspension",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50736927",
-      "type": "Media",
-      "headline": "Jalen Hurts is back at the Eagles practice facility",
-      "description": "Tim McManus reports on the status of Eagles' QB Jalen Hurts and his recent appearance back at the the teams practice facility.",
-      "published": "2026-12-10T01:35:59Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_ND_IA/dm_261209_ND_IA.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50736927/jalen-hurts-back-eagles-practice-facility",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50735392",
       "type": "HeadlineNews",
       "headline": "Sources: Jalen Hurts visits Eagles' facility again, takes part in some meetings",
@@ -379,52 +395,19 @@
       }
     },
     {
-      "id": "50733737",
-      "type": "Story",
-      "headline": "NFL Week 14 playoff picture: Clinching scenarios, standings",
-      "description": "No teams have clinched a playoff spot this NFL season. Here's how two of them could get into the postseason in Week 14.",
-      "published": "2026-12-09T20:41:51Z",
-      "byline": "ESPN staff",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756574_608x342_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
+      "id": "50716959",
+      "type": "HeadlineNews",
+      "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
+      "description": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
+      "published": "2026-12-08T03:12:26Z",
+      "byline": "Tim McManus",
+      "image": "https://a.espncdn.com/photo/2026/1020/r1733590_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
       "premium": false,
-      "team": "sf",
+      "team": "phi",
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50731453",
-      "type": "HeadlineNews",
-      "headline": "Dani Alves acquittal upheld by Supreme Court after sexual assault conviction",
-      "description": "Spain's Supreme Court has unanimously upheld the acquittal of former Brazil player Dani Alves after a sexual assault conviction.",
-      "published": "2026-12-09T17:44:39Z",
-      "byline": "Adriana Garcia",
-      "image": "https://a.espncdn.com/photo/2024/0325/r1309852_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50731453/dani-alves-acquittal-upheld-barcelona",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50729588",
-      "type": "Preview",
-      "headline": "Curry leads Golden State against Denver after 47-point performance",
-      "description": "Denver Nuggets (12-9, seventh in the Western Conference) vs. Golden State Warriors (12-10, ninth in the Western Conference)",
-      "published": "2026-12-09T07:04:43Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937114.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nba/preview?gameId=401937114",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
       }
     }
   ],
