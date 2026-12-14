@@ -2286,5 +2286,20 @@
       }
     ],
     "foundAt": "2026-12-13T08:31:11.518Z"
+  },
+  "nfl:401873119": {
+    "videos": [
+      {
+        "id": "iV5xpvlL5TA",
+        "title": "Kansas City Chiefs vs Cincinnati Bengals Game Highlights | 2026 NFL Season Week 14",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=iV5xpvlL5TA",
+        "thumbnail": "https://i.ytimg.com/vi/iV5xpvlL5TA/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-13T22:15:45.943Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-14T00:15:45.943Z"
   }
 }
