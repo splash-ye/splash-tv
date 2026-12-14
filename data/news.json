@@ -1,10 +1,219 @@
 {
   "version": 3,
-  "day": "20261213",
-  "generatedAt": "2026-12-13T05:01:24.660Z",
+  "day": "20261214",
+  "generatedAt": "2026-12-14T05:01:20.742Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
+    {
+      "id": "50776812",
+      "type": "HeadlineNews",
+      "headline": "49ers clinch NFC West, earliest they've wrapped up division since 2011",
+      "description": "The 49ers clinched the NFC West with their win Sunday against the Rams, the earliest they've wrapped up the division since 2011.",
+      "published": "2026-12-14T03:19:36Z",
+      "byline": "Nick Wagoner",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759760_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50776812/49ers-beat-rams-clinch-nfc-west-4-games-left",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50775479",
+      "type": "Recap",
+      "headline": "The 49ers clinch the NFC West with a 27-12 victory over the Rams",
+      "description": "— The San Francisco 49ers knocked off their first goals for the season with plenty of time to spare, clinching the NFC West with four weeks remaining. Next up is wrapping up the No. 1 seed and...",
+      "published": "2026-12-14T01:58:41Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873120.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873120",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50776399",
+      "type": "Media",
+      "headline": "Chiefs' chances at the AFC West are dwindling",
+      "description": "Nate Taylor reacts to the Chiefs' close loss to the Bengals on Sunday.",
+      "published": "2026-12-14T01:55:48Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_NFL_InstantAnalysis_Chiefs_IA/dm_261213_NFL_InstantAnalysis_Chiefs_IA.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50776399/chiefs-chances-afc-west-dwindling",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50775959",
+      "type": "HeadlineNews",
+      "headline": "Patrick Mahomes takes blame for end zone INT, recent fourth-quarter woes",
+      "description": "Patrick Mahomes took the blame for a late-game INT at the 2-yard line while acknowledging the Chiefs' recent struggles in the fourth quarter of close games.",
+      "published": "2026-12-14T01:49:34Z",
+      "byline": "Nate Taylor",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759716_600x400_3-2.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50775959/mahomes-takes-blame-endzone-int-recent-4th-quarter-woes",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50773152",
+      "type": "Recap",
+      "headline": "Burrow, Bengals hold off Mahomes, Chiefs 30-20",
+      "description": "— In a matchup where most of the spotlight was on Cincinnati quarterback Joe Burrow and his Kansas City counterpart Patrick Mahomes, it was the Bengals defense who came up with the defining plays when it mattered the most.",
+      "published": "2026-12-14T00:27:33Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873119.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873119",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50774410",
+      "type": "HeadlineNews",
+      "headline": "Eagles players throw support behind 'glue' Nick Sirianni after 27-0 loss",
+      "description": "Eagles players threw their support behind coach Nick Sirianni after being shut out at home 27-0 by the Colts on Sunday.",
+      "published": "2026-12-14T00:26:40Z",
+      "byline": "Tim McManus",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759622_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50774410/eagles-players-throw-support-glue-nick-sirianni",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50775267",
+      "type": "Media",
+      "headline": "49ers take down Rams to clinch NFC West crown",
+      "description": "49ers take down Rams to clinch NFC West crown",
+      "published": "2026-12-14T00:20:06Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/679b2299-fbef-4d14-a431-935245352457/679b2299-fbef-4d14-a431-935245352457.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50775267/49ers-take-rams-clinch-nfc-west-crown",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50773686",
+      "type": "Media",
+      "headline": "Indianapolis Colts vs. Philadelphia Eagles - Game Highlights",
+      "description": "Indianapolis Colts vs. Philadelphia Eagles - Game Highlights ",
+      "published": "2026-12-13T22:14:29Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/fa4f9ce8-15fd-48a1-832a-ba0c9e24c04c/fa4f9ce8-15fd-48a1-832a-ba0c9e24c04c.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50773686/indianapolis-colts-vs-philadelphia-eagles-game-highlights",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50772674",
+      "type": "Recap",
+      "headline": "Anthony Richardson throws 3 TD passes and Colts hand Eagles their first shutout in 9 years, 27-0",
+      "description": "— Anthony Richardson sat on the bench and could not hold back tears as clock approached zero in his first win as a starter since 2024. Richardson stood up and draped a towel over his head...",
+      "published": "2026-12-13T22:10:34Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873114.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873114",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50773006",
+      "type": "Media",
+      "headline": "Bengals pick up huge win over the Chiefs at home",
+      "description": "Bengals pick up huge win over the Chiefs at home",
+      "published": "2026-12-13T21:25:20Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/5b9a4f99-a923-4968-bbf3-5abffc0f3422/5b9a4f99-a923-4968-bbf3-5abffc0f3422.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50773006/bengals-pick-huge-win-chiefs-home",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50769550",
+      "type": "Media",
+      "headline": "Brock Purdy opens up about being present for birth of 2nd child",
+      "description": "Brock Purdy opens up about being present for birth of 2nd child",
+      "published": "2026-12-13T16:29:49Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/ss_20261213_095651248_3788763/ss_20261213_095651248_3788763.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50769550/brock-purdy-opens-being-present-birth-2nd-child",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50769808",
+      "type": "HeadlineNews",
+      "headline": "Man City appeal against financial misconduct verdict to begin Monday - sources",
+      "description": "Manchester City's appeal against a verdict of serious financial misconduct is set to begin on Monday, sources have told ESPN.",
+      "published": "2026-12-13T16:07:05Z",
+      "byline": "Rob Dawson and Mark Ogden",
+      "image": "https://a.espncdn.com/photo/2026/1121/r1748896_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50769808/man-city-appeal-guilty-verdict",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50767951",
+      "type": "Preview",
+      "headline": "Golden State faces Memphis on 3-game win streak",
+      "description": "Golden State Warriors (14-10, seventh in the Western Conference) vs. Memphis Grizzlies (17-9, fifth in the Western Conference)",
+      "published": "2026-12-13T07:03:32Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910110.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nba/preview?gameId=401910110",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
     {
       "id": "50766724",
       "type": "Recap",
@@ -171,102 +380,6 @@
       }
     },
     {
-      "id": "50756258",
-      "type": "Media",
-      "headline": "49ers setting standards high on way to winning division",
-      "description": "Nick Wagoner explains what the 49ers have their sights set on as the NFL approaches the postseason.",
-      "published": "2026-12-12T01:33:45Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_49ers_playoff_IA/dm_261211_49ers_playoff_IA.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50756258/49ers-setting-standards-high-way-winning-division",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50751970",
-      "type": "Media",
-      "headline": "Chiefs' young corners face major test against Bengals' star receivers",
-      "description": "Nate Taylor breaks down how Kansas City's young cornerbacks will match up against the Bengals' receiving core.",
-      "published": "2026-12-11T21:50:55Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_Watchfolder_Chiefs_16/dm_261211_Watchfolder_Chiefs_16.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50751970/chiefs-young-corners-face-major-test-bengals-star-receivers",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50754789",
-      "type": "Media",
-      "headline": "Who's starting in Philly's secondary?",
-      "description": "Tim McManus previews what to expect from a banged-up Eagles secondary.",
-      "published": "2026-12-11T21:34:05Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_Eagles_IA_9x16/dm_261211_Eagles_IA_9x16.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50754789/starting-philly-secondary",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50754040",
-      "type": "HeadlineNews",
-      "headline": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
-      "description": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
-      "published": "2026-12-11T21:00:18Z",
-      "byline": "Michael Rothstein",
-      "image": "https://a.espncdn.com/photo/2026/1004/r1726051_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50676285",
-      "type": "Story",
-      "headline": "Eagles QB Jalen Hurts FAQ: Recovery, contract, NFLPA review and more",
-      "description": "What's next for Jalen Hurts, his blood clot recovery and the Eagles' timeline?",
-      "published": "2026-12-11T19:29:59Z",
-      "byline": "Tim McManus and Xuan Thai",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1757048_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50732975",
-      "type": "Story",
-      "headline": "As 49ers pursue NFC's No. 1 seed, what could cause them issues down the stretch?",
-      "description": "The 49ers have lost just one game, but there are concerns on defense, on special teams and at right tackle that could hurt them over the next month.",
-      "published": "2026-12-11T14:15:48Z",
-      "byline": "Nick Wagoner",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757849_608x342_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50732975/san-francisco-49ers-issues-injuries-third-special-teams",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50749772",
       "type": "Preview",
       "headline": "Cleveland hosts Golden State on home losing streak",
@@ -280,54 +393,6 @@
       "league": {
         "id": "nba",
         "name": "NBA"
-      }
-    },
-    {
-      "id": "50749231",
-      "type": "Recap",
-      "headline": "Lendeborg scores 25, Curry has 23 as Warriors beat Nuggets 142-117 in highest scoring game of season",
-      "description": "— Yaxel Lendeborg had 25 points, nine rebounds and eight assists, Stephen Curry added 23 points and six assists, and the Golden State Warriors beat the Denver Nuggets 142-117 on Thursday night.",
-      "published": "2026-12-11T06:17:32Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937114.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nba/recap?gameId=401937114",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50749230",
-      "type": "Media",
-      "headline": "Updates on the injuries of Deebo Samuel and Mike Evans",
-      "description": "Nick Wagoner provides updates on star wide receivers Deebo Samuel and Mike Evans.",
-      "published": "2026-12-11T05:43:46Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_WAGONER_WR/dm_261211_WAGONER_WR.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50749230/updates-injuries-deebo-samuel-mike-evans",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50746677",
-      "type": "Preview",
-      "headline": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
-      "description": "— Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup might come down to the defenses and the run games.",
-      "published": "2026-12-11T05:25:33Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873119.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/preview?gameId=401873119",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
       }
     },
     {
@@ -347,38 +412,6 @@
       }
     },
     {
-      "id": "50744877",
-      "type": "Preview",
-      "headline": "The 49ers look to clinch the division, while the Rams are fighting to stay in playoff contention",
-      "description": "— Plenty has changed in the NFC West hierarchy since the San Francisco 49ers opened the season in Australia with a lopsided win over the Los Angeles...",
-      "published": "2026-12-10T21:09:33Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873120.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/preview?gameId=401873120",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50744032",
-      "type": "Story",
-      "headline": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack",
-      "description": "Mahomes has been pressured on 35% of his dropbacks this season, yet has been sacked a league-low 14 times.",
-      "published": "2026-12-10T20:34:51Z",
-      "byline": "Nate Taylor",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758324_608x342_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50735392",
       "type": "HeadlineNews",
       "headline": "Sources: Jalen Hurts visits Eagles' facility again, takes part in some meetings",
@@ -387,22 +420,6 @@
       "byline": "Tim McManus",
       "image": "https://a.espncdn.com/photo/2026/0913/r1716029_600x600_1-1.jpg",
       "link": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50716959",
-      "type": "HeadlineNews",
-      "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
-      "description": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
-      "published": "2026-12-08T03:12:26Z",
-      "byline": "Tim McManus",
-      "image": "https://a.espncdn.com/photo/2026/1020/r1733590_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
       "premium": false,
       "team": "phi",
       "league": {
