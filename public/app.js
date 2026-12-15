@@ -39,9 +39,6 @@ const ZH = {
   },
   soccer: { MNC: '曼城', ARS: '阿森纳', LIV: '利物浦', CHE: '切尔西', RMA: '皇马', BAR: '巴萨', ATM: '马竞', MUN: '拜仁', PSG: '巴黎' },
 };
-const NEWS_TYPE = {
-  HeadlineNews: ['头条', 'Headline'], Story: ['深度', 'Story'], Recap: ['战报', 'Recap'], Media: ['视频', 'Video'], Preview: ['前瞻', 'Preview'],
-};
 const NBA_LABELS = {
   MIN: '时间', PTS: '得分', FG: '投篮', '3PT': '三分', FT: '罚球', REB: '篮板', AST: '助攻', TO: '失误',
   STL: '抢断', BLK: '盖帽', OREB: '前板', DREB: '后板', PF: '犯规',
@@ -85,13 +82,6 @@ const hm = (d) => d.toLocaleTimeString(locale(), { hour: '2-digit', minute: '2-d
 const longDate = (d) => d.toLocaleDateString(locale(), { month: EN() ? 'short' : 'long', day: 'numeric', weekday: 'short' });
 const stamp = (iso) => new Date(iso ?? Date.now()).toLocaleString(locale(), { hour12: false });
 const updatedNote = (iso) => `<div class="foot-note">${L('数据更新于 ', 'Updated ')}${esc(stamp(iso))}</div>`;
-function timeAgo(iso) {
-  const s = (Date.now() - new Date(iso)) / 1000;
-  if (s < 3600) return L(`${Math.max(1, Math.round(s / 60))} 分钟前`, `${Math.max(1, Math.round(s / 60))} min ago`);
-  if (s < 86400) return L(`${Math.round(s / 3600)} 小时前`, `${Math.round(s / 3600)} h ago`);
-  if (s < 86400 * 7) return L(`${Math.round(s / 86400)} 天前`, `${Math.round(s / 86400)} d ago`);
-  return new Date(iso).toLocaleDateString(locale());
-}
 const weekOfLabel = (k) => `${Number(k.slice(4, 6))}/${Number(k.slice(6, 8))}`;
 const errorsHtml = (errs) =>
   errs?.length ? `<div class="error">${L('部分数据加载失败：', 'Some data failed to load: ')}${errs.map(esc).join(L('；', '; '))}</div>` : '';
@@ -507,39 +497,6 @@ async function renderResults() {
   draw();
 }
 
-// ---------- news (ESPN) ----------
-async function renderNews() {
-  const el = $('#news-list');
-  try {
-    const { enabled, articles, generatedAt } = await api('news');
-    $('#news').hidden = !enabled;
-    $('#nav-news').hidden = !enabled;
-    if (!enabled) return;
-    const when = generatedAt
-      ? ` · ${new Date(generatedAt).toLocaleString(locale(), { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false })}`
-      : '';
-    $('#news-sub').textContent = `${L('每天更新', 'Updated daily')}${when}`;
-    const item = (a) => `<div class="news-item">
-      <a href="${esc(a.link)}" target="_blank" rel="noopener">${a.image ? `<img src="${esc(a.image)}" alt="" loading="lazy" />` : '<div class="noimg"></div>'}</a>
-      <div>
-        <a href="${esc(a.link)}" target="_blank" rel="noopener"><h4>${esc(a.headline)}</h4></a>
-        ${a.description ? `<p>${esc(a.description)}</p>` : ''}
-        <div class="nmeta">${badge(a.league)}${a.type ? `<span class="badge ${esc(a.type)}">${esc(NEWS_TYPE[a.type] ? L(...NEWS_TYPE[a.type]) : a.type)}</span>` : ''}${esc(timeAgo(a.published))}${a.byline ? ` · ${esc(a.byline)}` : ''}</div>
-      </div></div>`;
-    const PAGE = 8;
-    let shown = PAGE;
-    const draw = () => {
-      el.innerHTML =
-        (articles.length ? articles.slice(0, shown).map(item).join('') : `<div class="empty">${L('暂无新闻', 'No news')}</div>`) +
-        (shown < articles.length ? `<div class="news-more"><button>${L('加载更多', 'Load more')}</button></div>` : '');
-      el.querySelector('.news-more button')?.addEventListener('click', () => { shown += PAGE; draw(); });
-    };
-    draw();
-  } catch (err) {
-    el.innerHTML = `<div class="error">${L('新闻加载失败：', 'Failed to load news: ')}${esc(err.message)}</div>`;
-  }
-}
-
 // ---------- highlights ----------
 async function renderHighlights() {
   const el = $('#hl-wrap');
@@ -609,7 +566,7 @@ function applyStaticText() {
 
 async function renderAll() {
   applyStaticText();
-  await Promise.all([renderSchedule(), renderResults(), renderNews(), renderHighlights()]);
+  await Promise.all([renderSchedule(), renderResults(), renderHighlights()]);
   const built = await api('results').then((d) => d.builtAt).catch(() => null);
   $('#updated').textContent = built ? `${L('数据更新于 ', 'Updated ')}${stamp(built)}` : '';
 }

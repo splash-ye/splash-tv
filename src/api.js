@@ -2,7 +2,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { getTeamSchedule, getScoreboardDays, getNews, getBoxscore, getSoccerGoals, getStandings, getRankings, pickPoll, getAthlete, getSeasonAverages } from './espn.js';
+import { getTeamSchedule, getScoreboardDays, getBoxscore, getSoccerGoals, getStandings, getRankings, pickPoll, getAthlete, getSeasonAverages } from './espn.js';
 import { findHighlights, findRoundup, ROUNDUPS } from './youtube.js';
 import { getQualifiers, getQualifiersAt } from './qualifiers.js';
 import { mapLimit, etDateKey, etLongDate, addDays, dayRange, keyToDate, DAY_MS } from './util.js';
@@ -106,7 +106,6 @@ function dailySnapshot(name, version, cfgKeyOf, build) {
 
 // Bump when a snapshot's shape or window changes so a same-day snapshot gets rebuilt.
 const SCHEDULE_VERSION = 3;
-const NEWS_VERSION = 3;
 
 // Starts at yesterday (ET) so a game still in progress after midnight stays in the snapshot.
 async function buildDailySchedule(day) {
@@ -180,62 +179,6 @@ export async function boxscore(leagueId, compCode, event) {
     return getSoccerGoals(comp.league, event);
   }
   return getBoxscore(lg.sport, lg.league, event);
-}
-
-// ESPN English news for each followed team of a league: the latest `limit` stories of the past
-// week that are really about the team. League-wide pieces (betting lines, draft order, power
-// rankings) are tagged with most of the league, so stories tagged with more than 3 teams are skipped.
-const NEWS_MAX_TEAMS = 3;
-const NEWS_DAYS = 7;
-// Leagues without followed teams (soccer) list their news teams as news.teams: [{ league, team }],
-// with the ESPN team id.
-async function espnNews(lg, errors) {
-  const since = Date.now() - NEWS_DAYS * DAY_MS;
-  const sources = lg.news.teams ?? lg.teams.map((team) => ({ league: lg.league, team }));
-  const about = (t, team) => t.id === team || t.abbr?.toLowerCase() === team.toLowerCase();
-  const lists = await Promise.all(
-    sources.map(({ league, team }) =>
-      getNews(lg.sport, league, team, 50)
-        .then((articles) =>
-          articles
-            .filter((a) => a.type !== 'Eticket') // sponsored widget
-            .filter((a) => a.teams.length <= NEWS_MAX_TEAMS && a.teams.some((t) => about(t, team)))
-            .filter((a) => new Date(a.published).getTime() >= since)
-            .slice(0, lg.news.limit ?? 5)
-            .map(({ teams, ...a }) => ({ ...a, team })),
-        )
-        .catch((err) => (errors.push(`${lg.name} ${team} 新闻: ${err.message}`), [])),
-    ),
-  );
-  return lists.flat();
-}
-
-const newsLeagues = () => config.leagues.filter((lg) => lg.news);
-
-// Taken once a day (first build after midnight ET).
-async function buildDailyNews() {
-  const errors = [];
-  const lists = await Promise.all(
-    newsLeagues().map((lg) => espnNews(lg, errors).then((articles) => articles.map((a) => ({ ...a, league: leagueTag(lg) })))),
-  );
-  const seen = new Set();
-  const articles = lists
-    .flat()
-    .filter((a) => !seen.has(a.id) && seen.add(a.id))
-    .sort((a, b) => new Date(b.published) - new Date(a.published));
-  return { partial: errors.length > 0, articles, errors };
-}
-
-const getDailyNews = dailySnapshot(
-  'news',
-  NEWS_VERSION,
-  () => JSON.stringify(newsLeagues().map((lg) => [lg.id, lg.teams, lg.news])),
-  buildDailyNews,
-);
-
-export async function news() {
-  const snap = await getDailyNews();
-  return { enabled: newsLeagues().length > 0, generatedAt: snap.generatedAt, articles: snap.articles };
 }
 
 // Highlight config for one game: soccer competitions carry their own broadcaster channels.
@@ -401,13 +344,12 @@ export async function players() {
   return { enabled: true, players: list, errors };
 }
 
-// Weekly marquee snapshot (Mondays) and daily schedule + news snapshots.
+// Weekly marquee snapshot (Mondays) and daily schedule snapshot.
 export async function refreshSnapshots() {
   for (const lg of marqueeLeagues()) {
     await getQualifiers(lg).catch((err) => console.warn(`[marquee] ${lg.id} snapshot failed: ${err.message}`));
   }
   await getDailySchedule().catch((err) => console.warn(`[schedule] build failed: ${err.message}`));
-  await getDailyNews().catch((err) => console.warn(`[news] build failed: ${err.message}`));
 }
 
 export { config, ROOT };

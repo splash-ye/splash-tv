@@ -4,7 +4,7 @@
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
-import { ROOT, schedule, results, boxscore, news, highlights, standings, players, refreshSnapshots } from './api.js';
+import { ROOT, schedule, results, boxscore, highlights, standings, players, refreshSnapshots } from './api.js';
 import { flushHighlights } from './youtube.js';
 
 const OUT = path.join(ROOT, 'dist');
@@ -32,12 +32,11 @@ await writeFile(
 );
 
 await refreshSnapshots();
-const [r, n, h, st, pl] = await Promise.all([results(), news(), highlights(), standings(), players()]);
+const [r, h, st, pl] = await Promise.all([results(), highlights(), standings(), players()]);
 const s = await schedule(r); // drops started games once their result is in r
 await writeJson('standings.json', { ...st, builtAt });
 await writeJson('schedule.json', { ...s, builtAt });
 await writeJson('results.json', { ...r, builtAt });
-await writeJson('news.json', { ...n, builtAt });
 await writeJson('highlights.json', { ...h, builtAt });
 await writeJson('players.json', { ...pl, builtAt });
 
@@ -54,5 +53,5 @@ for (const g of r.games) {
 await flushHighlights();
 
 const found = h.games.filter((x) => x.videos.length).length;
-console.log(`[build] ${s.games.length} upcoming, ${r.games.length} results (${boxes} box scores), ${n.articles.length} news, highlights ${found}/${h.games.length}`);
+console.log(`[build] ${s.games.length} upcoming, ${r.games.length} results (${boxes} box scores), highlights ${found}/${h.games.length}`);
 for (const e of [...(s.errors ?? []), ...(r.errors ?? [])]) console.warn(`[build] error: ${e}`);

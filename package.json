@@ -2,7 +2,7 @@
   "name": "splash-tv",
   "version": "0.1.0",
   "private": true,
-  "description": "Private sports news service: followed-team schedule, marquee matchups, news and highlights",
+  "description": "Private sports service: followed-team schedule, marquee matchups and highlights",
   "type": "module",
   "engines": {
     "node": ">=20"

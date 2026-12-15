@@ -67,9 +67,6 @@
         "type": "leagueTop",
         "topN": 8
       },
-      "news": {
-        "limit": 5
-      },
       "highlights": {
         "matcher": "nba",
         "marquee": true,
@@ -103,9 +100,6 @@
         "perDivision": 2,
         "winningRecord": true
       },
-      "news": {
-        "limit": 5
-      },
       "highlights": {
         "matcher": "nfl",
         "marquee": true,
@@ -136,9 +130,6 @@
           "cfp",
           "ap"
         ]
-      },
-      "news": {
-        "limit": 5
       },
       "highlights": {
         "matcher": "cfb",
@@ -223,19 +214,6 @@
         "lookupLeagues": [
           "ger.1",
           "fra.1"
-        ]
-      },
-      "news": {
-        "limit": 3,
-        "teams": [
-          {
-            "league": "esp.1",
-            "team": "83"
-          },
-          {
-            "league": "eng.1",
-            "team": "382"
-          }
         ]
       },
       "highlights": {

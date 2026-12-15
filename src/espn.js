@@ -206,34 +206,6 @@ export function pickPoll(polls, wanted = ['cfp', 'ap']) {
   return wanted.map((w) => polls.find((p) => p.type === w || (w === 'cfp' && /playoff/i.test(p.name)))).find(Boolean) ?? polls[0] ?? null;
 }
 
-// Teams a story is tagged with, as { id, abbr }. College stories tag each team twice (the second
-// time with the school name in the abbreviation field), so keep the first entry per team id.
-function taggedTeams(a) {
-  const byId = new Map();
-  for (const c of a.categories ?? []) {
-    if (c.type === 'team' && c.team && !byId.has(c.teamId)) byId.set(c.teamId, { id: String(c.teamId), abbr: c.team.abbreviation });
-  }
-  return [...byId.values()];
-}
-
-export function getNews(sport, league, team, limit = 25) {
-  return cached(`news:${sport}/${league}/${team}/${limit}`, 10 * MIN, async () => {
-    const j = await fetchJson(`${SITE}/${sport}/${league}/news?team=${encodeURIComponent(team)}&limit=${limit}`);
-    return (j.articles ?? []).map((a) => ({
-      id: String(a.id),
-      type: a.type, // HeadlineNews | Story | Recap | Media | Preview ...
-      headline: a.headline,
-      description: a.description ?? '',
-      published: a.published,
-      byline: a.byline ?? null,
-      image: a.images?.[0]?.url ?? null,
-      link: a.links?.web?.href ?? a.links?.mobile?.href ?? null,
-      premium: !!a.premium,
-      teams: taggedTeams(a),
-    }));
-  });
-}
-
 // Player box score for one game.
 // → { teams: [{ team, groups: [{ key, title, labels, descriptions, players: [{ name, pos, starter, dnp, reason, stats }], totals }] }] }
 export function getBoxscore(sport, league, eventId) {
