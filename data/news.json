@@ -1,10 +1,256 @@
 {
   "version": 3,
-  "day": "20261214",
-  "generatedAt": "2026-12-14T05:01:20.742Z",
+  "day": "20261215",
+  "generatedAt": "2026-12-15T05:01:19.500Z",
   "cfgKey": "[[\"nba\",[\"gs\"],{\"limit\":5}],[\"nfl\",[\"sf\",\"kc\",\"phi\"],{\"limit\":5}],[\"cfb\",[\"psu\"],{\"limit\":5}],[\"soccer\",[],{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]}]]",
   "partial": false,
   "articles": [
+    {
+      "id": "50786167",
+      "type": "Recap",
+      "headline": "Coward scores career-high 44 as Grizzlies overcome Curry's 40 and beat Warriors 135-129",
+      "description": "— Cedric Coward scored a career-high 44 points and the Memphis Grizzlies overcame a 40-point effort from Stephen Curry to beat the Golden State Warriors 135-129 on Monday night.",
+      "published": "2026-12-15T04:19:39Z",
+      "byline": null,
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910110.png?templateId=espn.applewatch.awayhome.1",
+      "link": "http://www.espn.com/nba/recap?gameId=401910110",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50785854",
+      "type": "Media",
+      "headline": "Golden State Warriors vs. Memphis Grizzlies: Game Highlights",
+      "description": "Golden State Warriors vs. Memphis Grizzlies: Game Highlights",
+      "published": "2026-12-15T03:51:59Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/c2afc5b8-46a8-4f15-9255-9c53335ae15a/c2afc5b8-46a8-4f15-9255-9c53335ae15a.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50785854/game-highlights",
+      "premium": false,
+      "team": "gs",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      }
+    },
+    {
+      "id": "50782656",
+      "type": "Story",
+      "headline": "Kansas City Chiefs lament penalty disparity in loss to Cincinnati Bengals",
+      "description": "Patrick Mahomes said the Chiefs must show they can be more disciplined, especially if they are in another tight road game.",
+      "published": "2026-12-15T00:40:12Z",
+      "byline": "Nate Taylor",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1760057_608x342_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50782656/chiefs-penalties-bengals-loss-andy-reid",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50783029",
+      "type": "HeadlineNews",
+      "headline": "Source: Eagles' chief medical officer takes leave amid Hurts investigation",
+      "description": "The Eagles' chief medical officer and head team physician, Dr. Arsh Dhanota, has taken a personal leave from the team, a source confirmed to ESPN.",
+      "published": "2026-12-14T22:47:20Z",
+      "byline": "Tim McManus",
+      "image": "https://a.espncdn.com/photo/2026/1020/r1733690_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50782610",
+      "type": "HeadlineNews",
+      "headline": "Chelsea should have had free kick against Man City - former referee Dermot Gallagher",
+      "description": "Former Premier League referee Dermot Gallagher said Chelsea should have been awarded a free kick during the finale of Saturday's 3-3 draw with Manchester City.",
+      "published": "2026-12-14T20:29:01Z",
+      "byline": "PA",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1760026_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50782610/chelsea-man-city-free-kick-premier-league",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50782230",
+      "type": "HeadlineNews",
+      "headline": "Source: Eagles' Jalyx Hunt has broken hand, putting status in question",
+      "description": "Eagles edge rusher Jalyx Hunt broke his right hand Sunday against the Indianapolis Colts, a source told NFL Network's Ian Rapoport and Mike Garafolo.",
+      "published": "2026-12-14T19:26:41Z",
+      "byline": "Tim McManus",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1760002_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/nfl/story/_/id/50782230/source-eagles-pass-rusher-jalyx-hunt-broken-hand",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50780946",
+      "type": "Media",
+      "headline": "Flick warns Barcelona will expect 'difficult game' against Zaragoza",
+      "description": "Hansi Flick stresses Barcelona cannot underestimate Real Zaragoza ahead of their Copa del Rey fixture.",
+      "published": "2026-12-14T16:11:57Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_Flick_warns_Barcelona_will_expect_difficult_game_against_Zaragoza/dm_261214_Flick_warns_Barcelona_will_expect_difficult_game_against_Zaragoza.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50780946/flick-warns-barcelona-expect-difficult-game-zaragoza",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50780874",
+      "type": "Media",
+      "headline": "Stephen A.: The AFC doesn't fear the Chiefs as it has in years past",
+      "description": "Stephen A.: The AFC doesn't fear the Chiefs as it has in years past",
+      "published": "2026-12-14T16:05:23Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/ss_20261214_105213903_3790611/ss_20261214_105213903_3790611.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50780874/afc-fear-chiefs-in-years-past",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50780666",
+      "type": "Media",
+      "headline": "Maresca 'not wasting energy' on Man City appeal ahead of Bradford clash",
+      "description": "Enzo Maresca says he is focused on Manchester City's upcoming fixtures rather than the club's appeal",
+      "published": "2026-12-14T15:29:58Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_Maresca_not_wasting_energy_on_Man_City_appeal_ahead_of_Bradford_clash/dm_261214_Maresca_not_wasting_energy_on_Man_City_appeal_ahead_of_Bradford_clash.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50780666/maresca-not-wasting-energy-man-city-appeal-ahead-bradford-clash",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50780440",
+      "type": "Media",
+      "headline": "Is Sirianni on the hot seat after Eagles loss to Colts?",
+      "description": "Is Sirianni on the hot seat after Eagles loss to Colts?",
+      "published": "2026-12-14T15:11:28Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/ss_20261214_100148190_3790587/ss_20261214_100148190_3790587.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50780440/is-sirianni-hot-seat-eagles-loss-colts",
+      "premium": false,
+      "team": "phi",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50776692",
+      "type": "Story",
+      "headline": "Manchester United's relegation isn't certain ... yet. Plus: Lazio win Rome derby",
+      "description": "It looks really bad for Man United right now, but -- hear me out -- they're not finished yet. Plus: What we learned from Lazio winning the Rome derby, and Chelsea's 3-3 draw with Man City.",
+      "published": "2026-12-14T14:20:58Z",
+      "byline": "Gab Marcotti",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759784_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50776692/man-united-relegation-premier-league-chelsea-man-city",
+      "premium": false,
+      "team": "382",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50779921",
+      "type": "Media",
+      "headline": "Domonique Foxworth upset with officiating in Bengals-Chiefs",
+      "description": "Domonique Foxworth upset with officiating in Bengals-Chiefs",
+      "published": "2026-12-14T14:12:24Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/ss_20261214_090642983_3790558/ss_20261214_090642983_3790558.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50779921/domonique-foxworth-upset-officiating-bengals-chiefs",
+      "premium": false,
+      "team": "kc",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
+    {
+      "id": "50778783",
+      "type": "HeadlineNews",
+      "headline": "Barcelona rejected €250m Lamine Yamal bid, tried to sign Erling Haaland - Laporta",
+      "description": "Barcelona president Joan Laporta has said he rejected a €250 million bid from Paris Saint-Germain for Lamine Yamal and revealed how Barcelona lost out to Manchester City in the race to sign Erling Haaland.",
+      "published": "2026-12-14T11:08:06Z",
+      "byline": "Adriana Garcia",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759845_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50778783/joan-laporta-lamine-yamal-erling-haaland-barcelona",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50778773",
+      "type": "HeadlineNews",
+      "headline": "England starlet Ajay Tavares sets up goal on Barcelona Atlètic debut in 2-2 draw with Reus",
+      "description": "England youth international Ajay Tavares set up a goal on his debut for Barcelona Atlètic in a 2-2 draw with Reus on Sunday.",
+      "published": "2026-12-14T11:04:22Z",
+      "byline": "Sam Marsden",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759841_1296x729_16-9.jpg",
+      "link": "https://www.espn.com/soccer/story/_/id/50778773/ajay-tavares-barcelona-atletic-debut",
+      "premium": false,
+      "team": "83",
+      "league": {
+        "id": "soccer",
+        "name": "足球",
+        "nameEn": "Soccer"
+      }
+    },
+    {
+      "id": "50777745",
+      "type": "Media",
+      "headline": "49ers clinch playoff berth and division title",
+      "description": "Nick Wagoner explains why the 49ers have loftier goals than just the NFC West title.",
+      "published": "2026-12-14T06:10:36Z",
+      "byline": null,
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_SC4U_16x9_49ers_IA_12-13/dm_261214_SC4U_16x9_49ers_IA_12-13.jpg",
+      "link": "https://www.espn.com/video/clip/_/id/50777745/49ers-clinch-playoff-berth-division-title",
+      "premium": false,
+      "team": "sf",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      }
+    },
     {
       "id": "50776812",
       "type": "HeadlineNews",
@@ -70,22 +316,6 @@
       }
     },
     {
-      "id": "50773152",
-      "type": "Recap",
-      "headline": "Burrow, Bengals hold off Mahomes, Chiefs 30-20",
-      "description": "— In a matchup where most of the spotlight was on Cincinnati quarterback Joe Burrow and his Kansas City counterpart Patrick Mahomes, it was the Bengals defense who came up with the defining plays when it mattered the most.",
-      "published": "2026-12-14T00:27:33Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873119.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/recap?gameId=401873119",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50774410",
       "type": "HeadlineNews",
       "headline": "Eagles players throw support behind 'glue' Nick Sirianni after 27-0 loss",
@@ -134,38 +364,6 @@
       }
     },
     {
-      "id": "50772674",
-      "type": "Recap",
-      "headline": "Anthony Richardson throws 3 TD passes and Colts hand Eagles their first shutout in 9 years, 27-0",
-      "description": "— Anthony Richardson sat on the bench and could not hold back tears as clock approached zero in his first win as a starter since 2024. Richardson stood up and draped a towel over his head...",
-      "published": "2026-12-13T22:10:34Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873114.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/recap?gameId=401873114",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50773006",
-      "type": "Media",
-      "headline": "Bengals pick up huge win over the Chiefs at home",
-      "description": "Bengals pick up huge win over the Chiefs at home",
-      "published": "2026-12-13T21:25:20Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/5b9a4f99-a923-4968-bbf3-5abffc0f3422/5b9a4f99-a923-4968-bbf3-5abffc0f3422.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50773006/bengals-pick-huge-win-chiefs-home",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
       "id": "50769550",
       "type": "Media",
       "headline": "Brock Purdy opens up about being present for birth of 2nd child",
@@ -179,23 +377,6 @@
       "league": {
         "id": "nfl",
         "name": "NFL"
-      }
-    },
-    {
-      "id": "50769808",
-      "type": "HeadlineNews",
-      "headline": "Man City appeal against financial misconduct verdict to begin Monday - sources",
-      "description": "Manchester City's appeal against a verdict of serious financial misconduct is set to begin on Monday, sources have told ESPN.",
-      "published": "2026-12-13T16:07:05Z",
-      "byline": "Rob Dawson and Mark Ogden",
-      "image": "https://a.espncdn.com/photo/2026/1121/r1748896_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50769808/man-city-appeal-guilty-verdict",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
       }
     },
     {
@@ -244,187 +425,6 @@
       "league": {
         "id": "nba",
         "name": "NBA"
-      }
-    },
-    {
-      "id": "50764264",
-      "type": "Media",
-      "headline": "Man City snatch late point in contentious draw with Chelsea",
-      "description": "Headlined by VAR controversy and a bizarre Levi Colwill own goal, Manchester City salvage a point in a chaotic 3-3 draw with Chelsea.",
-      "published": "2026-12-12T22:42:08Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/dm_261212_EPL_Highlight_Man_City_snatch_late_point_in_contentious_draw_with_Chelsea_20261213_AUS_ONLY/dm_261212_EPL_Highlight_Man_City_snatch_late_point_in_contentious_draw_with_Chelsea_20261213_AUS_ONLY.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50764264/man-city-snatch-late-point-contentious-draw-chelsea",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50763495",
-      "type": "HeadlineNews",
-      "headline": "Barcelona's Hansi Flick: It was love at first sight with Raphinha",
-      "description": "Barcelona coach Hansi Flick said it was love at first sight with Raphinha after the Brazilian netted his 27th goal of the season in Saturday's 6-0 win against Málaga in LaLiga.",
-      "published": "2026-12-12T21:41:46Z",
-      "byline": "Sam Marsden",
-      "image": "https://a.espncdn.com/photo/2026/1212/r1759167_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50763495/hansi-flick-raphinha-barcelona",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50763442",
-      "type": "HeadlineNews",
-      "headline": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
-      "description": "Elliot Anderson has said he will not \"sit here and cry\" about VAR decisions, while Xabi Alonso also played down any controversy after Manchester City's 3-3 draw with Chelsea.",
-      "published": "2026-12-12T21:37:51Z",
-      "byline": "James Olley",
-      "image": "https://a.espncdn.com/photo/2026/1212/r1759168_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson",
-      "premium": false,
-      "team": "382",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50763629",
-      "type": "Media",
-      "headline": "Brock Purdy primed for Rams matchup",
-      "description": "Nicholas Wagoner on Brock Purdy's mindset headed into Sunday's game against the Rams.",
-      "published": "2026-12-12T21:36:55Z",
-      "byline": null,
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/dm_261212_16X9_49ERS_IA_1/dm_261212_16X9_49ERS_IA_1.jpg",
-      "link": "https://www.espn.com/video/clip/_/id/50763629/brock-purdy-primed-rams-matchup",
-      "premium": false,
-      "team": "sf",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50758796",
-      "type": "Story",
-      "headline": "Transfer rumors, news: Erling Haaland wants Barcelona if Man City exit happens",
-      "description": "Erling Haaland would be interested in a move to Barcelona if he was to leave Manchester City. Transfer Talk has the latest.",
-      "published": "2026-12-12T21:09:08Z",
-      "byline": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756321_1296x729_16-9.jpg",
-      "link": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50762210",
-      "type": "HeadlineNews",
-      "headline": "Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody",
-      "description": "Draymond Green will miss a second consecutive game when the Warriors open a five-game road trip against the Cavaliers. Golden State says the forward has a right shoulder impingement.",
-      "published": "2026-12-12T20:10:53Z",
-      "byline": "Anthony Slater",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753402_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50745734",
-      "type": "Recap",
-      "headline": "Gabriel Jesus scores brace as Barcelona rout Málaga for 10th straight win",
-      "description": "Fermín López and Gabriel Jesus both scored twice as Barcelona cruised to a 6-0 victory over rock-bottom side Málaga at Estadio La Rosaleda.",
-      "published": "2026-12-12T19:58:55Z",
-      "byline": "PA",
-      "image": "https://a.espncdn.com/photo/2026/1212/r1759126_1296x729_16-9.jpg",
-      "link": "http://www.espn.com/soccer/report/_/gameId/401882770",
-      "premium": false,
-      "team": "83",
-      "league": {
-        "id": "soccer",
-        "name": "足球",
-        "nameEn": "Soccer"
-      }
-    },
-    {
-      "id": "50745197",
-      "type": "Story",
-      "headline": "How Chiefs defense has overtaken Vikings Seahawks as NFL's best",
-      "description": "Kansas City entered Week 14 with the league's best defense in several categories.",
-      "published": "2026-12-12T11:41:59Z",
-      "byline": "Nate Taylor",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758433_600x400_3-2.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50745197/chiefs-defense-nfl-best-vikings-seahawks",
-      "premium": false,
-      "team": "kc",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50749772",
-      "type": "Preview",
-      "headline": "Cleveland hosts Golden State on home losing streak",
-      "description": "Golden State Warriors (13-10, eighth in the Western Conference) vs. Cleveland Cavaliers (10-14, ninth in the Eastern Conference)",
-      "published": "2026-12-11T07:04:37Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910093.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nba/preview?gameId=401910093",
-      "premium": false,
-      "team": "gs",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      }
-    },
-    {
-      "id": "50745414",
-      "type": "Preview",
-      "headline": "Former Eagles coordinator Shane Steichen returns to Philly with Colts ready to take down Sirianni",
-      "description": "— Indianapolis and Philadelphia's seasons are lost.",
-      "published": "2026-12-10T22:12:33Z",
-      "byline": null,
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873114.png?templateId=espn.applewatch.awayhome.1",
-      "link": "http://www.espn.com/nfl/preview?gameId=401873114",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      }
-    },
-    {
-      "id": "50735392",
-      "type": "HeadlineNews",
-      "headline": "Sources: Jalen Hurts visits Eagles' facility again, takes part in some meetings",
-      "description": "Jalen Hurts appeared at the Eagles' practice facility Wednesday, sources said, as he continues to recover after an October diagnosis of blood clots in his lungs.",
-      "published": "2026-12-10T01:20:20Z",
-      "byline": "Tim McManus",
-      "image": "https://a.espncdn.com/photo/2026/0913/r1716029_600x600_1-1.jpg",
-      "link": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
-      "premium": false,
-      "team": "phi",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
       }
     }
   ],

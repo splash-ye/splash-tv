@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "day": "20261214",
-  "generatedAt": "2026-12-14T05:01:18.691Z",
+  "day": "20261215",
+  "generatedAt": "2026-12-15T05:01:18.839Z",
   "cfgKey": "[{\"id\":\"nba\",\"name\":\"NBA\",\"sport\":\"basketball\",\"league\":\"nba\",\"teams\":[\"gs\"],\"marquee\":{\"type\":\"leagueTop\",\"topN\":8},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"nba\",\"marquee\":true,\"channels\":[\"UCWJ2lWNubArHWmf3FIHbfcQ\"],\"roundups\":[\"nightly\",\"topPlays\"]},\"standings\":{\"groupOrder\":[\"Western Conference\",\"Eastern Conference\"]}},{\"id\":\"nfl\",\"name\":\"NFL\",\"sport\":\"football\",\"league\":\"nfl\",\"teams\":[\"sf\",\"kc\",\"phi\"],\"marquee\":{\"type\":\"divisionTop\",\"perDivision\":2,\"winningRecord\":true},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"nfl\",\"marquee\":true,\"channels\":[\"UCDVYQ4Zhbm3S2dlz7P1GBDg\"],\"roundups\":[\"top15\"]},\"standings\":{\"level\":3}},{\"id\":\"cfb\",\"name\":\"NCAAF\",\"sport\":\"football\",\"league\":\"college-football\",\"teams\":[\"psu\"],\"scoreboardParams\":\"groups=80&limit=300\",\"marquee\":{\"type\":\"poll\",\"topN\":15,\"polls\":[\"cfp\",\"ap\"]},\"news\":{\"limit\":5},\"highlights\":{\"matcher\":\"cfb\",\"marquee\":true,\"channels\":[\"UCXnslB_TwYqScBRf4bPf3vA\",\"UCpwix-O6ceqMgdxhqIynzFA\"]},\"standings\":{\"polls\":[\"cfp\",\"ap\"]}},{\"id\":\"soccer\",\"name\":\"足球\",\"nameEn\":\"Soccer\",\"sport\":\"soccer\",\"teams\":[],\"competitions\":[{\"league\":\"eng.1\",\"name\":\"英超\",\"nameEn\":\"Premier League\",\"channels\":[\"UCqZQlzSHbVJrwrn5XvzrzcA\"]},{\"league\":\"esp.1\",\"name\":\"西甲\",\"nameEn\":\"LaLiga\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\",\"UCTv-XvfzLX3i4IGWAm4sbmA\"]},{\"league\":\"uefa.champions\",\"name\":\"欧冠\",\"nameEn\":\"Champions League\",\"channels\":[\"UCET00YnetHT7tOpu12v8jxg\"]},{\"league\":\"eng.fa\",\"name\":\"足总杯\",\"nameEn\":\"FA Cup\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]},{\"league\":\"esp.copa_del_rey\",\"name\":\"国王杯\",\"nameEn\":\"Copa del Rey\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]}],\"marquee\":{\"type\":\"fixedList\",\"criteria\":\"豪门对决\",\"criteriaEn\":\"Big clubs\",\"clubs\":[\"382\",\"359\",\"364\",\"363\",\"86\",\"83\",\"1068\",\"132\",\"160\"],\"clubNames\":\"曼城 阿森纳 利物浦 切尔西 皇马 巴萨 马竞 拜仁 巴黎圣日耳曼\",\"lookupLeagues\":[\"ger.1\",\"fra.1\"]},\"news\":{\"limit\":3,\"teams\":[{\"league\":\"esp.1\",\"team\":\"83\"},{\"league\":\"eng.1\",\"team\":\"382\"}]},\"highlights\":{\"matcher\":\"soccer\",\"marquee\":true,\"aliases\":{\"83\":[\"Barcelona\",\"Barca\",\"FC Barcelona\"],\"86\":[\"Real Madrid\"],\"132\":[\"Bayern Munich\",\"Bayern Munchen\",\"FC Bayern\",\"Bayern\"],\"160\":[\"Paris Saint-Germain\",\"Paris Saint Germain\",\"PSG\",\"Paris\"],\"359\":[\"Arsenal\"],\"363\":[\"Chelsea\"],\"364\":[\"Liverpool\"],\"382\":[\"Man City\",\"Manchester City\"],\"1068\":[\"Atletico Madrid\",\"Atletico de Madrid\",\"Atletico\",\"Atleti\"]}}}]",
   "partial": false,
   "daysAhead": 7,
@@ -12,7 +12,7 @@
       "name": "Golden State Warriors",
       "short": "Warriors",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-      "record": "14-10",
+      "record": "14-11",
       "standing": "2nd in Pacific Division",
       "league": {
         "id": "nba",
@@ -566,243 +566,6 @@
   ],
   "games": [
     {
-      "id": "401873119",
-      "date": "2026-12-13T18:00Z",
-      "timeValid": true,
-      "name": "Kansas City Chiefs at Cincinnati Bengals",
-      "shortName": "KC @ CIN",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 14,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "4",
-        "abbr": "CIN",
-        "name": "Cincinnati Bengals",
-        "short": "Bengals",
-        "location": "Cincinnati",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-        "score": "30",
-        "winner": true,
-        "record": "9-4",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "12",
-        "abbr": "KC",
-        "name": "Kansas City Chiefs",
-        "short": "Chiefs",
-        "location": "Kansas City",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-        "score": "20",
-        "winner": false,
-        "record": "9-4",
-        "rank": null
-      },
-      "venue": "Paycor Stadium",
-      "broadcasts": [
-        "Fox"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      },
-      "focusIds": [
-        "12"
-      ],
-      "tags": [
-        "follow",
-        "marquee"
-      ],
-      "ranks": {
-        "home": "AFC北区第1",
-        "away": "AFC西区第2"
-      }
-    },
-    {
-      "id": "401873114",
-      "date": "2026-12-13T18:00Z",
-      "timeValid": true,
-      "name": "Indianapolis Colts at Philadelphia Eagles",
-      "shortName": "IND @ PHI",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 14,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "21",
-        "abbr": "PHI",
-        "name": "Philadelphia Eagles",
-        "short": "Eagles",
-        "location": "Philadelphia",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-        "score": "0",
-        "winner": false,
-        "record": "4-9",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "11",
-        "abbr": "IND",
-        "name": "Indianapolis Colts",
-        "short": "Colts",
-        "location": "Indianapolis",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-        "score": "27",
-        "winner": true,
-        "record": "4-9",
-        "rank": null
-      },
-      "venue": "Lincoln Financial Field",
-      "broadcasts": [
-        "Fox"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      },
-      "focusIds": [
-        "21"
-      ],
-      "tags": [
-        "follow"
-      ],
-      "ranks": null
-    },
-    {
-      "id": "401873120",
-      "date": "2026-12-13T21:25Z",
-      "timeValid": true,
-      "name": "Los Angeles Rams at San Francisco 49ers",
-      "shortName": "LAR @ SF",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 14,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "25",
-        "abbr": "SF",
-        "name": "San Francisco 49ers",
-        "short": "49ers",
-        "location": "San Francisco",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-        "score": "27",
-        "winner": true,
-        "record": "12-1",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "14",
-        "abbr": "LAR",
-        "name": "Los Angeles Rams",
-        "short": "Rams",
-        "location": "Los Angeles",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-        "score": "12",
-        "winner": false,
-        "record": "7-6",
-        "rank": null
-      },
-      "venue": "Levi's Stadium",
-      "broadcasts": [
-        "Fox"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      },
-      "focusIds": [
-        "25"
-      ],
-      "tags": [
-        "follow"
-      ],
-      "ranks": null
-    },
-    {
-      "id": "401873121",
-      "date": "2026-12-13T21:25Z",
-      "timeValid": true,
-      "name": "New York Giants at Seattle Seahawks",
-      "shortName": "NYG @ SEA",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 14,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "26",
-        "abbr": "SEA",
-        "name": "Seattle Seahawks",
-        "short": "Seahawks",
-        "location": "Seattle",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-        "score": "38",
-        "winner": true,
-        "record": "8-5",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "19",
-        "abbr": "NYG",
-        "name": "New York Giants",
-        "short": "Giants",
-        "location": "New York",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
-        "score": "10",
-        "winner": false,
-        "record": "7-5-1",
-        "rank": null
-      },
-      "venue": "Lumen Field",
-      "broadcasts": [
-        "Fox"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      },
-      "focusIds": [],
-      "tags": [
-        "marquee"
-      ],
-      "ranks": {
-        "home": "NFC西区第2",
-        "away": "NFC东区第1"
-      }
-    },
-    {
       "id": "401910110",
       "date": "2026-12-15T01:00Z",
       "timeValid": true,
@@ -813,9 +576,9 @@
       "week": null,
       "note": null,
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/14 - 8:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -825,9 +588,9 @@
         "short": "Grizzlies",
         "location": "Memphis",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-        "score": null,
-        "winner": null,
-        "record": null,
+        "score": "135",
+        "winner": true,
+        "record": "18-9",
         "rank": null
       },
       "away": {
@@ -838,9 +601,9 @@
         "short": "Warriors",
         "location": "Golden State",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-        "score": null,
-        "winner": null,
-        "record": null,
+        "score": "129",
+        "winner": false,
+        "record": "14-11",
         "rank": null
       },
       "venue": "FedExForum",
@@ -871,9 +634,9 @@
       "week": 14,
       "note": null,
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/14 - 8:15 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -883,9 +646,9 @@
         "short": "Jaguars",
         "location": "Jacksonville",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-        "score": "0",
-        "winner": null,
-        "record": "8-4",
+        "score": "27",
+        "winner": true,
+        "record": "9-4",
         "rank": null
       },
       "away": {
@@ -896,9 +659,9 @@
         "short": "Steelers",
         "location": "Pittsburgh",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-        "score": "0",
-        "winner": null,
-        "record": "8-4",
+        "score": "9",
+        "winner": false,
+        "record": "8-5",
         "rank": null
       },
       "venue": "EverBank Stadium",
@@ -1002,7 +765,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "score": "0",
         "winner": null,
-        "record": "17-9",
+        "record": "18-9",
         "rank": null
       },
       "away": {
@@ -1015,7 +778,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
         "score": "0",
         "winner": null,
-        "record": "16-8",
+        "record": "17-8",
         "rank": null
       },
       "venue": "FedExForum",
@@ -1059,7 +822,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
         "score": "0",
         "winner": null,
-        "record": "19-7",
+        "record": "20-7",
         "rank": null
       },
       "away": {
@@ -1237,7 +1000,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "score": "0",
         "winner": null,
-        "record": "17-9",
+        "record": "18-9",
         "rank": null
       },
       "away": {
@@ -1250,7 +1013,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
         "score": "0",
         "winner": null,
-        "record": "19-6",
+        "record": "19-7",
         "rank": null
       },
       "venue": "FedExForum",
@@ -1296,7 +1059,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
         "score": "0",
         "winner": null,
-        "record": "19-7",
+        "record": "20-7",
         "rank": null
       },
       "away": {
@@ -1743,6 +1506,69 @@
         "follow"
       ],
       "ranks": null
+    },
+    {
+      "id": "401873139",
+      "date": "2026-12-22T01:15Z",
+      "timeValid": true,
+      "name": "New England Patriots at Kansas City Chiefs",
+      "shortName": "NE @ KC",
+      "seasonYear": 2026,
+      "seasonTypeId": 2,
+      "week": 15,
+      "note": null,
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/21 - 8:15 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "12",
+        "abbr": "KC",
+        "name": "Kansas City Chiefs",
+        "short": "Chiefs",
+        "location": "Kansas City",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "17",
+        "abbr": "NE",
+        "name": "New England Patriots",
+        "short": "Patriots",
+        "location": "New England",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "venue": "Arrowhead Stadium",
+      "broadcasts": [
+        "ESPN",
+        "ABC"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      },
+      "focusIds": [
+        "12"
+      ],
+      "tags": [
+        "follow",
+        "marquee"
+      ],
+      "ranks": {
+        "home": "AFC西区第2",
+        "away": "AFC东区第2"
+      }
     }
   ],
   "errors": []
