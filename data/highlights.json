@@ -2474,5 +2474,20 @@
       }
     ],
     "foundAt": "2026-12-17T07:01:23.917Z"
+  },
+  "nba:401910129": {
+    "videos": [
+      {
+        "id": "1spaRRJSMa0",
+        "title": "LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 16, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=1spaRRJSMa0",
+        "thumbnail": "https://i.ytimg.com/vi/1spaRRJSMa0/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-17T05:33:24+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-17T07:15:50.200Z"
   }
 }
