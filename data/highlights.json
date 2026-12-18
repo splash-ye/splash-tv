@@ -2517,5 +2517,20 @@
       }
     ],
     "foundAt": "2026-12-18T07:15:52.885Z"
+  },
+  "nfl:401873124": {
+    "videos": [
+      {
+        "id": "I7XjR4jjWFE",
+        "title": "San Francisco 49ers vs Los Angeles Chargers Highlights | 2026 NFL Season Week 15",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=I7XjR4jjWFE",
+        "thumbnail": "https://i.ytimg.com/vi/I7XjR4jjWFE/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-18T04:38:44+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-18T08:31:01.412Z"
   }
 }
