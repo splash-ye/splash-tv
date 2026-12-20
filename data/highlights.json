@@ -2605,5 +2605,20 @@
       }
     ],
     "foundAt": "2026-12-19T07:15:54.491Z"
+  },
+  "nfl:401873125": {
+    "videos": [
+      {
+        "id": "NE_wLPHhCcE",
+        "title": "Seattle Seahawks vs Philadelphia Eagles Game Highlights | 2026 NFL Season Week 15",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=NE_wLPHhCcE",
+        "thumbnail": "https://i.ytimg.com/vi/NE_wLPHhCcE/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-20T01:15:57.005Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-20T05:15:57.005Z"
   }
 }
