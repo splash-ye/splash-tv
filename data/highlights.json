@@ -2649,5 +2649,19 @@
       }
     ],
     "foundAt": "2026-12-20T06:45:54.226Z"
+  },
+  "roundup:nba:nightly:20261219": {
+    "videos": [
+      {
+        "id": "Ro1PQNrx_AY",
+        "title": "NBA's Nightly Recap | December 19, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=Ro1PQNrx_AY",
+        "thumbnail": "https://i.ytimg.com/vi/Ro1PQNrx_AY/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-20T06:53:27.758Z"
+      }
+    ],
+    "foundAt": "2026-12-20T07:01:27.758Z"
   }
 }
