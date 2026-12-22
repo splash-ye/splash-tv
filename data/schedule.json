@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "day": "20261221",
-  "generatedAt": "2026-12-21T05:01:23.640Z",
+  "day": "20261222",
+  "generatedAt": "2026-12-22T05:01:30.461Z",
   "cfgKey": "[{\"id\":\"nba\",\"name\":\"NBA\",\"sport\":\"basketball\",\"league\":\"nba\",\"teams\":[\"gs\"],\"marquee\":{\"type\":\"leagueTop\",\"topN\":8},\"highlights\":{\"matcher\":\"nba\",\"marquee\":true,\"channels\":[\"UCWJ2lWNubArHWmf3FIHbfcQ\"],\"roundups\":[\"nightly\",\"topPlays\"]},\"standings\":{\"groupOrder\":[\"Western Conference\",\"Eastern Conference\"]}},{\"id\":\"nfl\",\"name\":\"NFL\",\"sport\":\"football\",\"league\":\"nfl\",\"teams\":[\"sf\",\"kc\",\"phi\"],\"marquee\":{\"type\":\"divisionTop\",\"perDivision\":2,\"winningRecord\":true},\"highlights\":{\"matcher\":\"nfl\",\"marquee\":true,\"channels\":[\"UCDVYQ4Zhbm3S2dlz7P1GBDg\"],\"roundups\":[\"top15\"]},\"standings\":{\"level\":3}},{\"id\":\"cfb\",\"name\":\"NCAAF\",\"sport\":\"football\",\"league\":\"college-football\",\"teams\":[\"psu\"],\"scoreboardParams\":\"groups=80&limit=300\",\"marquee\":{\"type\":\"poll\",\"topN\":15,\"polls\":[\"cfp\",\"ap\"]},\"highlights\":{\"matcher\":\"cfb\",\"marquee\":true,\"channels\":[\"UCXnslB_TwYqScBRf4bPf3vA\",\"UCpwix-O6ceqMgdxhqIynzFA\"]},\"standings\":{\"polls\":[\"cfp\",\"ap\"]}},{\"id\":\"soccer\",\"name\":\"足球\",\"nameEn\":\"Soccer\",\"sport\":\"soccer\",\"teams\":[],\"competitions\":[{\"league\":\"eng.1\",\"name\":\"英超\",\"nameEn\":\"Premier League\",\"channels\":[\"UCqZQlzSHbVJrwrn5XvzrzcA\"]},{\"league\":\"esp.1\",\"name\":\"西甲\",\"nameEn\":\"LaLiga\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\",\"UCTv-XvfzLX3i4IGWAm4sbmA\"]},{\"league\":\"uefa.champions\",\"name\":\"欧冠\",\"nameEn\":\"Champions League\",\"channels\":[\"UCET00YnetHT7tOpu12v8jxg\"]},{\"league\":\"eng.fa\",\"name\":\"足总杯\",\"nameEn\":\"FA Cup\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]},{\"league\":\"esp.copa_del_rey\",\"name\":\"国王杯\",\"nameEn\":\"Copa del Rey\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]}],\"marquee\":{\"type\":\"fixedList\",\"criteria\":\"豪门对决\",\"criteriaEn\":\"Big clubs\",\"clubs\":[\"382\",\"359\",\"364\",\"363\",\"86\",\"83\",\"1068\",\"132\",\"160\"],\"clubNames\":\"曼城 阿森纳 利物浦 切尔西 皇马 巴萨 马竞 拜仁 巴黎圣日耳曼\",\"lookupLeagues\":[\"ger.1\",\"fra.1\"]},\"highlights\":{\"matcher\":\"soccer\",\"marquee\":true,\"aliases\":{\"83\":[\"Barcelona\",\"Barca\",\"FC Barcelona\"],\"86\":[\"Real Madrid\"],\"132\":[\"Bayern Munich\",\"Bayern Munchen\",\"FC Bayern\",\"Bayern\"],\"160\":[\"Paris Saint-Germain\",\"Paris Saint Germain\",\"PSG\",\"Paris\"],\"359\":[\"Arsenal\"],\"363\":[\"Chelsea\"],\"364\":[\"Liverpool\"],\"382\":[\"Man City\",\"Manchester City\"],\"1068\":[\"Atletico Madrid\",\"Atletico de Madrid\",\"Atletico\",\"Atleti\"]}}}]",
   "partial": false,
   "daysAhead": 7,
@@ -38,7 +38,7 @@
       "name": "Kansas City Chiefs",
       "short": "Chiefs",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-      "record": "9-4",
+      "record": "9-5",
       "standing": "2nd in AFC West",
       "league": {
         "id": "nfl",
@@ -566,125 +566,6 @@
   ],
   "games": [
     {
-      "id": "401873129",
-      "date": "2026-12-20T18:00Z",
-      "timeValid": true,
-      "name": "Cincinnati Bengals at Carolina Panthers",
-      "shortName": "CIN @ CAR",
-      "seasonYear": 2026,
-      "seasonTypeId": 2,
-      "week": 15,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "29",
-        "abbr": "CAR",
-        "name": "Carolina Panthers",
-        "short": "Panthers",
-        "location": "Carolina",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-        "score": "45",
-        "winner": true,
-        "record": "8-6",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "4",
-        "abbr": "CIN",
-        "name": "Cincinnati Bengals",
-        "short": "Bengals",
-        "location": "Cincinnati",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-        "score": "20",
-        "winner": false,
-        "record": "9-5",
-        "rank": null
-      },
-      "venue": "Bank of America Stadium",
-      "broadcasts": [
-        "Fox"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers",
-      "league": {
-        "id": "nfl",
-        "name": "NFL"
-      },
-      "focusIds": [],
-      "tags": [
-        "marquee"
-      ],
-      "ranks": {
-        "home": "NFC南区第1",
-        "away": "AFC北区第1"
-      }
-    },
-    {
-      "id": "401910157",
-      "date": "2026-12-21T01:00Z",
-      "timeValid": true,
-      "name": "Golden State Warriors at Milwaukee Bucks",
-      "shortName": "GS @ MIL",
-      "seasonYear": 2027,
-      "seasonTypeId": 2,
-      "week": null,
-      "note": null,
-      "status": {
-        "state": "post",
-        "completed": true,
-        "detail": "Final"
-      },
-      "home": {
-        "side": "home",
-        "id": "15",
-        "abbr": "MIL",
-        "name": "Milwaukee Bucks",
-        "short": "Bucks",
-        "location": "Milwaukee",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-        "score": "101",
-        "winner": false,
-        "record": "5-25",
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "9",
-        "abbr": "GS",
-        "name": "Golden State Warriors",
-        "short": "Warriors",
-        "location": "Golden State",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-        "score": "116",
-        "winner": true,
-        "record": "15-13",
-        "rank": null
-      },
-      "venue": "Fiserv Forum",
-      "broadcasts": [
-        "NBA League Pass",
-        "MyMi",
-        "Bucks App"
-      ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910157/warriors-bucks",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      },
-      "focusIds": [
-        "9"
-      ],
-      "tags": [
-        "follow"
-      ],
-      "ranks": null
-    },
-    {
       "id": "401873139",
       "date": "2026-12-22T01:15Z",
       "timeValid": true,
@@ -695,9 +576,9 @@
       "week": 15,
       "note": null,
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/21 - 8:15 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -707,9 +588,9 @@
         "short": "Chiefs",
         "location": "Kansas City",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-        "score": null,
-        "winner": null,
-        "record": null,
+        "score": "20",
+        "winner": false,
+        "record": "9-5",
         "rank": null
       },
       "away": {
@@ -720,9 +601,9 @@
         "short": "Patriots",
         "location": "New England",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-        "score": null,
-        "winner": null,
-        "record": null,
+        "score": "23",
+        "winner": true,
+        "record": "8-6",
         "rank": null
       },
       "venue": "Arrowhead Stadium",
@@ -832,7 +713,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "score": "0",
         "winner": null,
-        "record": "19-9",
+        "record": "19-10",
         "rank": null
       },
       "away": {
@@ -1021,7 +902,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
         "score": "0",
         "winner": null,
-        "record": "19-9",
+        "record": "20-9",
         "rank": null
       },
       "venue": "TD Garden",
@@ -1140,7 +1021,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "score": "0",
         "winner": null,
-        "record": "19-9",
+        "record": "19-10",
         "rank": null
       },
       "venue": "crypto.com Arena",
@@ -1440,7 +1321,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "score": "0",
         "winner": null,
-        "record": "19-11",
+        "record": "20-11",
         "rank": null
       },
       "venue": "crypto.com Arena",
@@ -1463,6 +1344,128 @@
         "home": "#2",
         "away": "#8"
       }
+    },
+    {
+      "id": "401873155",
+      "date": "2026-12-29T01:15Z",
+      "timeValid": true,
+      "name": "New York Giants at Detroit Lions",
+      "shortName": "NYG @ DET",
+      "seasonYear": 2026,
+      "seasonTypeId": 2,
+      "week": 16,
+      "note": null,
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/28 - 8:15 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "8",
+        "abbr": "DET",
+        "name": "Detroit Lions",
+        "short": "Lions",
+        "location": "Detroit",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+        "score": "0",
+        "winner": null,
+        "record": "11-3",
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "19",
+        "abbr": "NYG",
+        "name": "New York Giants",
+        "short": "Giants",
+        "location": "New York",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+        "score": "0",
+        "winner": null,
+        "record": "8-5-1",
+        "rank": null
+      },
+      "venue": "Ford Field",
+      "broadcasts": [
+        "ESPN",
+        "ABC"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions",
+      "league": {
+        "id": "nfl",
+        "name": "NFL"
+      },
+      "focusIds": [],
+      "tags": [
+        "marquee"
+      ],
+      "ranks": {
+        "home": "NFC北区第2",
+        "away": "NFC东区第1"
+      }
+    },
+    {
+      "id": "401910209",
+      "date": "2026-12-29T02:00Z",
+      "timeValid": true,
+      "name": "Golden State Warriors at Phoenix Suns",
+      "shortName": "GS @ PHX",
+      "seasonYear": 2027,
+      "seasonTypeId": 2,
+      "week": null,
+      "note": null,
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/28 - 9:00 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "21",
+        "abbr": "PHX",
+        "name": "Phoenix Suns",
+        "short": "Suns",
+        "location": "Phoenix",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "9",
+        "abbr": "GS",
+        "name": "Golden State Warriors",
+        "short": "Warriors",
+        "location": "Golden State",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "venue": "Mortgage Matchup Center",
+      "broadcasts": [
+        "NBA League Pass",
+        "Arizona's Family CBS5",
+        "Suns Live",
+        "KPHE",
+        "KPHO"
+      ],
+      "link": "https://www.espn.com/nba/game/_/gameId/401910209/warriors-suns",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      },
+      "focusIds": [
+        "9"
+      ],
+      "tags": [
+        "follow"
+      ],
+      "ranks": null
     }
   ],
   "errors": []

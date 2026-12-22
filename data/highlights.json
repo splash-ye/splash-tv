@@ -2721,5 +2721,34 @@
       }
     ],
     "foundAt": "2026-12-21T07:31:30.047Z"
+  },
+  "nfl:401873139": {
+    "videos": [
+      {
+        "id": "twapPFezhe0",
+        "title": "New England Patriots vs Kansas City Chiefs Game Highlights | 2026 NFL Season Week 15",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=twapPFezhe0",
+        "thumbnail": "https://i.ytimg.com/vi/twapPFezhe0/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-22T04:38:57+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-22T05:01:31.862Z"
+  },
+  "roundup:nfl:top15:2026-w15": {
+    "videos": [
+      {
+        "id": "H8OzFhm3hsg",
+        "title": "Top 15 Plays of Week 15! | 2026 NFL Season",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=H8OzFhm3hsg",
+        "thumbnail": "https://i.ytimg.com/vi/H8OzFhm3hsg/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-22T04:58:35.102Z"
+      }
+    ],
+    "foundAt": "2026-12-22T05:01:35.102Z"
   }
 }
