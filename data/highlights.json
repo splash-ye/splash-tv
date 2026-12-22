@@ -2750,5 +2750,33 @@
       }
     ],
     "foundAt": "2026-12-22T05:01:35.102Z"
+  },
+  "roundup:nba:topPlays:20261221": {
+    "videos": [
+      {
+        "id": "DufB8YCox_o",
+        "title": "NBA's Top 10 Plays of the Night | December 21, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=DufB8YCox_o",
+        "thumbnail": "https://i.ytimg.com/vi/DufB8YCox_o/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-22T07:22:19.391Z"
+      }
+    ],
+    "foundAt": "2026-12-22T07:31:19.391Z"
+  },
+  "roundup:nba:nightly:20261221": {
+    "videos": [
+      {
+        "id": "YMrMu5NPk0c",
+        "title": "NBA's Nightly Recap | December 21, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=YMrMu5NPk0c",
+        "thumbnail": "https://i.ytimg.com/vi/YMrMu5NPk0c/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-22T07:21:19.427Z"
+      }
+    ],
+    "foundAt": "2026-12-22T07:31:19.427Z"
   }
 }
