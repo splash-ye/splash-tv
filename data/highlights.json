@@ -2778,5 +2778,19 @@
       }
     ],
     "foundAt": "2026-12-22T07:31:19.427Z"
+  },
+  "roundup:nba:topPlays:20261222": {
+    "videos": [
+      {
+        "id": "_Gap-owys7I",
+        "title": "NBA's Top 5 Plays of the Night | December 22, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=_Gap-owys7I",
+        "thumbnail": "https://i.ytimg.com/vi/_Gap-owys7I/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-23T06:47:31.886Z"
+      }
+    ],
+    "foundAt": "2026-12-23T07:01:31.886Z"
   }
 }
