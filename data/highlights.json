@@ -2806,5 +2806,29 @@
       }
     ],
     "foundAt": "2026-12-23T08:01:33.556Z"
+  },
+  "nba:401910171": {
+    "videos": [
+      {
+        "id": "73exliMSYmA",
+        "title": "MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | December 22, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=73exliMSYmA",
+        "thumbnail": "https://i.ytimg.com/vi/73exliMSYmA/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-23T06:14:38+00:00"
+      },
+      {
+        "id": "ibcnQzGi3fQ",
+        "title": "EXTENDED: MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | December 22, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=ibcnQzGi3fQ",
+        "thumbnail": "https://i.ytimg.com/vi/ibcnQzGi3fQ/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-12-23T07:50:18+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-23T09:45:58.866Z"
   }
 }
