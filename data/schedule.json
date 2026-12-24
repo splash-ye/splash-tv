@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "day": "20261223",
-  "generatedAt": "2026-12-23T05:01:43.829Z",
+  "day": "20261224",
+  "generatedAt": "2026-12-24T05:01:28.677Z",
   "cfgKey": "[{\"id\":\"nba\",\"name\":\"NBA\",\"sport\":\"basketball\",\"league\":\"nba\",\"teams\":[\"gs\"],\"marquee\":{\"type\":\"leagueTop\",\"topN\":8},\"highlights\":{\"matcher\":\"nba\",\"marquee\":true,\"channels\":[\"UCWJ2lWNubArHWmf3FIHbfcQ\"],\"roundups\":[\"nightly\",\"topPlays\"]},\"standings\":{\"groupOrder\":[\"Western Conference\",\"Eastern Conference\"]}},{\"id\":\"nfl\",\"name\":\"NFL\",\"sport\":\"football\",\"league\":\"nfl\",\"teams\":[\"sf\",\"kc\",\"phi\"],\"marquee\":{\"type\":\"divisionTop\",\"perDivision\":2,\"winningRecord\":true},\"highlights\":{\"matcher\":\"nfl\",\"marquee\":true,\"channels\":[\"UCDVYQ4Zhbm3S2dlz7P1GBDg\"],\"roundups\":[\"top15\"]},\"standings\":{\"level\":3}},{\"id\":\"cfb\",\"name\":\"NCAAF\",\"sport\":\"football\",\"league\":\"college-football\",\"teams\":[\"psu\"],\"scoreboardParams\":\"groups=80&limit=300\",\"marquee\":{\"type\":\"poll\",\"topN\":15,\"polls\":[\"cfp\",\"ap\"]},\"highlights\":{\"matcher\":\"cfb\",\"marquee\":true,\"channels\":[\"UCXnslB_TwYqScBRf4bPf3vA\",\"UCpwix-O6ceqMgdxhqIynzFA\"]},\"standings\":{\"polls\":[\"cfp\",\"ap\"]}},{\"id\":\"soccer\",\"name\":\"足球\",\"nameEn\":\"Soccer\",\"sport\":\"soccer\",\"teams\":[],\"competitions\":[{\"league\":\"eng.1\",\"name\":\"英超\",\"nameEn\":\"Premier League\",\"channels\":[\"UCqZQlzSHbVJrwrn5XvzrzcA\"]},{\"league\":\"esp.1\",\"name\":\"西甲\",\"nameEn\":\"LaLiga\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\",\"UCTv-XvfzLX3i4IGWAm4sbmA\"]},{\"league\":\"uefa.champions\",\"name\":\"欧冠\",\"nameEn\":\"Champions League\",\"channels\":[\"UCET00YnetHT7tOpu12v8jxg\"]},{\"league\":\"eng.fa\",\"name\":\"足总杯\",\"nameEn\":\"FA Cup\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]},{\"league\":\"esp.copa_del_rey\",\"name\":\"国王杯\",\"nameEn\":\"Copa del Rey\",\"channels\":[\"UC6c1z7bA__85CIWZ_jpCK-Q\"]}],\"marquee\":{\"type\":\"fixedList\",\"criteria\":\"豪门对决\",\"criteriaEn\":\"Big clubs\",\"clubs\":[\"382\",\"359\",\"364\",\"363\",\"86\",\"83\",\"1068\",\"132\",\"160\"],\"clubNames\":\"曼城 阿森纳 利物浦 切尔西 皇马 巴萨 马竞 拜仁 巴黎圣日耳曼\",\"lookupLeagues\":[\"ger.1\",\"fra.1\"]},\"highlights\":{\"matcher\":\"soccer\",\"marquee\":true,\"aliases\":{\"83\":[\"Barcelona\",\"Barca\",\"FC Barcelona\"],\"86\":[\"Real Madrid\"],\"132\":[\"Bayern Munich\",\"Bayern Munchen\",\"FC Bayern\",\"Bayern\"],\"160\":[\"Paris Saint-Germain\",\"Paris Saint Germain\",\"PSG\",\"Paris\"],\"359\":[\"Arsenal\"],\"363\":[\"Chelsea\"],\"364\":[\"Liverpool\"],\"382\":[\"Man City\",\"Manchester City\"],\"1068\":[\"Atletico Madrid\",\"Atletico de Madrid\",\"Atletico\",\"Atleti\"]}}}]",
   "partial": false,
   "daysAhead": 7,
@@ -12,7 +12,7 @@
       "name": "Golden State Warriors",
       "short": "Warriors",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-      "record": "15-13",
+      "record": "15-14",
       "standing": "2nd in Pacific Division",
       "league": {
         "id": "nba",
@@ -566,66 +566,6 @@
   ],
   "games": [
     {
-      "id": "401910171",
-      "date": "2026-12-23T03:30Z",
-      "timeValid": true,
-      "name": "Dallas Mavericks at Golden State Warriors",
-      "shortName": "DAL @ GS",
-      "seasonYear": 2027,
-      "seasonTypeId": 2,
-      "week": null,
-      "note": null,
-      "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "11:28 - 3rd"
-      },
-      "home": {
-        "side": "home",
-        "id": "9",
-        "abbr": "GS",
-        "name": "Golden State Warriors",
-        "short": "Warriors",
-        "location": "Golden State",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-        "score": null,
-        "winner": null,
-        "record": null,
-        "rank": null
-      },
-      "away": {
-        "side": "away",
-        "id": "6",
-        "abbr": "DAL",
-        "name": "Dallas Mavericks",
-        "short": "Mavericks",
-        "location": "Dallas",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-        "score": null,
-        "winner": null,
-        "record": null,
-        "rank": null
-      },
-      "venue": "Chase Center",
-      "broadcasts": [
-        "NBC",
-        "KFAA-TV",
-        "MavsTV"
-      ],
-      "link": "https://www.espn.com/nba/game?gameId=401910171",
-      "league": {
-        "id": "nba",
-        "name": "NBA"
-      },
-      "focusIds": [
-        "9"
-      ],
-      "tags": [
-        "follow"
-      ],
-      "ranks": null
-    },
-    {
       "id": "401910179",
       "date": "2026-12-24T00:30Z",
       "timeValid": true,
@@ -636,9 +576,9 @@
       "week": null,
       "note": null,
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "12/23 - 7:30 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final"
       },
       "home": {
         "side": "home",
@@ -648,9 +588,9 @@
         "short": "76ers",
         "location": "Philadelphia",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": "0",
-        "winner": null,
-        "record": "19-10",
+        "score": "97",
+        "winner": false,
+        "record": "19-11",
         "rank": null
       },
       "away": {
@@ -661,9 +601,9 @@
         "short": "Rockets",
         "location": "Houston",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": "0",
-        "winner": null,
-        "record": "21-8",
+        "score": "124",
+        "winner": true,
+        "record": "22-8",
         "rank": null
       },
       "venue": "Xfinity Mobile Arena",
@@ -695,9 +635,9 @@
       "week": null,
       "note": null,
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "12/23 - 10:30 PM EST"
+        "detail": "8:20 - 3rd"
       },
       "home": {
         "side": "home",
@@ -730,7 +670,7 @@
         "NBA League Pass",
         "ClipperVision"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910186/warriors-clippers",
+      "link": "https://www.espn.com/nba/game?gameId=401910186",
       "league": {
         "id": "nba",
         "name": "NBA"
@@ -826,7 +766,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "score": "0",
         "winner": null,
-        "record": "21-8",
+        "record": "22-8",
         "rank": null
       },
       "away": {
@@ -839,7 +779,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
         "score": "0",
         "winner": null,
-        "record": "20-9",
+        "record": "20-10",
         "rank": null
       },
       "venue": "TD Garden",
@@ -958,7 +898,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "score": "0",
         "winner": null,
-        "record": "19-10",
+        "record": "19-11",
         "rank": null
       },
       "venue": "crypto.com Arena",
@@ -1258,7 +1198,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "score": "0",
         "winner": null,
-        "record": "20-11",
+        "record": "21-11",
         "rank": null
       },
       "venue": "crypto.com Arena",
@@ -1429,7 +1369,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "score": "0",
         "winner": null,
-        "record": "20-11",
+        "record": "21-11",
         "rank": null
       },
       "away": {
@@ -1442,7 +1382,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "score": "0",
         "winner": null,
-        "record": "25-6",
+        "record": "26-6",
         "rank": null
       },
       "venue": "FedExForum",
@@ -1503,7 +1443,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
         "score": "0",
         "winner": null,
-        "record": "21-8",
+        "record": "22-8",
         "rank": null
       },
       "venue": "crypto.com Arena",
@@ -1525,6 +1465,181 @@
         "home": "#2",
         "away": "#4"
       }
+    },
+    {
+      "id": "401874428",
+      "date": "2026-12-30T20:00Z",
+      "timeValid": true,
+      "name": "Penn State Nittany Lions at Kentucky Wildcats",
+      "shortName": "PSU VS UK",
+      "seasonYear": 2026,
+      "seasonTypeId": 3,
+      "week": 1,
+      "note": "Liberty Mutual Music City Bowl",
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/30 - 3:00 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "96",
+        "abbr": "UK",
+        "name": "Kentucky Wildcats",
+        "short": "Kentucky",
+        "location": "Kentucky",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": 24
+      },
+      "away": {
+        "side": "away",
+        "id": "213",
+        "abbr": "PSU",
+        "name": "Penn State Nittany Lions",
+        "short": "Penn State",
+        "location": "Penn State",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "venue": "Nissan Stadium",
+      "broadcasts": [
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874428/penn-state-kentucky",
+      "league": {
+        "id": "cfb",
+        "name": "NCAAF"
+      },
+      "focusIds": [
+        "213"
+      ],
+      "tags": [
+        "follow"
+      ],
+      "ranks": null
+    },
+    {
+      "id": "401874299",
+      "date": "2026-12-31T00:30Z",
+      "timeValid": true,
+      "name": "Miami Hurricanes at Utah Utes",
+      "shortName": "MIA VS UTAH",
+      "seasonYear": 2026,
+      "seasonTypeId": 3,
+      "week": 1,
+      "note": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/30 - 7:30 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "254",
+        "abbr": "UTAH",
+        "name": "Utah Utes",
+        "short": "Utah",
+        "location": "Utah",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+        "score": "0",
+        "winner": null,
+        "record": "13-0",
+        "rank": 2
+      },
+      "away": {
+        "side": "away",
+        "id": "2390",
+        "abbr": "MIA",
+        "name": "Miami Hurricanes",
+        "short": "Miami",
+        "location": "Miami",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+        "score": "0",
+        "winner": null,
+        "record": "12-2",
+        "rank": 7
+      },
+      "venue": "State Farm Stadium",
+      "broadcasts": [
+        "TNT"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874299/miami-utah",
+      "league": {
+        "id": "cfb",
+        "name": "NCAAF"
+      },
+      "focusIds": [],
+      "tags": [
+        "marquee"
+      ],
+      "ranks": {
+        "home": "#2",
+        "away": "#7"
+      }
+    },
+    {
+      "id": "401910225",
+      "date": "2026-12-31T03:00Z",
+      "timeValid": true,
+      "name": "Houston Rockets at Golden State Warriors",
+      "shortName": "HOU @ GS",
+      "seasonYear": 2027,
+      "seasonTypeId": 2,
+      "week": null,
+      "note": null,
+      "status": {
+        "state": "pre",
+        "completed": false,
+        "detail": "12/30 - 10:00 PM EST"
+      },
+      "home": {
+        "side": "home",
+        "id": "9",
+        "abbr": "GS",
+        "name": "Golden State Warriors",
+        "short": "Warriors",
+        "location": "Golden State",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "away": {
+        "side": "away",
+        "id": "10",
+        "abbr": "HOU",
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "location": "Houston",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+        "score": null,
+        "winner": null,
+        "record": null,
+        "rank": null
+      },
+      "venue": "Chase Center",
+      "broadcasts": [
+        "NBA TV"
+      ],
+      "link": "https://www.espn.com/nba/game/_/gameId/401910225/rockets-warriors",
+      "league": {
+        "id": "nba",
+        "name": "NBA"
+      },
+      "focusIds": [
+        "9"
+      ],
+      "tags": [
+        "follow"
+      ],
+      "ranks": null
     }
   ],
   "errors": []
