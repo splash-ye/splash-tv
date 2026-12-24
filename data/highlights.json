@@ -2874,5 +2874,19 @@
     ],
     "source": "channel-search",
     "foundAt": "2026-12-24T07:50:14.041Z"
+  },
+  "roundup:nba:nightly:20261223": {
+    "videos": [
+      {
+        "id": "kvCo_uhSAeo",
+        "title": "NBA's Nightly Recap | December 23, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=kvCo_uhSAeo",
+        "thumbnail": "https://i.ytimg.com/vi/kvCo_uhSAeo/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-24T09:37:07.174Z"
+      }
+    ],
+    "foundAt": "2026-12-24T09:46:07.175Z"
   }
 }
