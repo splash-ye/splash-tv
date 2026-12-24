@@ -2845,5 +2845,19 @@
     ],
     "source": "channel-search",
     "foundAt": "2026-12-24T07:16:01.904Z"
+  },
+  "roundup:nba:topPlays:20261223": {
+    "videos": [
+      {
+        "id": "z02duggh2zQ",
+        "title": "NBA's Top 10 Plays of the Night | December 23, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=z02duggh2zQ",
+        "thumbnail": "https://i.ytimg.com/vi/z02duggh2zQ/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-24T07:17:22.937Z"
+      }
+    ],
+    "foundAt": "2026-12-24T07:31:22.937Z"
   }
 }
