@@ -2830,5 +2830,20 @@
     ],
     "source": "rss",
     "foundAt": "2026-12-23T09:45:58.866Z"
+  },
+  "nba:401910186": {
+    "videos": [
+      {
+        "id": "5nzFeW3CKwE",
+        "title": "WARRIORS at CLIPPERS | FULL GAME HIGHLIGHTS | December 23, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=5nzFeW3CKwE",
+        "thumbnail": "https://i.ytimg.com/vi/5nzFeW3CKwE/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-24T06:29:01.903Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-24T07:16:01.904Z"
   }
 }
