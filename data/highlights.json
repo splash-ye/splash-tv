@@ -2985,5 +2985,29 @@
       }
     ],
     "foundAt": "2026-12-26T08:01:26.973Z"
+  },
+  "nba:401909101": {
+    "videos": [
+      {
+        "id": "IScVljQGVzg",
+        "title": "NUGGETS at WARRIORS | FULL GAME HIGHLIGHTS | December 25, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=IScVljQGVzg",
+        "thumbnail": "https://i.ytimg.com/vi/IScVljQGVzg/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-26T06:20:37+00:00"
+      },
+      {
+        "id": "PcyRxqBy4Ag",
+        "title": "EXTENDED: NUGGETS at WARRIORS | FULL GAME HIGHLIGHTS | December 25, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=PcyRxqBy4Ag",
+        "thumbnail": "https://i.ytimg.com/vi/PcyRxqBy4Ag/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-12-26T06:39:40+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-26T09:31:13.694Z"
   }
 }
