@@ -2903,5 +2903,29 @@
     ],
     "source": "rss",
     "foundAt": "2026-12-25T11:45:55.082Z"
+  },
+  "nba:401909098": {
+    "videos": [
+      {
+        "id": "NNoLVwN4LG4",
+        "title": "HEAT at CELTICS | FULL GAME HIGHLIGHTS | December 25, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=NNoLVwN4LG4",
+        "thumbnail": "https://i.ytimg.com/vi/NNoLVwN4LG4/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-25T23:01:31.218Z"
+      },
+      {
+        "id": "uwOSDhIGKWY",
+        "title": "EXTENDED: HEAT at CELTICS | FULL GAME HIGHLIGHTS | December 25, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=uwOSDhIGKWY",
+        "thumbnail": "https://i.ytimg.com/vi/uwOSDhIGKWY/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-12-26T00:09:24+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-26T01:01:31.219Z"
   }
 }
