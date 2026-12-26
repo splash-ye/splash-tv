@@ -2927,5 +2927,20 @@
     ],
     "source": "rss",
     "foundAt": "2026-12-26T01:01:31.219Z"
+  },
+  "nba:401909099": {
+    "videos": [
+      {
+        "id": "QKiTnGirLyQ",
+        "title": "76ERS at LAKERS | FULL GAME HIGHLIGHTS | December 25, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=QKiTnGirLyQ",
+        "thumbnail": "https://i.ytimg.com/vi/QKiTnGirLyQ/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-26T01:08:58.724Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-26T01:15:58.725Z"
   }
 }
