@@ -3037,5 +3037,20 @@
       }
     ],
     "foundAt": "2026-12-27T07:45:54.688Z"
+  },
+  "nfl:401873144": {
+    "videos": [
+      {
+        "id": "LbO2p8FhA5I",
+        "title": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights | 2026 NFL Season Week 16",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=LbO2p8FhA5I",
+        "thumbnail": "https://i.ytimg.com/vi/LbO2p8FhA5I/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-27T22:15:59.027Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-27T23:15:59.028Z"
   }
 }
