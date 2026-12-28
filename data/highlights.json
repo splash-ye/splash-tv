@@ -3052,5 +3052,20 @@
     ],
     "source": "channel-search",
     "foundAt": "2026-12-27T23:15:59.028Z"
+  },
+  "nfl:401873153": {
+    "videos": [
+      {
+        "id": "PcIhkFSZA_k",
+        "title": "San Francisco 49ers vs. Kansas City Chiefs Game Highlights | NFL 2026 Season Week 16",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=PcIhkFSZA_k",
+        "thumbnail": "https://i.ytimg.com/vi/PcIhkFSZA_k/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-28T00:36:27+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-28T02:31:15.774Z"
   }
 }
