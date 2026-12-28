@@ -3096,5 +3096,29 @@
       }
     ],
     "foundAt": "2026-12-28T06:01:49.376Z"
+  },
+  "nba:401910204": {
+    "videos": [
+      {
+        "id": "ho7P1UOvl8E",
+        "title": "TIMBERWOLVES at WARRIORS | FULL GAME HIGHLIGHTS | December 27, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=ho7P1UOvl8E",
+        "thumbnail": "https://i.ytimg.com/vi/ho7P1UOvl8E/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-28T05:07:45.969Z"
+      },
+      {
+        "id": "YS3ue4Of69c",
+        "title": "EXTENDED: TIMBERWOLVES at WARRIORS | FULL GAME HIGHLIGHTS | December 27, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=YS3ue4Of69c",
+        "thumbnail": "https://i.ytimg.com/vi/YS3ue4Of69c/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-12-28T05:39:45.969Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-28T06:07:45.970Z"
   }
 }
