@@ -3134,5 +3134,20 @@
       }
     ],
     "foundAt": "2026-12-28T06:15:57.471Z"
+  },
+  "nfl:401873155": {
+    "videos": [
+      {
+        "id": "rx1GOtYjOzI",
+        "title": "New York Giants vs Detroit Lions Game Highlights | 2026 NFL Season Week 16",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "url": "https://www.youtube.com/watch?v=rx1GOtYjOzI",
+        "thumbnail": "https://i.ytimg.com/vi/rx1GOtYjOzI/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-29T04:39:30.402Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-29T05:01:30.402Z"
   }
 }
