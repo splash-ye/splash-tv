@@ -3178,5 +3178,19 @@
     ],
     "source": "rss",
     "foundAt": "2026-12-29T05:45:59.235Z"
+  },
+  "roundup:nba:topPlays:20261228": {
+    "videos": [
+      {
+        "id": "c-0UOR10xh8",
+        "title": "NBA's Top 10 Plays of the Night | December 28, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=c-0UOR10xh8",
+        "thumbnail": "https://i.ytimg.com/vi/c-0UOR10xh8/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-29T07:04:59.538Z"
+      }
+    ],
+    "foundAt": "2026-12-29T07:15:59.539Z"
   }
 }
