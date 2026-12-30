@@ -3206,5 +3206,20 @@
       }
     ],
     "foundAt": "2026-12-29T08:04:48.619Z"
+  },
+  "nba:401910215": {
+    "videos": [
+      {
+        "id": "5SHSHMKjrSw",
+        "title": "SPURS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 29, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=5SHSHMKjrSw",
+        "thumbnail": "https://i.ytimg.com/vi/5SHSHMKjrSw/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-30T04:46:13.569Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-30T06:46:13.569Z"
   }
 }
