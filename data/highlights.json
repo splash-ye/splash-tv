@@ -3235,5 +3235,20 @@
       }
     ],
     "foundAt": "2026-12-30T07:01:32.706Z"
+  },
+  "nba:401910219": {
+    "videos": [
+      {
+        "id": "4G3BT_HMTNs",
+        "title": "ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=4G3BT_HMTNs",
+        "thumbnail": "https://i.ytimg.com/vi/4G3BT_HMTNs/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-30T06:25:57.088Z"
+      }
+    ],
+    "source": "channel-search",
+    "foundAt": "2026-12-30T07:15:57.089Z"
   }
 }
