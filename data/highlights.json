@@ -3221,5 +3221,19 @@
     ],
     "source": "channel-search",
     "foundAt": "2026-12-30T06:46:13.569Z"
+  },
+  "roundup:nba:topPlays:20261229": {
+    "videos": [
+      {
+        "id": "BiXRazeZiW8",
+        "title": "NBA's Top 10 Plays of the Night | December 29, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=BiXRazeZiW8",
+        "thumbnail": "https://i.ytimg.com/vi/BiXRazeZiW8/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-30T06:50:32.706Z"
+      }
+    ],
+    "foundAt": "2026-12-30T07:01:32.706Z"
   }
 }
