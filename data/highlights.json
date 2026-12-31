@@ -3293,5 +3293,43 @@
       }
     ],
     "foundAt": "2026-12-31T06:31:18.345Z"
+  },
+  "nba:401910225": {
+    "videos": [
+      {
+        "id": "BSvSyElUxLg",
+        "title": "ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=BSvSyElUxLg",
+        "thumbnail": "https://i.ytimg.com/vi/BSvSyElUxLg/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-31T05:55:50+00:00"
+      },
+      {
+        "id": "AGF-zIvNwKU",
+        "title": "EXTENDED: ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=AGF-zIvNwKU",
+        "thumbnail": "https://i.ytimg.com/vi/AGF-zIvNwKU/hqdefault.jpg",
+        "extended": true,
+        "published": "2026-12-31T06:28:13+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-31T08:01:43.210Z"
+  },
+  "roundup:nba:nightly:20261230": {
+    "videos": [
+      {
+        "id": "vaqYq6vmN9k",
+        "title": "NBA's Nightly Recap | December 30, 2026",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=vaqYq6vmN9k",
+        "thumbnail": "https://i.ytimg.com/vi/vaqYq6vmN9k/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-31T07:52:25+00:00"
+      }
+    ],
+    "foundAt": "2026-12-31T08:01:46.132Z"
   }
 }
