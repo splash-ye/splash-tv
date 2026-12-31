@@ -3264,5 +3264,20 @@
       }
     ],
     "foundAt": "2026-12-30T07:45:59.210Z"
+  },
+  "cfb:401874428": {
+    "videos": [
+      {
+        "id": "ziavLOcHTk8",
+        "title": "Music City Bowl: Penn State vs. Kentucky | Highlights | Big Ten Football | 12/30/2026",
+        "channelId": "UCXnslB_TwYqScBRf4bPf3vA",
+        "url": "https://www.youtube.com/watch?v=ziavLOcHTk8",
+        "thumbnail": "https://i.ytimg.com/vi/ziavLOcHTk8/hqdefault.jpg",
+        "extended": false,
+        "published": "2026-12-31T00:26:20+00:00"
+      }
+    ],
+    "source": "rss",
+    "foundAt": "2026-12-31T02:16:02.518Z"
   }
 }
