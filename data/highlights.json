@@ -3359,5 +3359,19 @@
       }
     ],
     "foundAt": "2027-01-01T07:15:55.520Z"
+  },
+  "roundup:nba:topPlays:20270101": {
+    "videos": [
+      {
+        "id": "z1h-OHoxeF8",
+        "title": "NBA's Top 10 Plays of the Night | January 1, 2027",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=z1h-OHoxeF8",
+        "thumbnail": "https://i.ytimg.com/vi/z1h-OHoxeF8/hqdefault.jpg",
+        "extended": false,
+        "published": "2027-01-02T06:22:14.959Z"
+      }
+    ],
+    "foundAt": "2027-01-02T06:31:14.960Z"
   }
 }
