@@ -3373,5 +3373,19 @@
       }
     ],
     "foundAt": "2027-01-02T06:31:14.960Z"
+  },
+  "roundup:nba:nightly:20270101": {
+    "videos": [
+      {
+        "id": "VLoOXjgOePA",
+        "title": "NBA's Nightly Recap | January 1, 2027",
+        "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "url": "https://www.youtube.com/watch?v=VLoOXjgOePA",
+        "thumbnail": "https://i.ytimg.com/vi/VLoOXjgOePA/hqdefault.jpg",
+        "extended": false,
+        "published": "2027-01-02T07:18:51+00:00"
+      }
+    ],
+    "foundAt": "2027-01-02T07:31:17.072Z"
   }
 }
